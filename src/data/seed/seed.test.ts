@@ -3,7 +3,7 @@ import { BUILT_IN_PHRASES, BUILT_IN_TOPICS, builtInPhrasesFor, getBuiltInPhrase,
 import { spanishSoundsLike } from '../../pronounce/spanish';
 
 describe('seed content', () => {
-  it('has the 8 topics from the spec', () => {
+  it('has the 8 topics from the spec plus Around the house', () => {
     expect(BUILT_IN_TOPICS.map((t) => t.name)).toEqual([
       'Everyday basics',
       'Food & restaurant',
@@ -11,6 +11,7 @@ describe('seed content', () => {
       'Travel & transport',
       'Physical therapy tasks & questions',
       'Body parts',
+      'Around the house',
       'Silence-breakers',
       'Instructions for a healthcare worker',
     ]);

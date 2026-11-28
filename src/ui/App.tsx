@@ -18,6 +18,7 @@ import { SettingsScreen } from './screens/Settings';
 import { Help } from './screens/Help';
 import { VoiceHelp } from './screens/VoiceHelp';
 import { ServiceCheck } from './screens/ServiceCheck';
+import { Flashcards, type FlashFilter } from './screens/Flashcards';
 
 type DialogState =
   | { kind: 'confirm'; opts: ConfirmOptions; resolve: (v: boolean) => void }
@@ -58,6 +59,8 @@ function Routes({ path }: { path: string }) {
   let m: Record<string, string> | null;
   if ((m = matchRoute(path, '/practice/:cardId'))) return <Practice cardId={m.cardId} />;
   if ((m = matchRoute(path, '/topic/:topicId'))) return <TopicDetail topicId={m.topicId} />;
+  if ((m = matchRoute(path, '/flashcards/:topicId'))) return <Flashcards topicId={m.topicId} />;
+  if ((m = matchRoute(path, '/flashcards/:topicId/:filter'))) return <Flashcards topicId={m.topicId} filter={m.filter as FlashFilter} />;
   switch (path) {
     case '/translate':
       return <Translate />;

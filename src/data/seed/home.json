@@ -1,0 +1,600 @@
+{
+  "id": "home",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "home-01",
+      "en": "the chair",
+      "speaker": "any",
+      "text": "la silla",
+      "reviewed": false
+    },
+    {
+      "id": "home-02",
+      "en": "the bed",
+      "speaker": "any",
+      "text": "la cama",
+      "reviewed": false
+    },
+    {
+      "id": "home-03",
+      "en": "the stairs",
+      "speaker": "any",
+      "text": "las escaleras",
+      "reviewed": false
+    },
+    {
+      "id": "home-04",
+      "en": "the step",
+      "speaker": "any",
+      "text": "el escalón",
+      "reviewed": false
+    },
+    {
+      "id": "home-05",
+      "en": "the hand rail",
+      "speaker": "any",
+      "text": "el barandal",
+      "reviewed": false
+    },
+    {
+      "id": "home-06",
+      "en": "the bathroom",
+      "speaker": "any",
+      "text": "el baño",
+      "reviewed": false
+    },
+    {
+      "id": "home-07",
+      "en": "the toilet",
+      "speaker": "any",
+      "text": "el inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "home-08",
+      "en": "the shower",
+      "speaker": "any",
+      "text": "la regadera",
+      "reviewed": false
+    },
+    {
+      "id": "home-09",
+      "en": "the walk-in shower",
+      "speaker": "any",
+      "text": "la regadera sin escalón",
+      "reviewed": false
+    },
+    {
+      "id": "home-10",
+      "en": "the bathtub",
+      "speaker": "any",
+      "text": "la tina",
+      "reviewed": false
+    },
+    {
+      "id": "home-11",
+      "en": "the tub bench",
+      "speaker": "any",
+      "text": "el banco para la tina",
+      "reviewed": false
+    },
+    {
+      "id": "home-12",
+      "en": "the shower chair",
+      "speaker": "any",
+      "text": "la silla para la regadera",
+      "reviewed": false
+    },
+    {
+      "id": "home-13",
+      "en": "the grab bar",
+      "speaker": "any",
+      "text": "la barra de apoyo",
+      "reviewed": false
+    },
+    {
+      "id": "home-14",
+      "en": "the raised toilet seat",
+      "speaker": "any",
+      "text": "el asiento elevado para el inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "home-15",
+      "en": "the TV remote",
+      "speaker": "any",
+      "text": "el control remoto",
+      "reviewed": false
+    },
+    {
+      "id": "home-16",
+      "en": "the TV",
+      "speaker": "any",
+      "text": "la tele",
+      "reviewed": false
+    },
+    {
+      "id": "home-17",
+      "en": "the blanket",
+      "speaker": "any",
+      "text": "la cobija",
+      "reviewed": false
+    },
+    {
+      "id": "home-18",
+      "en": "the pillow",
+      "speaker": "any",
+      "text": "la almohada",
+      "reviewed": false
+    },
+    {
+      "id": "home-19",
+      "en": "the door",
+      "speaker": "any",
+      "text": "la puerta",
+      "reviewed": false
+    },
+    {
+      "id": "home-20",
+      "en": "the doorway",
+      "speaker": "any",
+      "text": "el marco de la puerta",
+      "reviewed": false
+    },
+    {
+      "id": "home-21",
+      "en": "the front door",
+      "speaker": "any",
+      "text": "la puerta principal",
+      "reviewed": false
+    },
+    {
+      "id": "home-22",
+      "en": "the light switch",
+      "speaker": "any",
+      "text": "el apagador",
+      "reviewed": false
+    },
+    {
+      "id": "home-23",
+      "en": "the light",
+      "speaker": "any",
+      "text": "la luz",
+      "reviewed": false
+    },
+    {
+      "id": "home-24",
+      "en": "the lamp",
+      "speaker": "any",
+      "text": "la lámpara",
+      "reviewed": false
+    },
+    {
+      "id": "home-25",
+      "en": "the night light",
+      "speaker": "any",
+      "text": "la luz de noche",
+      "reviewed": false
+    },
+    {
+      "id": "home-26",
+      "en": "the floor",
+      "speaker": "any",
+      "text": "el piso",
+      "reviewed": false
+    },
+    {
+      "id": "home-27",
+      "en": "the carpet",
+      "speaker": "any",
+      "text": "la alfombra",
+      "reviewed": false
+    },
+    {
+      "id": "home-28",
+      "en": "the rug",
+      "speaker": "any",
+      "text": "el tapete",
+      "reviewed": false
+    },
+    {
+      "id": "home-29",
+      "en": "the hardwood floor",
+      "speaker": "any",
+      "text": "el piso de madera",
+      "reviewed": false
+    },
+    {
+      "id": "home-30",
+      "en": "the tile floor",
+      "speaker": "any",
+      "text": "el piso de loseta",
+      "reviewed": false
+    },
+    {
+      "id": "home-31",
+      "en": "the hallway",
+      "speaker": "any",
+      "text": "el pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "home-32",
+      "en": "the ramp",
+      "speaker": "any",
+      "text": "la rampa",
+      "reviewed": false
+    },
+    {
+      "id": "home-33",
+      "en": "the couch",
+      "speaker": "any",
+      "text": "el sofá",
+      "reviewed": false
+    },
+    {
+      "id": "home-34",
+      "en": "the recliner",
+      "speaker": "any",
+      "text": "el sillón reclinable",
+      "reviewed": false
+    },
+    {
+      "id": "home-35",
+      "en": "the table",
+      "speaker": "any",
+      "text": "la mesa",
+      "reviewed": false
+    },
+    {
+      "id": "home-36",
+      "en": "the kitchen",
+      "speaker": "any",
+      "text": "la cocina",
+      "reviewed": false
+    },
+    {
+      "id": "home-37",
+      "en": "the refrigerator",
+      "speaker": "any",
+      "text": "el refrigerador",
+      "reviewed": false
+    },
+    {
+      "id": "home-38",
+      "en": "the stove",
+      "speaker": "any",
+      "text": "la estufa",
+      "reviewed": false
+    },
+    {
+      "id": "home-39",
+      "en": "the microwave",
+      "speaker": "any",
+      "text": "el microondas",
+      "reviewed": false
+    },
+    {
+      "id": "home-40",
+      "en": "the kitchen sink",
+      "speaker": "any",
+      "text": "el fregadero",
+      "reviewed": false
+    },
+    {
+      "id": "home-41",
+      "en": "the bathroom sink",
+      "speaker": "any",
+      "text": "el lavabo",
+      "reviewed": false
+    },
+    {
+      "id": "home-42",
+      "en": "the cupboard",
+      "speaker": "any",
+      "text": "la alacena",
+      "reviewed": false
+    },
+    {
+      "id": "home-43",
+      "en": "the bedroom",
+      "speaker": "any",
+      "text": "la recámara",
+      "reviewed": false
+    },
+    {
+      "id": "home-44",
+      "en": "the living room",
+      "speaker": "any",
+      "text": "la sala",
+      "reviewed": false
+    },
+    {
+      "id": "home-45",
+      "en": "the closet",
+      "speaker": "any",
+      "text": "el clóset",
+      "reviewed": false
+    },
+    {
+      "id": "home-46",
+      "en": "the dresser",
+      "speaker": "any",
+      "text": "la cómoda",
+      "reviewed": false
+    },
+    {
+      "id": "home-47",
+      "en": "the nightstand",
+      "speaker": "any",
+      "text": "el buró",
+      "reviewed": false
+    },
+    {
+      "id": "home-48",
+      "en": "the mirror",
+      "speaker": "any",
+      "text": "el espejo",
+      "reviewed": false
+    },
+    {
+      "id": "home-49",
+      "en": "the towel",
+      "speaker": "any",
+      "text": "la toalla",
+      "reviewed": false
+    },
+    {
+      "id": "home-50",
+      "en": "the window",
+      "speaker": "any",
+      "text": "la ventana",
+      "reviewed": false
+    },
+    {
+      "id": "home-51",
+      "en": "the cane",
+      "speaker": "any",
+      "text": "el bastón",
+      "reviewed": false
+    },
+    {
+      "id": "home-52",
+      "en": "the walker",
+      "speaker": "any",
+      "text": "la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "home-53",
+      "en": "the wheelchair",
+      "speaker": "any",
+      "text": "la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "home-54",
+      "en": "the phone",
+      "speaker": "any",
+      "text": "el teléfono",
+      "reviewed": false
+    },
+    {
+      "id": "home-55",
+      "en": "the electrical cord",
+      "speaker": "any",
+      "text": "el cable",
+      "reviewed": false
+    },
+    {
+      "id": "home-56",
+      "en": "the slippers",
+      "speaker": "any",
+      "text": "las pantuflas",
+      "reviewed": false
+    },
+    {
+      "id": "home-57",
+      "en": "the shoes",
+      "speaker": "any",
+      "text": "los zapatos",
+      "reviewed": false
+    },
+    {
+      "id": "home-58",
+      "en": "the keys",
+      "speaker": "any",
+      "text": "las llaves",
+      "reviewed": false
+    },
+    {
+      "id": "home-59",
+      "en": "the trash can",
+      "speaker": "any",
+      "text": "el bote de basura",
+      "reviewed": false
+    },
+    {
+      "id": "home-60",
+      "en": "the washing machine",
+      "speaker": "any",
+      "text": "la lavadora",
+      "reviewed": false
+    },
+    {
+      "id": "home-61",
+      "en": "the dryer",
+      "speaker": "any",
+      "text": "la secadora",
+      "reviewed": false
+    },
+    {
+      "id": "home-62",
+      "en": "the garage",
+      "speaker": "any",
+      "text": "la cochera",
+      "reviewed": false
+    },
+    {
+      "id": "home-63",
+      "en": "the porch",
+      "speaker": "any",
+      "text": "el porche",
+      "reviewed": false
+    },
+    {
+      "id": "home-64",
+      "en": "the car",
+      "speaker": "any",
+      "text": "el carro",
+      "reviewed": false
+    },
+    {
+      "id": "home-65",
+      "en": "the clock",
+      "speaker": "any",
+      "text": "el reloj",
+      "reviewed": false
+    },
+    {
+      "id": "home-66",
+      "en": "the cup",
+      "speaker": "any",
+      "text": "la taza",
+      "reviewed": false
+    },
+    {
+      "id": "home-67",
+      "en": "the plate",
+      "speaker": "any",
+      "text": "el plato",
+      "reviewed": false
+    },
+    {
+      "id": "home-68",
+      "en": "How many stairs do you have to get into your house?",
+      "speaker": "me",
+      "formal": "¿Cuántos escalones tiene para entrar a su casa?",
+      "casual": "¿Cuántos escalones tienes para entrar a tu casa?",
+      "reviewed": false
+    },
+    {
+      "id": "home-69",
+      "en": "Do you want the remote?",
+      "speaker": "me",
+      "formal": "¿Quiere el control remoto?",
+      "casual": "¿Quieres el control remoto?",
+      "reviewed": false
+    },
+    {
+      "id": "home-70",
+      "en": "Do you have a walk-in shower or a tub bench?",
+      "speaker": "me",
+      "formal": "¿Tiene regadera sin escalón o banco para la tina?",
+      "casual": "¿Tienes regadera sin escalón o banco para la tina?",
+      "reviewed": false
+    },
+    {
+      "id": "home-71",
+      "en": "Is there a hand rail on the stairs?",
+      "speaker": "me",
+      "text": "¿Hay barandal en las escaleras?",
+      "reviewed": false
+    },
+    {
+      "id": "home-72",
+      "en": "Do you have grab bars in the bathroom?",
+      "speaker": "me",
+      "formal": "¿Tiene barras de apoyo en el baño?",
+      "casual": "¿Tienes barras de apoyo en el baño?",
+      "reviewed": false
+    },
+    {
+      "id": "home-73",
+      "en": "Is your bedroom upstairs?",
+      "speaker": "me",
+      "formal": "¿Su recámara está arriba?",
+      "casual": "¿Tu recámara está arriba?",
+      "reviewed": false
+    },
+    {
+      "id": "home-74",
+      "en": "Is the floor carpet or hardwood?",
+      "speaker": "me",
+      "text": "¿El piso es de alfombra o de madera?",
+      "reviewed": false
+    },
+    {
+      "id": "home-75",
+      "en": "Do you have rugs on the floor?",
+      "speaker": "me",
+      "formal": "¿Tiene tapetes en el piso?",
+      "casual": "¿Tienes tapetes en el piso?",
+      "reviewed": false
+    },
+    {
+      "id": "home-76",
+      "en": "Watch out for the rug",
+      "speaker": "me",
+      "text": "Cuidado con el tapete",
+      "reviewed": false
+    },
+    {
+      "id": "home-77",
+      "en": "Can you reach the light switch?",
+      "speaker": "me",
+      "formal": "¿Alcanza el apagador?",
+      "casual": "¿Alcanzas el apagador?",
+      "reviewed": false
+    },
+    {
+      "id": "home-78",
+      "en": "Can you get out of bed by yourself?",
+      "speaker": "me",
+      "formal": "¿Puede levantarse de la cama sin ayuda?",
+      "casual": "¿Puedes levantarte de la cama sin ayuda?",
+      "reviewed": false
+    },
+    {
+      "id": "home-79",
+      "en": "Sit in the chair",
+      "speaker": "me",
+      "formal": "Siéntese en la silla",
+      "casual": "Siéntate en la silla",
+      "reviewed": false
+    },
+    {
+      "id": "home-80",
+      "en": "Do you want a blanket?",
+      "speaker": "me",
+      "formal": "¿Quiere una cobija?",
+      "casual": "¿Quieres una cobija?",
+      "reviewed": false
+    },
+    {
+      "id": "home-81",
+      "en": "Do you use a cane or a walker?",
+      "speaker": "me",
+      "formal": "¿Usa bastón o andadera?",
+      "casual": "¿Usas bastón o andadera?",
+      "reviewed": false
+    },
+    {
+      "id": "home-82",
+      "en": "Do you live with someone?",
+      "speaker": "me",
+      "formal": "¿Vive con alguien?",
+      "casual": "¿Vives con alguien?",
+      "reviewed": false
+    },
+    {
+      "id": "home-83",
+      "en": "Who helps you at home?",
+      "speaker": "me",
+      "formal": "¿Quién le ayuda en casa?",
+      "casual": "¿Quién te ayuda en casa?",
+      "reviewed": false
+    }
+  ]
+}

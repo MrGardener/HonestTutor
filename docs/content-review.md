@@ -24,6 +24,7 @@ When a phrase is checked, set `"reviewed": true` on it in the JSON file.
 | travel.json | 52 | ☐ |
 | pt.json | 61 | ☐ |
 | body.json | 54 | ☐ |
+| home.json | 83 | ☐ |
 | smalltalk.json | 52 | ☐ |
 | worker.json | 52 | ☐ |
 

@@ -208,6 +208,7 @@ test('backup, clear history, restore', async ({ page }) => {
   await page.getByTestId('restore-input').setInputFiles(path);
   await expect(page.getByRole('dialog', { name: 'Restore this backup?' })).toContainText('1');
   await page.getByRole('button', { name: /Add to what I have/ }).click();
+  await expect(page.getByText('Backup restored')).toBeVisible();
   await page.goto('./#/history');
   await expect(page.getByText('Hola')).toBeVisible();
 });

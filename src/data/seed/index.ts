@@ -6,6 +6,7 @@ import health from './health.json';
 import travel from './travel.json';
 import pt from './pt.json';
 import body from './body.json';
+import home from './home.json';
 import smalltalk from './smalltalk.json';
 import worker from './worker.json';
 
@@ -29,6 +30,7 @@ const FILES: Record<string, { id: string; phrases: SeedPhrase[] }> = {
   travel,
   pt,
   body,
+  home,
   smalltalk,
   worker,
 };

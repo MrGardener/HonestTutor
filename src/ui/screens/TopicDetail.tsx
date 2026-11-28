@@ -120,9 +120,17 @@ export function TopicDetail({ topicId }: { topicId: string }) {
         </div>
       )}
 
+      {phrases.length > 0 && (
+        <div style={{ marginBottom: '12px' }}>
+          <BigButton variant="primary" big block icon="🃏" onClick={() => go(filter === 'all' ? `/flashcards/${topic.id}` : `/flashcards/${topic.id}/${filter}`)}>
+            Flashcards
+          </BigButton>
+        </div>
+      )}
+
       {!topic.builtIn && (
         <div class="row" style={{ marginBottom: '12px' }}>
-          <BigButton variant="primary" icon="+" onClick={addPhrase}>
+          <BigButton icon="+" onClick={addPhrase}>
             Add phrase
           </BigButton>
           <BigButton icon="✏️" onClick={rename}>
