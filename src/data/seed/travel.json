@@ -1,0 +1,146 @@
+{
+  "id": "travel",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "travel-01",
+      "en": "How much does it cost?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-02",
+      "en": "Please take me to this address",
+      "speaker": "any",
+      "formal": "Por favor, lléveme a esta dirección",
+      "casual": "Por favor, llévame a esta dirección",
+      "reviewed": false
+    },
+    {
+      "id": "travel-03",
+      "en": "Where is the bus stop?",
+      "speaker": "any",
+      "text": "¿Dónde está la parada del autobús?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-04",
+      "en": "Where is the train station?",
+      "speaker": "any",
+      "text": "¿Dónde está la estación de tren?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-05",
+      "en": "A ticket to downtown, please",
+      "speaker": "any",
+      "text": "Un boleto al centro, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-06",
+      "en": "What time does it leave?",
+      "speaker": "any",
+      "text": "¿A qué hora sale?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-07",
+      "en": "Is it far?",
+      "speaker": "any",
+      "text": "¿Está lejos?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-08",
+      "en": "Is it near here?",
+      "speaker": "any",
+      "text": "¿Está cerca de aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-09",
+      "en": "Turn left",
+      "speaker": "any",
+      "formal": "Gire a la izquierda",
+      "casual": "Gira a la izquierda",
+      "reviewed": false
+    },
+    {
+      "id": "travel-10",
+      "en": "Turn right",
+      "speaker": "any",
+      "formal": "Gire a la derecha",
+      "casual": "Gira a la derecha",
+      "reviewed": false
+    },
+    {
+      "id": "travel-11",
+      "en": "Go straight ahead",
+      "speaker": "any",
+      "formal": "Siga derecho",
+      "casual": "Sigue derecho",
+      "reviewed": false
+    },
+    {
+      "id": "travel-12",
+      "en": "Stop here, please",
+      "speaker": "any",
+      "formal": "Pare aquí, por favor",
+      "casual": "Para aquí, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-13",
+      "en": "I don't know where I am",
+      "speaker": "any",
+      "text": "No sé dónde estoy",
+      "reviewed": false
+    },
+    {
+      "id": "travel-14",
+      "en": "Where is the airport?",
+      "speaker": "any",
+      "text": "¿Dónde está el aeropuerto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-15",
+      "en": "Can you help me?",
+      "speaker": "any",
+      "formal": "¿Me puede ayudar?",
+      "casual": "¿Me puedes ayudar?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-16",
+      "en": "Which bus goes downtown?",
+      "speaker": "any",
+      "text": "¿Qué autobús va al centro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-17",
+      "en": "I have a reservation",
+      "speaker": "any",
+      "text": "Tengo una reservación",
+      "reviewed": false
+    },
+    {
+      "id": "travel-18",
+      "en": "Can you show me on the map?",
+      "speaker": "any",
+      "formal": "¿Me lo puede mostrar en el mapa?",
+      "casual": "¿Me lo puedes mostrar en el mapa?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-19",
+      "en": "Where can I get a taxi?",
+      "speaker": "any",
+      "text": "¿Dónde puedo tomar un taxi?",
+      "reviewed": false
+    }
+  ]
+}

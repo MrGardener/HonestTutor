@@ -1,0 +1,58 @@
+[
+  {
+    "id": "everyday",
+    "name": "Everyday basics",
+    "icon": "👋",
+    "order": 0,
+    "hasSpeakers": false
+  },
+  {
+    "id": "food",
+    "name": "Food & restaurant",
+    "icon": "🍽️",
+    "order": 1,
+    "hasSpeakers": false
+  },
+  {
+    "id": "health",
+    "name": "Health & doctor",
+    "icon": "🩺",
+    "order": 2,
+    "hasSpeakers": false
+  },
+  {
+    "id": "travel",
+    "name": "Travel & transport",
+    "icon": "🚌",
+    "order": 3,
+    "hasSpeakers": false
+  },
+  {
+    "id": "pt",
+    "name": "Physical therapy tasks & questions",
+    "icon": "🦵",
+    "order": 4,
+    "hasSpeakers": true
+  },
+  {
+    "id": "body",
+    "name": "Body parts",
+    "icon": "🧍",
+    "order": 5,
+    "hasSpeakers": true
+  },
+  {
+    "id": "smalltalk",
+    "name": "Silence-breakers",
+    "icon": "💬",
+    "order": 6,
+    "hasSpeakers": false
+  },
+  {
+    "id": "worker",
+    "name": "Instructions for a healthcare worker",
+    "icon": "🏥",
+    "order": 7,
+    "hasSpeakers": false
+  }
+]

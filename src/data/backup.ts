@@ -65,7 +65,7 @@ export function parseBackup(text: string): BackupFile {
     settings: isObj(data.settings) ? (data.settings as unknown as Settings) : undefined,
     topics,
     phrases,
-    cards: cards.map((c) => ({ playCount: 0, favorite: false, formality: 'auto', source: 'mymemory', ...c })),
+    cards: cards.map((c) => ({ ...c, playCount: c.playCount ?? 0, favorite: !!c.favorite, formality: c.formality ?? 'auto', source: c.source ?? 'mymemory' })),
   };
 }
 

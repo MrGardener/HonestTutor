@@ -1,0 +1,149 @@
+{
+  "id": "food",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "food-01",
+      "en": "I would like a coffee, please",
+      "speaker": "any",
+      "text": "Quisiera un café, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-02",
+      "en": "The check, please",
+      "speaker": "any",
+      "text": "La cuenta, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-03",
+      "en": "Does this have nuts?",
+      "speaker": "any",
+      "text": "¿Esto tiene nueces?",
+      "reviewed": false
+    },
+    {
+      "id": "food-04",
+      "en": "A table for two, please",
+      "speaker": "any",
+      "text": "Una mesa para dos, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-05",
+      "en": "Can you bring me the menu?",
+      "speaker": "any",
+      "formal": "¿Me puede traer el menú?",
+      "casual": "¿Me puedes traer el menú?",
+      "reviewed": false
+    },
+    {
+      "id": "food-06",
+      "en": "What do you recommend?",
+      "speaker": "any",
+      "formal": "¿Qué me recomienda?",
+      "casual": "¿Qué me recomiendas?",
+      "reviewed": false
+    },
+    {
+      "id": "food-07",
+      "en": "I don't eat meat",
+      "speaker": "any",
+      "text": "No como carne",
+      "reviewed": false
+    },
+    {
+      "id": "food-08",
+      "en": "Water, please",
+      "speaker": "any",
+      "text": "Agua, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-09",
+      "en": "Without ice, please",
+      "speaker": "any",
+      "text": "Sin hielo, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-10",
+      "en": "It's delicious",
+      "speaker": "any",
+      "text": "Está delicioso",
+      "reviewed": false
+    },
+    {
+      "id": "food-11",
+      "en": "I have a shellfish allergy",
+      "speaker": "any",
+      "text": "Tengo alergia a los mariscos",
+      "reviewed": false
+    },
+    {
+      "id": "food-12",
+      "en": "Is it spicy?",
+      "speaker": "any",
+      "text": "¿Es picante?",
+      "reviewed": false
+    },
+    {
+      "id": "food-13",
+      "en": "Not too spicy, please",
+      "speaker": "any",
+      "text": "No muy picante, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-14",
+      "en": "Can you bring me more bread?",
+      "speaker": "any",
+      "formal": "¿Me puede traer más pan?",
+      "casual": "¿Me puedes traer más pan?",
+      "reviewed": false
+    },
+    {
+      "id": "food-15",
+      "en": "To go, please",
+      "speaker": "any",
+      "text": "Para llevar, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-16",
+      "en": "Where can I pay?",
+      "speaker": "any",
+      "text": "¿Dónde puedo pagar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-17",
+      "en": "Do you take cards?",
+      "speaker": "any",
+      "text": "¿Aceptan tarjeta?",
+      "reviewed": false
+    },
+    {
+      "id": "food-18",
+      "en": "I'm hungry",
+      "speaker": "any",
+      "text": "Tengo hambre",
+      "reviewed": false
+    },
+    {
+      "id": "food-19",
+      "en": "I'm thirsty",
+      "speaker": "any",
+      "text": "Tengo sed",
+      "reviewed": false
+    },
+    {
+      "id": "food-20",
+      "en": "What time is lunch?",
+      "speaker": "any",
+      "text": "¿A qué hora es el almuerzo?",
+      "reviewed": false
+    }
+  ]
+}

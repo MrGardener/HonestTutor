@@ -1,0 +1,140 @@
+{
+  "id": "health",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "health-01",
+      "en": "I need a doctor",
+      "speaker": "any",
+      "text": "Necesito un médico",
+      "reviewed": false
+    },
+    {
+      "id": "health-02",
+      "en": "I am allergic to penicillin",
+      "speaker": "any",
+      "text": "Tengo alergia a la penicilina",
+      "reviewed": false
+    },
+    {
+      "id": "health-03",
+      "en": "Where is the pharmacy?",
+      "speaker": "any",
+      "text": "¿Dónde está la farmacia?",
+      "reviewed": false
+    },
+    {
+      "id": "health-04",
+      "en": "Call an ambulance",
+      "speaker": "any",
+      "formal": "Llame a una ambulancia",
+      "casual": "Llama a una ambulancia",
+      "reviewed": false
+    },
+    {
+      "id": "health-05",
+      "en": "It's an emergency",
+      "speaker": "any",
+      "text": "Es una emergencia",
+      "reviewed": false
+    },
+    {
+      "id": "health-06",
+      "en": "I have a fever",
+      "speaker": "any",
+      "text": "Tengo fiebre",
+      "reviewed": false
+    },
+    {
+      "id": "health-07",
+      "en": "I have a headache",
+      "speaker": "any",
+      "text": "Me duele la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "health-08",
+      "en": "My stomach hurts",
+      "speaker": "any",
+      "text": "Me duele el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "health-09",
+      "en": "I feel sick",
+      "speaker": "any",
+      "text": "Me siento mal",
+      "reviewed": false
+    },
+    {
+      "id": "health-10",
+      "en": "I take medicine for blood pressure",
+      "speaker": "any",
+      "text": "Tomo medicina para la presión",
+      "reviewed": false
+    },
+    {
+      "id": "health-11",
+      "en": "I have diabetes",
+      "speaker": "any",
+      "text": "Tengo diabetes",
+      "reviewed": false
+    },
+    {
+      "id": "health-12",
+      "en": "Where is the hospital?",
+      "speaker": "any",
+      "text": "¿Dónde está el hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "health-13",
+      "en": "I need more of my medicine",
+      "speaker": "any",
+      "text": "Necesito más de mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "health-14",
+      "en": "How many times a day?",
+      "speaker": "any",
+      "text": "¿Cuántas veces al día?",
+      "reviewed": false
+    },
+    {
+      "id": "health-15",
+      "en": "Before or after eating?",
+      "speaker": "any",
+      "text": "¿Antes o después de comer?",
+      "reviewed": false
+    },
+    {
+      "id": "health-16",
+      "en": "I have an appointment",
+      "speaker": "any",
+      "text": "Tengo una cita",
+      "reviewed": false
+    },
+    {
+      "id": "health-17",
+      "en": "I have a cough",
+      "speaker": "any",
+      "text": "Tengo tos",
+      "reviewed": false
+    },
+    {
+      "id": "health-18",
+      "en": "I can't sleep",
+      "speaker": "any",
+      "text": "No puedo dormir",
+      "reviewed": false
+    },
+    {
+      "id": "health-19",
+      "en": "Is it serious?",
+      "speaker": "any",
+      "text": "¿Es grave?",
+      "reviewed": false
+    }
+  ]
+}

@@ -13,6 +13,8 @@ export interface Settings {
   voiceByLang: Record<string, string>;
   hiddenTopicIds: string[];
   onboarded: boolean;
+  /** Slow speech toggle on the practice screen (remembered). */
+  slow: boolean;
   lastBackupAt?: string;
 }
 
@@ -70,4 +72,5 @@ export const DEFAULT_SETTINGS: Settings = {
   voiceByLang: {},
   hiddenTopicIds: [],
   onboarded: false,
+  slow: false,
 };

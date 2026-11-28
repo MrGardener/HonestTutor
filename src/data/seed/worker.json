@@ -1,0 +1,146 @@
+{
+  "id": "worker",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "worker-01",
+      "en": "Please speak slowly",
+      "speaker": "patient",
+      "formal": "Por favor, hable despacio",
+      "casual": "Por favor, habla despacio",
+      "reviewed": false
+    },
+    {
+      "id": "worker-02",
+      "en": "I take these medicines",
+      "speaker": "patient",
+      "text": "Tomo estas medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-03",
+      "en": "Can you write it down?",
+      "speaker": "patient",
+      "formal": "¿Me lo puede escribir?",
+      "casual": "¿Me lo puedes escribir?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-04",
+      "en": "I need an interpreter",
+      "speaker": "patient",
+      "text": "Necesito un intérprete",
+      "reviewed": false
+    },
+    {
+      "id": "worker-05",
+      "en": "Please explain it again",
+      "speaker": "patient",
+      "formal": "Por favor, explíquemelo otra vez",
+      "casual": "Por favor, explícamelo otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "worker-06",
+      "en": "I don't understand the instructions",
+      "speaker": "patient",
+      "text": "No entiendo las instrucciones",
+      "reviewed": false
+    },
+    {
+      "id": "worker-07",
+      "en": "Can you show me?",
+      "speaker": "patient",
+      "formal": "¿Me puede enseñar?",
+      "casual": "¿Me puedes enseñar?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-08",
+      "en": "I am allergic to latex",
+      "speaker": "patient",
+      "text": "Tengo alergia al látex",
+      "reviewed": false
+    },
+    {
+      "id": "worker-09",
+      "en": "I have pain here",
+      "speaker": "patient",
+      "text": "Tengo dolor aquí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-10",
+      "en": "Please call my family",
+      "speaker": "patient",
+      "formal": "Por favor, llame a mi familia",
+      "casual": "Por favor, llama a mi familia",
+      "reviewed": false
+    },
+    {
+      "id": "worker-11",
+      "en": "When can I go home?",
+      "speaker": "patient",
+      "text": "¿Cuándo me puedo ir a casa?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-12",
+      "en": "I need to use the bathroom",
+      "speaker": "patient",
+      "text": "Necesito ir al baño",
+      "reviewed": false
+    },
+    {
+      "id": "worker-13",
+      "en": "I'm cold",
+      "speaker": "patient",
+      "text": "Tengo frío",
+      "reviewed": false
+    },
+    {
+      "id": "worker-14",
+      "en": "Can I have some water?",
+      "speaker": "patient",
+      "formal": "¿Me puede dar agua?",
+      "casual": "¿Me puedes dar agua?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-15",
+      "en": "What is this medicine for?",
+      "speaker": "patient",
+      "text": "¿Para qué es esta medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-16",
+      "en": "Please wait a moment",
+      "speaker": "patient",
+      "formal": "Espere un momento, por favor",
+      "casual": "Espera un momento, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-17",
+      "en": "Gently, please",
+      "speaker": "patient",
+      "text": "Con cuidado, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-18",
+      "en": "I need my glasses",
+      "speaker": "patient",
+      "text": "Necesito mis lentes",
+      "reviewed": false
+    },
+    {
+      "id": "worker-19",
+      "en": "I can't hear well",
+      "speaker": "patient",
+      "text": "No oigo bien",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "pt",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "pt-01",
+      "en": "Does this hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele esto?",
+      "casual": "¿Te duele esto?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-02",
+      "en": "On a scale of zero to ten, how bad is the pain?",
+      "speaker": "me",
+      "formal": "Del cero al diez, ¿qué tan fuerte es su dolor?",
+      "casual": "Del cero al diez, ¿qué tan fuerte es tu dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-03",
+      "en": "Point to where it hurts",
+      "speaker": "me",
+      "formal": "Señale dónde le duele",
+      "casual": "Señala dónde te duele",
+      "reviewed": false
+    },
+    {
+      "id": "pt-04",
+      "en": "Lift your right arm",
+      "speaker": "me",
+      "formal": "Levante el brazo derecho",
+      "casual": "Levanta el brazo derecho",
+      "reviewed": false
+    },
+    {
+      "id": "pt-05",
+      "en": "Bend your knee",
+      "speaker": "me",
+      "formal": "Doble la rodilla",
+      "casual": "Dobla la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-06",
+      "en": "Straighten your leg",
+      "speaker": "me",
+      "formal": "Estire la pierna",
+      "casual": "Estira la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-07",
+      "en": "Hold for five seconds",
+      "speaker": "me",
+      "formal": "Manténgalo cinco segundos",
+      "casual": "Mantenlo cinco segundos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-08",
+      "en": "Relax",
+      "speaker": "me",
+      "formal": "Relájese",
+      "casual": "Relájate",
+      "reviewed": false
+    },
+    {
+      "id": "pt-09",
+      "en": "Take a deep breath",
+      "speaker": "me",
+      "formal": "Respire profundo",
+      "casual": "Respira profundo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-10",
+      "en": "Stand up slowly",
+      "speaker": "me",
+      "formal": "Levántese despacio",
+      "casual": "Levántate despacio",
+      "reviewed": false
+    },
+    {
+      "id": "pt-11",
+      "en": "Sit down, please",
+      "speaker": "me",
+      "formal": "Siéntese, por favor",
+      "casual": "Siéntate, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-12",
+      "en": "Lie on your back",
+      "speaker": "me",
+      "formal": "Acuéstese boca arriba",
+      "casual": "Acuéstate boca arriba",
+      "reviewed": false
+    },
+    {
+      "id": "pt-13",
+      "en": "Push against my hand",
+      "speaker": "me",
+      "formal": "Empuje contra mi mano",
+      "casual": "Empuja contra mi mano",
+      "reviewed": false
+    },
+    {
+      "id": "pt-14",
+      "en": "Let's do ten repetitions",
+      "speaker": "me",
+      "text": "Vamos a hacer diez repeticiones",
+      "reviewed": false
+    },
+    {
+      "id": "pt-15",
+      "en": "Let's walk to the end of the hall",
+      "speaker": "me",
+      "text": "Vamos a caminar hasta el final del pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-16",
+      "en": "Use the walker",
+      "speaker": "me",
+      "formal": "Use la andadera",
+      "casual": "Usa la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "pt-17",
+      "en": "Tell me if you feel dizzy",
+      "speaker": "me",
+      "formal": "Dígame si siente mareo",
+      "casual": "Dime si sientes mareo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-18",
+      "en": "Do you need to rest?",
+      "speaker": "me",
+      "formal": "¿Necesita descansar?",
+      "casual": "¿Necesitas descansar?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-19",
+      "en": "Very good!",
+      "speaker": "me",
+      "text": "¡Muy bien!",
+      "reviewed": false
+    },
+    {
+      "id": "pt-20",
+      "en": "It hurts here",
+      "speaker": "patient",
+      "text": "Me duele aquí",
+      "reviewed": false
+    },
+    {
+      "id": "pt-21",
+      "en": "The pain is sharp",
+      "speaker": "patient",
+      "text": "El dolor es agudo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-22",
+      "en": "The pain comes and goes",
+      "speaker": "patient",
+      "text": "El dolor va y viene",
+      "reviewed": false
+    },
+    {
+      "id": "pt-23",
+      "en": "I feel dizzy",
+      "speaker": "patient",
+      "text": "Siento mareo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-24",
+      "en": "I need to rest",
+      "speaker": "patient",
+      "text": "Necesito descansar",
+      "reviewed": false
+    },
+    {
+      "id": "pt-25",
+      "en": "I can't move it",
+      "speaker": "patient",
+      "text": "No lo puedo mover",
+      "reviewed": false
+    }
+  ]
+}
