@@ -279,8 +279,8 @@
       "id": "home-40",
       "en": "the kitchen sink",
       "speaker": "any",
-      "text": "el fregadero",
-      "reviewed": false
+      "text": "el lavamanos",
+      "reviewed": true
     },
     {
       "id": "home-41",
