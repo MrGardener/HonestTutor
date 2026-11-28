@@ -1,13 +1,40 @@
 {
   "id": "everyday",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
     {
-      "id": "everyday-01",
-      "en": "Hello, how are you?",
+      "id": "everyday-22",
+      "en": "Hello",
       "speaker": "any",
-      "formal": "Hola, ¿cómo está?",
-      "casual": "Hola, ¿cómo estás?",
+      "text": "Hola",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-23",
+      "en": "Thank you",
+      "speaker": "any",
+      "text": "Gracias",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-07",
+      "en": "Please",
+      "speaker": "any",
+      "text": "Por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-24",
+      "en": "Yes",
+      "speaker": "any",
+      "text": "Sí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-25",
+      "en": "No",
+      "speaker": "any",
+      "text": "No",
       "reviewed": false
     },
     {
@@ -18,17 +45,26 @@
       "reviewed": false
     },
     {
-      "id": "everyday-03",
-      "en": "Good afternoon",
+      "id": "everyday-01",
+      "en": "Hello, how are you?",
       "speaker": "any",
-      "text": "Buenas tardes",
+      "formal": "Hola, ¿cómo está?",
+      "casual": "Hola, ¿cómo estás?",
       "reviewed": false
     },
     {
-      "id": "everyday-04",
-      "en": "Good night",
+      "id": "everyday-26",
+      "en": "Fine, thank you",
       "speaker": "any",
-      "text": "Buenas noches",
+      "text": "Bien, gracias",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-27",
+      "en": "And you?",
+      "speaker": "any",
+      "formal": "¿Y usted?",
+      "casual": "¿Y tú?",
       "reviewed": false
     },
     {
@@ -43,13 +79,6 @@
       "en": "You're welcome",
       "speaker": "any",
       "text": "De nada",
-      "reviewed": false
-    },
-    {
-      "id": "everyday-07",
-      "en": "Please",
-      "speaker": "any",
-      "text": "Por favor",
       "reviewed": false
     },
     {
@@ -68,10 +97,38 @@
       "reviewed": false
     },
     {
-      "id": "everyday-10",
-      "en": "Yes, of course",
+      "id": "everyday-03",
+      "en": "Good afternoon",
       "speaker": "any",
-      "text": "Sí, claro",
+      "text": "Buenas tardes",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-04",
+      "en": "Good night",
+      "speaker": "any",
+      "text": "Buenas noches",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-18",
+      "en": "Goodbye",
+      "speaker": "any",
+      "text": "Adiós",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-17",
+      "en": "See you later",
+      "speaker": "any",
+      "text": "Hasta luego",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-28",
+      "en": "See you tomorrow",
+      "speaker": "any",
+      "text": "Hasta mañana",
       "reviewed": false
     },
     {
@@ -82,11 +139,68 @@
       "reviewed": false
     },
     {
+      "id": "everyday-29",
+      "en": "I understand",
+      "speaker": "any",
+      "text": "Entiendo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-30",
+      "en": "I don't know",
+      "speaker": "any",
+      "text": "No sé",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-31",
+      "en": "OK",
+      "speaker": "any",
+      "text": "Está bien",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-32",
+      "en": "Very good",
+      "speaker": "any",
+      "text": "Muy bien",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-10",
+      "en": "Yes, of course",
+      "speaker": "any",
+      "text": "Sí, claro",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-33",
+      "en": "No problem",
+      "speaker": "any",
+      "text": "No hay problema",
+      "reviewed": false
+    },
+    {
       "id": "everyday-12",
       "en": "Can you repeat that more slowly?",
       "speaker": "any",
       "formal": "¿Puede repetirlo más despacio?",
       "casual": "¿Puedes repetirlo más despacio?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-34",
+      "en": "Can you speak more slowly?",
+      "speaker": "any",
+      "formal": "¿Puede hablar más despacio?",
+      "casual": "¿Puedes hablar más despacio?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-35",
+      "en": "Again, please",
+      "speaker": "any",
+      "text": "Otra vez, por favor",
       "reviewed": false
     },
     {
@@ -105,6 +219,20 @@
       "reviewed": false
     },
     {
+      "id": "everyday-36",
+      "en": "How do you say this in Spanish?",
+      "speaker": "any",
+      "text": "¿Cómo se dice esto en español?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-37",
+      "en": "What does it mean?",
+      "speaker": "any",
+      "text": "¿Qué significa?",
+      "reviewed": false
+    },
+    {
       "id": "everyday-15",
       "en": "What is your name?",
       "speaker": "any",
@@ -120,17 +248,90 @@
       "reviewed": false
     },
     {
-      "id": "everyday-17",
-      "en": "See you later",
+      "id": "everyday-20",
+      "en": "One moment, please",
       "speaker": "any",
-      "text": "Hasta luego",
+      "text": "Un momento, por favor",
       "reviewed": false
     },
     {
-      "id": "everyday-18",
-      "en": "Goodbye",
+      "id": "everyday-38",
+      "en": "Wait a moment",
       "speaker": "any",
-      "text": "Adiós",
+      "formal": "Espere un momento",
+      "casual": "Espera un momento",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-39",
+      "en": "Come in, please",
+      "speaker": "any",
+      "formal": "Pase, por favor",
+      "casual": "Pasa, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-40",
+      "en": "Have a seat",
+      "speaker": "any",
+      "formal": "Tome asiento",
+      "casual": "Toma asiento",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-41",
+      "en": "Excuse me, may I pass?",
+      "speaker": "any",
+      "text": "Con permiso",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-21",
+      "en": "Where is the bathroom?",
+      "speaker": "any",
+      "text": "¿Dónde está el baño?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-42",
+      "en": "I need help",
+      "speaker": "any",
+      "text": "Necesito ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-43",
+      "en": "What's wrong?",
+      "speaker": "any",
+      "text": "¿Qué pasa?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-44",
+      "en": "Everything is fine",
+      "speaker": "any",
+      "text": "Todo está bien",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-45",
+      "en": "That's right",
+      "speaker": "any",
+      "text": "Así es",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-46",
+      "en": "What time is it?",
+      "speaker": "any",
+      "text": "¿Qué hora es?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-47",
+      "en": "Let's go",
+      "speaker": "any",
+      "text": "Vamos",
       "reviewed": false
     },
     {
@@ -142,17 +343,53 @@
       "reviewed": false
     },
     {
-      "id": "everyday-20",
-      "en": "One moment, please",
+      "id": "everyday-48",
+      "en": "Have a good weekend",
       "speaker": "any",
-      "text": "Un momento, por favor",
+      "text": "Buen fin de semana",
       "reviewed": false
     },
     {
-      "id": "everyday-21",
-      "en": "Where is the bathroom?",
+      "id": "everyday-49",
+      "en": "Take care",
       "speaker": "any",
-      "text": "¿Dónde está el baño?",
+      "formal": "Cuídese",
+      "casual": "Cuídate",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-50",
+      "en": "Bless you",
+      "speaker": "any",
+      "text": "Salud",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-51",
+      "en": "Good luck",
+      "speaker": "any",
+      "text": "Buena suerte",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-52",
+      "en": "Congratulations",
+      "speaker": "any",
+      "text": "Felicidades",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-53",
+      "en": "Happy birthday",
+      "speaker": "any",
+      "text": "Feliz cumpleaños",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-54",
+      "en": "Sorry I'm late",
+      "speaker": "any",
+      "text": "Perdón por llegar tarde",
       "reviewed": false
     }
   ]

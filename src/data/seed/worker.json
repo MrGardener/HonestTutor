@@ -1,20 +1,20 @@
 {
   "id": "worker",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
+    {
+      "id": "worker-04",
+      "en": "I need an interpreter",
+      "speaker": "patient",
+      "text": "Necesito un intérprete",
+      "reviewed": false
+    },
     {
       "id": "worker-01",
       "en": "Please speak slowly",
       "speaker": "patient",
       "formal": "Por favor, hable despacio",
       "casual": "Por favor, habla despacio",
-      "reviewed": false
-    },
-    {
-      "id": "worker-02",
-      "en": "I take these medicines",
-      "speaker": "patient",
-      "text": "Tomo estas medicinas",
       "reviewed": false
     },
     {
@@ -26,10 +26,123 @@
       "reviewed": false
     },
     {
-      "id": "worker-04",
-      "en": "I need an interpreter",
+      "id": "worker-09",
+      "en": "I have pain here",
       "speaker": "patient",
-      "text": "Necesito un intérprete",
+      "text": "Tengo dolor aquí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-12",
+      "en": "I need to use the bathroom",
+      "speaker": "patient",
+      "text": "Necesito ir al baño",
+      "reviewed": false
+    },
+    {
+      "id": "worker-14",
+      "en": "Can I have some water?",
+      "speaker": "patient",
+      "formal": "¿Me puede dar agua?",
+      "casual": "¿Me puedes dar agua?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-20",
+      "en": "I need the nurse",
+      "speaker": "patient",
+      "text": "Necesito a la enfermera",
+      "reviewed": false
+    },
+    {
+      "id": "worker-21",
+      "en": "I need pain medicine",
+      "speaker": "patient",
+      "text": "Necesito medicina para el dolor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-22",
+      "en": "The pain is worse",
+      "speaker": "patient",
+      "text": "El dolor está peor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-02",
+      "en": "I take these medicines",
+      "speaker": "patient",
+      "text": "Tomo estas medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-15",
+      "en": "What is this medicine for?",
+      "speaker": "patient",
+      "text": "¿Para qué es esta medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-23",
+      "en": "I already took my medicine",
+      "speaker": "patient",
+      "text": "Ya tomé mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-24",
+      "en": "I haven't taken my medicine",
+      "speaker": "patient",
+      "text": "No he tomado mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-25",
+      "en": "This medicine makes me sick",
+      "speaker": "patient",
+      "text": "Esta medicina me cae mal",
+      "reviewed": false
+    },
+    {
+      "id": "worker-26",
+      "en": "I feel nauseous",
+      "speaker": "patient",
+      "text": "Tengo náuseas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-27",
+      "en": "I need help to get up",
+      "speaker": "patient",
+      "text": "Necesito ayuda para levantarme",
+      "reviewed": false
+    },
+    {
+      "id": "worker-28",
+      "en": "I want to sit up",
+      "speaker": "patient",
+      "text": "Quiero sentarme",
+      "reviewed": false
+    },
+    {
+      "id": "worker-29",
+      "en": "I want to lie down",
+      "speaker": "patient",
+      "text": "Quiero acostarme",
+      "reviewed": false
+    },
+    {
+      "id": "worker-30",
+      "en": "I need to change position",
+      "speaker": "patient",
+      "text": "Necesito cambiar de posición",
+      "reviewed": false
+    },
+    {
+      "id": "worker-11",
+      "en": "When can I go home?",
+      "speaker": "patient",
+      "text": "¿Cuándo me puedo ir a casa?",
       "reviewed": false
     },
     {
@@ -56,17 +169,10 @@
       "reviewed": false
     },
     {
-      "id": "worker-08",
-      "en": "I am allergic to latex",
+      "id": "worker-31",
+      "en": "Is this normal?",
       "speaker": "patient",
-      "text": "Tengo alergia al látex",
-      "reviewed": false
-    },
-    {
-      "id": "worker-09",
-      "en": "I have pain here",
-      "speaker": "patient",
-      "text": "Tengo dolor aquí",
+      "text": "¿Esto es normal?",
       "reviewed": false
     },
     {
@@ -78,20 +184,6 @@
       "reviewed": false
     },
     {
-      "id": "worker-11",
-      "en": "When can I go home?",
-      "speaker": "patient",
-      "text": "¿Cuándo me puedo ir a casa?",
-      "reviewed": false
-    },
-    {
-      "id": "worker-12",
-      "en": "I need to use the bathroom",
-      "speaker": "patient",
-      "text": "Necesito ir al baño",
-      "reviewed": false
-    },
-    {
       "id": "worker-13",
       "en": "I'm cold",
       "speaker": "patient",
@@ -99,18 +191,18 @@
       "reviewed": false
     },
     {
-      "id": "worker-14",
-      "en": "Can I have some water?",
+      "id": "worker-32",
+      "en": "I'm hot",
       "speaker": "patient",
-      "formal": "¿Me puede dar agua?",
-      "casual": "¿Me puedes dar agua?",
+      "text": "Tengo calor",
       "reviewed": false
     },
     {
-      "id": "worker-15",
-      "en": "What is this medicine for?",
+      "id": "worker-33",
+      "en": "Can I have another blanket?",
       "speaker": "patient",
-      "text": "¿Para qué es esta medicina?",
+      "formal": "¿Me puede dar otra cobija?",
+      "casual": "¿Me puedes dar otra cobija?",
       "reviewed": false
     },
     {
@@ -129,6 +221,13 @@
       "reviewed": false
     },
     {
+      "id": "worker-08",
+      "en": "I am allergic to latex",
+      "speaker": "patient",
+      "text": "Tengo alergia al látex",
+      "reviewed": false
+    },
+    {
       "id": "worker-18",
       "en": "I need my glasses",
       "speaker": "patient",
@@ -140,6 +239,146 @@
       "en": "I can't hear well",
       "speaker": "patient",
       "text": "No oigo bien",
+      "reviewed": false
+    },
+    {
+      "id": "worker-34",
+      "en": "I need my hearing aid",
+      "speaker": "patient",
+      "text": "Necesito mi aparato para oír",
+      "reviewed": false
+    },
+    {
+      "id": "worker-35",
+      "en": "When will the doctor come?",
+      "speaker": "patient",
+      "text": "¿Cuándo viene el doctor?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-36",
+      "en": "Who is my doctor?",
+      "speaker": "patient",
+      "text": "¿Quién es mi doctor?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-37",
+      "en": "What are the test results?",
+      "speaker": "patient",
+      "text": "¿Cuáles son los resultados de los exámenes?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-38",
+      "en": "What should I eat?",
+      "speaker": "patient",
+      "text": "¿Qué debo comer?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-39",
+      "en": "When is the food coming?",
+      "speaker": "patient",
+      "text": "¿A qué hora traen la comida?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-40",
+      "en": "Can I take a shower?",
+      "speaker": "patient",
+      "text": "¿Me puedo bañar?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-41",
+      "en": "I didn't sleep well",
+      "speaker": "patient",
+      "text": "No dormí bien",
+      "reviewed": false
+    },
+    {
+      "id": "worker-42",
+      "en": "Can you raise the bed?",
+      "speaker": "patient",
+      "formal": "¿Puede subir la cama?",
+      "casual": "¿Puedes subir la cama?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-43",
+      "en": "Can you lower the bed?",
+      "speaker": "patient",
+      "formal": "¿Puede bajar la cama?",
+      "casual": "¿Puedes bajar la cama?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-44",
+      "en": "Can you turn off the light?",
+      "speaker": "patient",
+      "formal": "¿Puede apagar la luz?",
+      "casual": "¿Puedes apagar la luz?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-45",
+      "en": "Can you close the door?",
+      "speaker": "patient",
+      "formal": "¿Puede cerrar la puerta?",
+      "casual": "¿Puedes cerrar la puerta?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-46",
+      "en": "Where is my phone?",
+      "speaker": "patient",
+      "text": "¿Dónde está mi teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-47",
+      "en": "I need privacy, please",
+      "speaker": "patient",
+      "text": "Necesito privacidad, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-48",
+      "en": "Please knock before coming in",
+      "speaker": "patient",
+      "formal": "Por favor, toque antes de entrar",
+      "casual": "Por favor, toca antes de entrar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-49",
+      "en": "I want to talk with my family first",
+      "speaker": "patient",
+      "text": "Quiero hablar primero con mi familia",
+      "reviewed": false
+    },
+    {
+      "id": "worker-50",
+      "en": "My daughter will come later",
+      "speaker": "patient",
+      "text": "Mi hija va a venir más tarde",
+      "reviewed": false
+    },
+    {
+      "id": "worker-51",
+      "en": "Thank you for your help",
+      "speaker": "patient",
+      "formal": "Gracias por su ayuda",
+      "casual": "Gracias por tu ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "worker-52",
+      "en": "You are very kind",
+      "speaker": "patient",
+      "formal": "Es muy amable",
+      "casual": "Eres muy amable",
       "reviewed": false
     }
   ]

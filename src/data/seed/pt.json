@@ -1,6 +1,6 @@
 {
   "id": "pt",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
     {
       "id": "pt-01",
@@ -8,6 +8,14 @@
       "speaker": "me",
       "formal": "¿Le duele esto?",
       "casual": "¿Te duele esto?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-26",
+      "en": "How are you feeling today?",
+      "speaker": "me",
+      "formal": "¿Cómo se siente hoy?",
+      "casual": "¿Cómo te sientes hoy?",
       "reviewed": false
     },
     {
@@ -19,43 +27,10 @@
       "reviewed": false
     },
     {
-      "id": "pt-03",
-      "en": "Point to where it hurts",
-      "speaker": "me",
-      "formal": "Señale dónde le duele",
-      "casual": "Señala dónde te duele",
-      "reviewed": false
-    },
-    {
-      "id": "pt-04",
-      "en": "Lift your right arm",
-      "speaker": "me",
-      "formal": "Levante el brazo derecho",
-      "casual": "Levanta el brazo derecho",
-      "reviewed": false
-    },
-    {
-      "id": "pt-05",
-      "en": "Bend your knee",
-      "speaker": "me",
-      "formal": "Doble la rodilla",
-      "casual": "Dobla la rodilla",
-      "reviewed": false
-    },
-    {
-      "id": "pt-06",
-      "en": "Straighten your leg",
-      "speaker": "me",
-      "formal": "Estire la pierna",
-      "casual": "Estira la pierna",
-      "reviewed": false
-    },
-    {
-      "id": "pt-07",
-      "en": "Hold for five seconds",
-      "speaker": "me",
-      "formal": "Manténgalo cinco segundos",
-      "casual": "Mantenlo cinco segundos",
+      "id": "pt-20",
+      "en": "It hurts here",
+      "speaker": "patient",
+      "text": "Me duele aquí",
       "reviewed": false
     },
     {
@@ -67,6 +42,20 @@
       "reviewed": false
     },
     {
+      "id": "pt-19",
+      "en": "Very good!",
+      "speaker": "me",
+      "text": "¡Muy bien!",
+      "reviewed": false
+    },
+    {
+      "id": "pt-27",
+      "en": "Good job!",
+      "speaker": "me",
+      "text": "¡Buen trabajo!",
+      "reviewed": false
+    },
+    {
       "id": "pt-09",
       "en": "Take a deep breath",
       "speaker": "me",
@@ -75,57 +64,17 @@
       "reviewed": false
     },
     {
-      "id": "pt-10",
-      "en": "Stand up slowly",
+      "id": "pt-28",
+      "en": "Slowly",
       "speaker": "me",
-      "formal": "Levántese despacio",
-      "casual": "Levántate despacio",
+      "text": "Despacio",
       "reviewed": false
     },
     {
-      "id": "pt-11",
-      "en": "Sit down, please",
+      "id": "pt-29",
+      "en": "One more time",
       "speaker": "me",
-      "formal": "Siéntese, por favor",
-      "casual": "Siéntate, por favor",
-      "reviewed": false
-    },
-    {
-      "id": "pt-12",
-      "en": "Lie on your back",
-      "speaker": "me",
-      "formal": "Acuéstese boca arriba",
-      "casual": "Acuéstate boca arriba",
-      "reviewed": false
-    },
-    {
-      "id": "pt-13",
-      "en": "Push against my hand",
-      "speaker": "me",
-      "formal": "Empuje contra mi mano",
-      "casual": "Empuja contra mi mano",
-      "reviewed": false
-    },
-    {
-      "id": "pt-14",
-      "en": "Let's do ten repetitions",
-      "speaker": "me",
-      "text": "Vamos a hacer diez repeticiones",
-      "reviewed": false
-    },
-    {
-      "id": "pt-15",
-      "en": "Let's walk to the end of the hall",
-      "speaker": "me",
-      "text": "Vamos a caminar hasta el final del pasillo",
-      "reviewed": false
-    },
-    {
-      "id": "pt-16",
-      "en": "Use the walker",
-      "speaker": "me",
-      "formal": "Use la andadera",
-      "casual": "Usa la andadera",
+      "text": "Una vez más",
       "reviewed": false
     },
     {
@@ -145,17 +94,110 @@
       "reviewed": false
     },
     {
-      "id": "pt-19",
-      "en": "Very good!",
-      "speaker": "me",
-      "text": "¡Muy bien!",
+      "id": "pt-24",
+      "en": "I need to rest",
+      "speaker": "patient",
+      "text": "Necesito descansar",
       "reviewed": false
     },
     {
-      "id": "pt-20",
-      "en": "It hurts here",
+      "id": "pt-03",
+      "en": "Point to where it hurts",
+      "speaker": "me",
+      "formal": "Señale dónde le duele",
+      "casual": "Señala dónde te duele",
+      "reviewed": false
+    },
+    {
+      "id": "pt-10",
+      "en": "Stand up slowly",
+      "speaker": "me",
+      "formal": "Levántese despacio",
+      "casual": "Levántate despacio",
+      "reviewed": false
+    },
+    {
+      "id": "pt-11",
+      "en": "Sit down, please",
+      "speaker": "me",
+      "formal": "Siéntese, por favor",
+      "casual": "Siéntate, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-14",
+      "en": "Let's do ten repetitions",
+      "speaker": "me",
+      "text": "Vamos a hacer diez repeticiones",
+      "reviewed": false
+    },
+    {
+      "id": "pt-07",
+      "en": "Hold for five seconds",
+      "speaker": "me",
+      "formal": "Manténgalo cinco segundos",
+      "casual": "Mantenlo cinco segundos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-04",
+      "en": "Lift your right arm",
+      "speaker": "me",
+      "formal": "Levante el brazo derecho",
+      "casual": "Levanta el brazo derecho",
+      "reviewed": false
+    },
+    {
+      "id": "pt-30",
+      "en": "Lift your left arm",
+      "speaker": "me",
+      "formal": "Levante el brazo izquierdo",
+      "casual": "Levanta el brazo izquierdo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-05",
+      "en": "Bend your knee",
+      "speaker": "me",
+      "formal": "Doble la rodilla",
+      "casual": "Dobla la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-06",
+      "en": "Straighten your leg",
+      "speaker": "me",
+      "formal": "Estire la pierna",
+      "casual": "Estira la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-31",
+      "en": "Lift your leg",
+      "speaker": "me",
+      "formal": "Levante la pierna",
+      "casual": "Levanta la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-32",
+      "en": "Let's take a break",
+      "speaker": "me",
+      "text": "Vamos a descansar un momento",
+      "reviewed": false
+    },
+    {
+      "id": "pt-33",
+      "en": "Almost done",
+      "speaker": "me",
+      "text": "Ya casi terminamos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-23",
+      "en": "I feel dizzy",
       "speaker": "patient",
-      "text": "Me duele aquí",
+      "text": "Siento mareo",
       "reviewed": false
     },
     {
@@ -173,17 +215,122 @@
       "reviewed": false
     },
     {
-      "id": "pt-23",
-      "en": "I feel dizzy",
+      "id": "pt-34",
+      "en": "It hurts more today",
       "speaker": "patient",
-      "text": "Siento mareo",
+      "text": "Hoy me duele más",
       "reviewed": false
     },
     {
-      "id": "pt-24",
-      "en": "I need to rest",
+      "id": "pt-35",
+      "en": "I feel better",
       "speaker": "patient",
-      "text": "Necesito descansar",
+      "text": "Me siento mejor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-36",
+      "en": "It's getting better",
+      "speaker": "patient",
+      "text": "Está mejorando",
+      "reviewed": false
+    },
+    {
+      "id": "pt-15",
+      "en": "Let's walk to the end of the hall",
+      "speaker": "me",
+      "text": "Vamos a caminar hasta el final del pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-16",
+      "en": "Use the walker",
+      "speaker": "me",
+      "formal": "Use la andadera",
+      "casual": "Usa la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "pt-37",
+      "en": "Take small steps",
+      "speaker": "me",
+      "formal": "Dé pasos pequeños",
+      "casual": "Da pasos pequeños",
+      "reviewed": false
+    },
+    {
+      "id": "pt-38",
+      "en": "Hold on to the rail",
+      "speaker": "me",
+      "formal": "Agárrese del barandal",
+      "casual": "Agárrate del barandal",
+      "reviewed": false
+    },
+    {
+      "id": "pt-39",
+      "en": "Stand up straight",
+      "speaker": "me",
+      "formal": "Párese derecho",
+      "casual": "Párate derecho",
+      "reviewed": false
+    },
+    {
+      "id": "pt-40",
+      "en": "Put your weight on this leg",
+      "speaker": "me",
+      "formal": "Ponga el peso en esta pierna",
+      "casual": "Pon el peso en esta pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-41",
+      "en": "Watch the step",
+      "speaker": "me",
+      "text": "Cuidado con el escalón",
+      "reviewed": false
+    },
+    {
+      "id": "pt-42",
+      "en": "Let's try the stairs",
+      "speaker": "me",
+      "text": "Vamos a intentar las escaleras",
+      "reviewed": false
+    },
+    {
+      "id": "pt-43",
+      "en": "I'll help you",
+      "speaker": "me",
+      "formal": "Yo le ayudo",
+      "casual": "Yo te ayudo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-44",
+      "en": "Don't worry",
+      "speaker": "me",
+      "formal": "No se preocupe",
+      "casual": "No te preocupes",
+      "reviewed": false
+    },
+    {
+      "id": "pt-45",
+      "en": "I'm afraid of falling",
+      "speaker": "patient",
+      "text": "Tengo miedo de caerme",
+      "reviewed": false
+    },
+    {
+      "id": "pt-46",
+      "en": "Can we stop?",
+      "speaker": "patient",
+      "text": "¿Podemos parar?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-47",
+      "en": "I need a minute",
+      "speaker": "patient",
+      "text": "Necesito un minuto",
       "reviewed": false
     },
     {
@@ -191,6 +338,130 @@
       "en": "I can't move it",
       "speaker": "patient",
       "text": "No lo puedo mover",
+      "reviewed": false
+    },
+    {
+      "id": "pt-48",
+      "en": "My leg feels weak",
+      "speaker": "patient",
+      "text": "Siento la pierna débil",
+      "reviewed": false
+    },
+    {
+      "id": "pt-49",
+      "en": "The pain is a seven",
+      "speaker": "patient",
+      "text": "El dolor es un siete",
+      "reviewed": false
+    },
+    {
+      "id": "pt-50",
+      "en": "Breathe out slowly",
+      "speaker": "me",
+      "formal": "Suelte el aire despacio",
+      "casual": "Suelta el aire despacio",
+      "reviewed": false
+    },
+    {
+      "id": "pt-51",
+      "en": "Don't hold your breath",
+      "speaker": "me",
+      "formal": "No aguante la respiración",
+      "casual": "No aguantes la respiración",
+      "reviewed": false
+    },
+    {
+      "id": "pt-13",
+      "en": "Push against my hand",
+      "speaker": "me",
+      "formal": "Empuje contra mi mano",
+      "casual": "Empuja contra mi mano",
+      "reviewed": false
+    },
+    {
+      "id": "pt-52",
+      "en": "Squeeze my hand",
+      "speaker": "me",
+      "formal": "Apriete mi mano",
+      "casual": "Aprieta mi mano",
+      "reviewed": false
+    },
+    {
+      "id": "pt-12",
+      "en": "Lie on your back",
+      "speaker": "me",
+      "formal": "Acuéstese boca arriba",
+      "casual": "Acuéstate boca arriba",
+      "reviewed": false
+    },
+    {
+      "id": "pt-53",
+      "en": "Lie on your stomach",
+      "speaker": "me",
+      "formal": "Acuéstese boca abajo",
+      "casual": "Acuéstate boca abajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-54",
+      "en": "Turn onto your side",
+      "speaker": "me",
+      "formal": "Voltéese de lado",
+      "casual": "Voltéate de lado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-55",
+      "en": "Look at me",
+      "speaker": "me",
+      "formal": "Míreme",
+      "casual": "Mírame",
+      "reviewed": false
+    },
+    {
+      "id": "pt-56",
+      "en": "Follow my finger with your eyes",
+      "speaker": "me",
+      "formal": "Siga mi dedo con los ojos",
+      "casual": "Sigue mi dedo con los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-57",
+      "en": "Is it better or worse than last time?",
+      "speaker": "me",
+      "text": "¿Está mejor o peor que la última vez?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-58",
+      "en": "Did you do your exercises at home?",
+      "speaker": "me",
+      "formal": "¿Hizo sus ejercicios en casa?",
+      "casual": "¿Hiciste tus ejercicios en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-59",
+      "en": "Do these exercises twice a day",
+      "speaker": "me",
+      "formal": "Haga estos ejercicios dos veces al día",
+      "casual": "Haz estos ejercicios dos veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "pt-60",
+      "en": "Put ice on it for fifteen minutes",
+      "speaker": "me",
+      "formal": "Póngase hielo quince minutos",
+      "casual": "Ponte hielo quince minutos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-61",
+      "en": "See you next time",
+      "speaker": "me",
+      "text": "Nos vemos la próxima vez",
       "reviewed": false
     }
   ]

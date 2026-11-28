@@ -16,11 +16,26 @@ describe('seed content', () => {
     ]);
   });
 
-  it('has 15–25 phrases per topic', () => {
+  it('has at least 50 phrases per topic', () => {
     for (const t of BUILT_IN_TOPICS) {
-      const n = builtInPhrasesFor(t.id).length;
-      expect(n, t.id).toBeGreaterThanOrEqual(15);
-      expect(n, t.id).toBeLessThanOrEqual(25);
+      expect(builtInPhrasesFor(t.id).length, t.id).toBeGreaterThanOrEqual(50);
+    }
+  });
+
+  it('lists the most used phrases first', () => {
+    expect(builtInPhrasesFor('everyday')[0].english).toBe('Hello');
+    expect(builtInPhrasesFor('pt')[0].english).toBe('Does this hurt?');
+  });
+
+  it('keeps ids of existing phrases so saved History stays linked', () => {
+    expect(getBuiltInPhrase('pt-04')?.english).toBe('Lift your right arm');
+    expect(getBuiltInPhrase('everyday-01')?.english).toBe('Hello, how are you?');
+  });
+
+  it('has no duplicate English phrases within a topic', () => {
+    for (const t of BUILT_IN_TOPICS) {
+      const en = builtInPhrasesFor(t.id).map((p) => p.english.toLowerCase());
+      expect(new Set(en).size, t.id).toBe(en.length);
     }
   });
 

@@ -12,17 +12,19 @@ For every phrase, check:
 - [ ] Gender-neutral wording works (for example "Siento mareo" rather than "Estoy mareado/a").
 - [ ] Punctuation and accents (¿ ¡ á é í ó ú ñ) are correct.
 
+Phrases are listed from most used to least used, so review from the top of each file first.
+
 When a phrase is checked, set `"reviewed": true` on it in the JSON file.
 
 | Topic file | Phrases | Reviewed |
 |---|---|---|
-| everyday.json | 21 | ☐ |
-| food.json | 20 | ☐ |
-| health.json | 19 | ☐ |
-| travel.json | 19 | ☐ |
-| pt.json | 25 | ☐ |
-| body.json | 19 | ☐ |
-| smalltalk.json | 19 | ☐ |
-| worker.json | 19 | ☐ |
+| everyday.json | 54 | ☐ |
+| food.json | 54 | ☐ |
+| health.json | 52 | ☐ |
+| travel.json | 52 | ☐ |
+| pt.json | 61 | ☐ |
+| body.json | 54 | ☐ |
+| smalltalk.json | 52 | ☐ |
+| worker.json | 52 | ☐ |
 
 Reviewer name: ____________  Date: ____________

@@ -1,79 +1,7 @@
 {
   "id": "body",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
-    {
-      "id": "body-01",
-      "en": "your head",
-      "speaker": "me",
-      "formal": "su cabeza",
-      "casual": "tu cabeza",
-      "reviewed": false
-    },
-    {
-      "id": "body-02",
-      "en": "your neck",
-      "speaker": "me",
-      "formal": "su cuello",
-      "casual": "tu cuello",
-      "reviewed": false
-    },
-    {
-      "id": "body-03",
-      "en": "your shoulder",
-      "speaker": "me",
-      "formal": "su hombro",
-      "casual": "tu hombro",
-      "reviewed": false
-    },
-    {
-      "id": "body-04",
-      "en": "your arm",
-      "speaker": "me",
-      "formal": "su brazo",
-      "casual": "tu brazo",
-      "reviewed": false
-    },
-    {
-      "id": "body-05",
-      "en": "your elbow",
-      "speaker": "me",
-      "formal": "su codo",
-      "casual": "tu codo",
-      "reviewed": false
-    },
-    {
-      "id": "body-06",
-      "en": "your wrist",
-      "speaker": "me",
-      "formal": "su muñeca",
-      "casual": "tu muñeca",
-      "reviewed": false
-    },
-    {
-      "id": "body-07",
-      "en": "your hand",
-      "speaker": "me",
-      "formal": "su mano",
-      "casual": "tu mano",
-      "reviewed": false
-    },
-    {
-      "id": "body-08",
-      "en": "your fingers",
-      "speaker": "me",
-      "formal": "sus dedos",
-      "casual": "tus dedos",
-      "reviewed": false
-    },
-    {
-      "id": "body-09",
-      "en": "your chest",
-      "speaker": "me",
-      "formal": "su pecho",
-      "casual": "tu pecho",
-      "reviewed": false
-    },
     {
       "id": "body-10",
       "en": "your back",
@@ -83,19 +11,10 @@
       "reviewed": false
     },
     {
-      "id": "body-11",
-      "en": "your hip",
-      "speaker": "me",
-      "formal": "su cadera",
-      "casual": "tu cadera",
-      "reviewed": false
-    },
-    {
-      "id": "body-12",
-      "en": "your leg",
-      "speaker": "me",
-      "formal": "su pierna",
-      "casual": "tu pierna",
+      "id": "body-16",
+      "en": "My back hurts",
+      "speaker": "patient",
+      "text": "Me duele la espalda",
       "reviewed": false
     },
     {
@@ -107,11 +26,85 @@
       "reviewed": false
     },
     {
-      "id": "body-14",
-      "en": "your ankle",
+      "id": "body-17",
+      "en": "My knee hurts",
+      "speaker": "patient",
+      "text": "Me duele la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-03",
+      "en": "your shoulder",
       "speaker": "me",
-      "formal": "su tobillo",
-      "casual": "tu tobillo",
+      "formal": "su hombro",
+      "casual": "tu hombro",
+      "reviewed": false
+    },
+    {
+      "id": "body-18",
+      "en": "My shoulder hurts",
+      "speaker": "patient",
+      "text": "Me duele el hombro",
+      "reviewed": false
+    },
+    {
+      "id": "body-11",
+      "en": "your hip",
+      "speaker": "me",
+      "formal": "su cadera",
+      "casual": "tu cadera",
+      "reviewed": false
+    },
+    {
+      "id": "body-19",
+      "en": "My hip hurts",
+      "speaker": "patient",
+      "text": "Me duele la cadera",
+      "reviewed": false
+    },
+    {
+      "id": "body-02",
+      "en": "your neck",
+      "speaker": "me",
+      "formal": "su cuello",
+      "casual": "tu cuello",
+      "reviewed": false
+    },
+    {
+      "id": "body-20",
+      "en": "My neck hurts",
+      "speaker": "patient",
+      "text": "Me duele el cuello",
+      "reviewed": false
+    },
+    {
+      "id": "body-12",
+      "en": "your leg",
+      "speaker": "me",
+      "formal": "su pierna",
+      "casual": "tu pierna",
+      "reviewed": false
+    },
+    {
+      "id": "body-21",
+      "en": "My leg hurts",
+      "speaker": "patient",
+      "text": "Me duele la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "body-04",
+      "en": "your arm",
+      "speaker": "me",
+      "formal": "su brazo",
+      "casual": "tu brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-22",
+      "en": "My arm hurts",
+      "speaker": "patient",
+      "text": "Me duele el brazo",
       "reviewed": false
     },
     {
@@ -123,31 +116,305 @@
       "reviewed": false
     },
     {
-      "id": "body-16",
-      "en": "My back hurts",
+      "id": "body-23",
+      "en": "My foot hurts",
       "speaker": "patient",
-      "text": "Me duele la espalda",
+      "text": "Me duele el pie",
       "reviewed": false
     },
     {
-      "id": "body-17",
-      "en": "My knee hurts",
-      "speaker": "patient",
-      "text": "Me duele la rodilla",
+      "id": "body-07",
+      "en": "your hand",
+      "speaker": "me",
+      "formal": "su mano",
+      "casual": "tu mano",
       "reviewed": false
     },
     {
-      "id": "body-18",
-      "en": "My shoulder hurts",
+      "id": "body-24",
+      "en": "My hand hurts",
       "speaker": "patient",
-      "text": "Me duele el hombro",
+      "text": "Me duele la mano",
       "reviewed": false
     },
     {
-      "id": "body-19",
-      "en": "My hip hurts",
+      "id": "body-14",
+      "en": "your ankle",
+      "speaker": "me",
+      "formal": "su tobillo",
+      "casual": "tu tobillo",
+      "reviewed": false
+    },
+    {
+      "id": "body-25",
+      "en": "My ankle hurts",
       "speaker": "patient",
-      "text": "Me duele la cadera",
+      "text": "Me duele el tobillo",
+      "reviewed": false
+    },
+    {
+      "id": "body-26",
+      "en": "your lower back",
+      "speaker": "me",
+      "formal": "su espalda baja",
+      "casual": "tu espalda baja",
+      "reviewed": false
+    },
+    {
+      "id": "body-27",
+      "en": "My lower back hurts",
+      "speaker": "patient",
+      "text": "Me duele la espalda baja",
+      "reviewed": false
+    },
+    {
+      "id": "body-01",
+      "en": "your head",
+      "speaker": "me",
+      "formal": "su cabeza",
+      "casual": "tu cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "body-28",
+      "en": "My head hurts",
+      "speaker": "patient",
+      "text": "Me duele la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "body-06",
+      "en": "your wrist",
+      "speaker": "me",
+      "formal": "su muñeca",
+      "casual": "tu muñeca",
+      "reviewed": false
+    },
+    {
+      "id": "body-29",
+      "en": "My wrist hurts",
+      "speaker": "patient",
+      "text": "Me duele la muñeca",
+      "reviewed": false
+    },
+    {
+      "id": "body-05",
+      "en": "your elbow",
+      "speaker": "me",
+      "formal": "su codo",
+      "casual": "tu codo",
+      "reviewed": false
+    },
+    {
+      "id": "body-30",
+      "en": "My elbow hurts",
+      "speaker": "patient",
+      "text": "Me duele el codo",
+      "reviewed": false
+    },
+    {
+      "id": "body-08",
+      "en": "your fingers",
+      "speaker": "me",
+      "formal": "sus dedos",
+      "casual": "tus dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-31",
+      "en": "My fingers hurt",
+      "speaker": "patient",
+      "text": "Me duelen los dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-32",
+      "en": "My feet hurt",
+      "speaker": "patient",
+      "text": "Me duelen los pies",
+      "reviewed": false
+    },
+    {
+      "id": "body-33",
+      "en": "My joints hurt",
+      "speaker": "patient",
+      "text": "Me duelen las articulaciones",
+      "reviewed": false
+    },
+    {
+      "id": "body-09",
+      "en": "your chest",
+      "speaker": "me",
+      "formal": "su pecho",
+      "casual": "tu pecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-34",
+      "en": "your stomach",
+      "speaker": "me",
+      "formal": "su estómago",
+      "casual": "tu estómago",
+      "reviewed": false
+    },
+    {
+      "id": "body-35",
+      "en": "your right side",
+      "speaker": "me",
+      "formal": "su lado derecho",
+      "casual": "tu lado derecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-36",
+      "en": "your left side",
+      "speaker": "me",
+      "formal": "su lado izquierdo",
+      "casual": "tu lado izquierdo",
+      "reviewed": false
+    },
+    {
+      "id": "body-37",
+      "en": "Move your fingers",
+      "speaker": "me",
+      "formal": "Mueva los dedos",
+      "casual": "Mueve los dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-38",
+      "en": "Wiggle your toes",
+      "speaker": "me",
+      "formal": "Mueva los dedos del pie",
+      "casual": "Mueve los dedos del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-39",
+      "en": "Turn your head",
+      "speaker": "me",
+      "formal": "Gire la cabeza",
+      "casual": "Gira la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "body-40",
+      "en": "Shrug your shoulders",
+      "speaker": "me",
+      "formal": "Suba los hombros",
+      "casual": "Sube los hombros",
+      "reviewed": false
+    },
+    {
+      "id": "body-41",
+      "en": "Make a fist",
+      "speaker": "me",
+      "formal": "Cierre la mano",
+      "casual": "Cierra la mano",
+      "reviewed": false
+    },
+    {
+      "id": "body-42",
+      "en": "Open your hand",
+      "speaker": "me",
+      "formal": "Abra la mano",
+      "casual": "Abre la mano",
+      "reviewed": false
+    },
+    {
+      "id": "body-43",
+      "en": "Point your toes",
+      "speaker": "me",
+      "formal": "Estire la punta del pie",
+      "casual": "Estira la punta del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-44",
+      "en": "your thigh",
+      "speaker": "me",
+      "formal": "su muslo",
+      "casual": "tu muslo",
+      "reviewed": false
+    },
+    {
+      "id": "body-45",
+      "en": "your calf",
+      "speaker": "me",
+      "formal": "su pantorrilla",
+      "casual": "tu pantorrilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-46",
+      "en": "your heel",
+      "speaker": "me",
+      "formal": "su talón",
+      "casual": "tu talón",
+      "reviewed": false
+    },
+    {
+      "id": "body-47",
+      "en": "your toes",
+      "speaker": "me",
+      "formal": "sus dedos del pie",
+      "casual": "tus dedos del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-48",
+      "en": "your thumb",
+      "speaker": "me",
+      "formal": "su pulgar",
+      "casual": "tu pulgar",
+      "reviewed": false
+    },
+    {
+      "id": "body-49",
+      "en": "your forearm",
+      "speaker": "me",
+      "formal": "su antebrazo",
+      "casual": "tu antebrazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-50",
+      "en": "your spine",
+      "speaker": "me",
+      "formal": "su columna",
+      "casual": "tu columna",
+      "reviewed": false
+    },
+    {
+      "id": "body-51",
+      "en": "your ribs",
+      "speaker": "me",
+      "formal": "sus costillas",
+      "casual": "tus costillas",
+      "reviewed": false
+    },
+    {
+      "id": "body-52",
+      "en": "your jaw",
+      "speaker": "me",
+      "formal": "su mandíbula",
+      "casual": "tu mandíbula",
+      "reviewed": false
+    },
+    {
+      "id": "body-53",
+      "en": "your muscles",
+      "speaker": "me",
+      "formal": "sus músculos",
+      "casual": "tus músculos",
+      "reviewed": false
+    },
+    {
+      "id": "body-54",
+      "en": "your joints",
+      "speaker": "me",
+      "formal": "sus articulaciones",
+      "casual": "tus articulaciones",
       "reviewed": false
     }
   ]

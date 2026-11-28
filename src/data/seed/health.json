@@ -1,6 +1,6 @@
 {
   "id": "health",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
     {
       "id": "health-01",
@@ -10,17 +10,10 @@
       "reviewed": false
     },
     {
-      "id": "health-02",
-      "en": "I am allergic to penicillin",
+      "id": "health-05",
+      "en": "It's an emergency",
       "speaker": "any",
-      "text": "Tengo alergia a la penicilina",
-      "reviewed": false
-    },
-    {
-      "id": "health-03",
-      "en": "Where is the pharmacy?",
-      "speaker": "any",
-      "text": "¿Dónde está la farmacia?",
+      "text": "Es una emergencia",
       "reviewed": false
     },
     {
@@ -32,17 +25,46 @@
       "reviewed": false
     },
     {
-      "id": "health-05",
-      "en": "It's an emergency",
+      "id": "health-09",
+      "en": "I feel sick",
       "speaker": "any",
-      "text": "Es una emergencia",
+      "text": "Me siento mal",
       "reviewed": false
     },
     {
-      "id": "health-06",
-      "en": "I have a fever",
+      "id": "health-12",
+      "en": "Where is the hospital?",
       "speaker": "any",
-      "text": "Tengo fiebre",
+      "text": "¿Dónde está el hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "health-03",
+      "en": "Where is the pharmacy?",
+      "speaker": "any",
+      "text": "¿Dónde está la farmacia?",
+      "reviewed": false
+    },
+    {
+      "id": "health-20",
+      "en": "Where does it hurt?",
+      "speaker": "any",
+      "formal": "¿Dónde le duele?",
+      "casual": "¿Dónde te duele?",
+      "reviewed": false
+    },
+    {
+      "id": "health-21",
+      "en": "It hurts a lot",
+      "speaker": "any",
+      "text": "Me duele mucho",
+      "reviewed": false
+    },
+    {
+      "id": "health-22",
+      "en": "It hurts a little",
+      "speaker": "any",
+      "text": "Me duele un poco",
       "reviewed": false
     },
     {
@@ -60,10 +82,38 @@
       "reviewed": false
     },
     {
-      "id": "health-09",
-      "en": "I feel sick",
+      "id": "health-06",
+      "en": "I have a fever",
       "speaker": "any",
-      "text": "Me siento mal",
+      "text": "Tengo fiebre",
+      "reviewed": false
+    },
+    {
+      "id": "health-23",
+      "en": "I have chest pain",
+      "speaker": "any",
+      "text": "Tengo dolor de pecho",
+      "reviewed": false
+    },
+    {
+      "id": "health-24",
+      "en": "I can't breathe well",
+      "speaker": "any",
+      "text": "No puedo respirar bien",
+      "reviewed": false
+    },
+    {
+      "id": "health-16",
+      "en": "I have an appointment",
+      "speaker": "any",
+      "text": "Tengo una cita",
+      "reviewed": false
+    },
+    {
+      "id": "health-02",
+      "en": "I am allergic to penicillin",
+      "speaker": "any",
+      "text": "Tengo alergia a la penicilina",
       "reviewed": false
     },
     {
@@ -74,6 +124,13 @@
       "reviewed": false
     },
     {
+      "id": "health-25",
+      "en": "I'm taking this medicine",
+      "speaker": "any",
+      "text": "Estoy tomando esta medicina",
+      "reviewed": false
+    },
+    {
       "id": "health-11",
       "en": "I have diabetes",
       "speaker": "any",
@@ -81,17 +138,24 @@
       "reviewed": false
     },
     {
-      "id": "health-12",
-      "en": "Where is the hospital?",
+      "id": "health-26",
+      "en": "I have high blood pressure",
       "speaker": "any",
-      "text": "¿Dónde está el hospital?",
+      "text": "Tengo la presión alta",
       "reviewed": false
     },
     {
-      "id": "health-13",
-      "en": "I need more of my medicine",
+      "id": "health-27",
+      "en": "I have heart problems",
       "speaker": "any",
-      "text": "Necesito más de mi medicina",
+      "text": "Tengo problemas del corazón",
+      "reviewed": false
+    },
+    {
+      "id": "health-28",
+      "en": "I have asthma",
+      "speaker": "any",
+      "text": "Tengo asma",
       "reviewed": false
     },
     {
@@ -109,10 +173,40 @@
       "reviewed": false
     },
     {
-      "id": "health-16",
-      "en": "I have an appointment",
+      "id": "health-29",
+      "en": "Take one pill every eight hours",
       "speaker": "any",
-      "text": "Tengo una cita",
+      "formal": "Tome una pastilla cada ocho horas",
+      "casual": "Toma una pastilla cada ocho horas",
+      "reviewed": false
+    },
+    {
+      "id": "health-30",
+      "en": "Take it with food",
+      "speaker": "any",
+      "formal": "Tómela con comida",
+      "casual": "Tómala con comida",
+      "reviewed": false
+    },
+    {
+      "id": "health-31",
+      "en": "Since when?",
+      "speaker": "any",
+      "text": "¿Desde cuándo?",
+      "reviewed": false
+    },
+    {
+      "id": "health-32",
+      "en": "Since yesterday",
+      "speaker": "any",
+      "text": "Desde ayer",
+      "reviewed": false
+    },
+    {
+      "id": "health-33",
+      "en": "For three days",
+      "speaker": "any",
+      "text": "Desde hace tres días",
       "reviewed": false
     },
     {
@@ -120,6 +214,90 @@
       "en": "I have a cough",
       "speaker": "any",
       "text": "Tengo tos",
+      "reviewed": false
+    },
+    {
+      "id": "health-34",
+      "en": "I have a cold",
+      "speaker": "any",
+      "text": "Tengo gripa",
+      "reviewed": false
+    },
+    {
+      "id": "health-35",
+      "en": "My throat hurts",
+      "speaker": "any",
+      "text": "Me duele la garganta",
+      "reviewed": false
+    },
+    {
+      "id": "health-36",
+      "en": "I have back pain",
+      "speaker": "any",
+      "text": "Tengo dolor de espalda",
+      "reviewed": false
+    },
+    {
+      "id": "health-37",
+      "en": "I feel weak",
+      "speaker": "any",
+      "text": "Me siento débil",
+      "reviewed": false
+    },
+    {
+      "id": "health-38",
+      "en": "I vomited",
+      "speaker": "any",
+      "text": "Vomité",
+      "reviewed": false
+    },
+    {
+      "id": "health-39",
+      "en": "I have diarrhea",
+      "speaker": "any",
+      "text": "Tengo diarrea",
+      "reviewed": false
+    },
+    {
+      "id": "health-40",
+      "en": "I fell",
+      "speaker": "any",
+      "text": "Me caí",
+      "reviewed": false
+    },
+    {
+      "id": "health-41",
+      "en": "I cut myself",
+      "speaker": "any",
+      "text": "Me corté",
+      "reviewed": false
+    },
+    {
+      "id": "health-42",
+      "en": "I'm bleeding",
+      "speaker": "any",
+      "text": "Estoy sangrando",
+      "reviewed": false
+    },
+    {
+      "id": "health-43",
+      "en": "I have a rash",
+      "speaker": "any",
+      "text": "Tengo ronchas",
+      "reviewed": false
+    },
+    {
+      "id": "health-44",
+      "en": "My blood sugar is low",
+      "speaker": "any",
+      "text": "Tengo el azúcar baja",
+      "reviewed": false
+    },
+    {
+      "id": "health-45",
+      "en": "I'm pregnant",
+      "speaker": "any",
+      "text": "Estoy embarazada",
       "reviewed": false
     },
     {
@@ -134,6 +312,63 @@
       "en": "Is it serious?",
       "speaker": "any",
       "text": "¿Es grave?",
+      "reviewed": false
+    },
+    {
+      "id": "health-13",
+      "en": "I need more of my medicine",
+      "speaker": "any",
+      "text": "Necesito más de mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "health-46",
+      "en": "Do I need a prescription?",
+      "speaker": "any",
+      "text": "¿Necesito receta?",
+      "reviewed": false
+    },
+    {
+      "id": "health-47",
+      "en": "Do you have something for the pain?",
+      "speaker": "any",
+      "formal": "¿Tiene algo para el dolor?",
+      "casual": "¿Tienes algo para el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "health-48",
+      "en": "When should I come back?",
+      "speaker": "any",
+      "text": "¿Cuándo tengo que regresar?",
+      "reviewed": false
+    },
+    {
+      "id": "health-49",
+      "en": "I have insurance",
+      "speaker": "any",
+      "text": "Tengo seguro médico",
+      "reviewed": false
+    },
+    {
+      "id": "health-50",
+      "en": "How much does the visit cost?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta la consulta?",
+      "reviewed": false
+    },
+    {
+      "id": "health-51",
+      "en": "I need to see a dentist",
+      "speaker": "any",
+      "text": "Necesito ver a un dentista",
+      "reviewed": false
+    },
+    {
+      "id": "health-52",
+      "en": "I have a toothache",
+      "speaker": "any",
+      "text": "Me duele una muela",
       "reviewed": false
     }
   ]

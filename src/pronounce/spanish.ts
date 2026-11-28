@@ -66,6 +66,8 @@ function tokenize(word: string): Unit[] {
 function joins(a: Unit, b: Unit): boolean {
   if (a.kind !== 'V' || b.kind !== 'V') return false;
   if (a.strong && b.strong) return false;
+  // "ui" / "iu" always form one sound, even with an accent mark (cuídese, destruí).
+  if (!a.strong && !b.strong) return true;
   if (!a.strong && a.accented) return false;
   if (!b.strong && b.accented) return false;
   return true;

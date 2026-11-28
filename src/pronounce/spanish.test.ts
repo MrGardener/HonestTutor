@@ -59,6 +59,8 @@ const cases: [string, string][] = [
   ['auto', 'OW-toh'],
   ['cuidado', 'kwee-DAH-doh'],
   ['ciudad', 'syoo-DAHD'],
+  ['Cuídese', 'KWEE-deh-seh'],
+  ['Cuídate', 'KWEE-dah-teh'],
   ['diez', 'DYEHS'],
   ['pie', 'PYEH'],
   // consonant clusters

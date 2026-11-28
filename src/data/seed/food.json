@@ -1,12 +1,12 @@
 {
   "id": "food",
-  "seedVersion": 1,
+  "seedVersion": 2,
   "phrases": [
     {
-      "id": "food-01",
-      "en": "I would like a coffee, please",
+      "id": "food-08",
+      "en": "Water, please",
       "speaker": "any",
-      "text": "Quisiera un café, por favor",
+      "text": "Agua, por favor",
       "reviewed": false
     },
     {
@@ -17,10 +17,10 @@
       "reviewed": false
     },
     {
-      "id": "food-03",
-      "en": "Does this have nuts?",
+      "id": "food-01",
+      "en": "I would like a coffee, please",
       "speaker": "any",
-      "text": "¿Esto tiene nueces?",
+      "text": "Quisiera un café, por favor",
       "reviewed": false
     },
     {
@@ -47,24 +47,17 @@
       "reviewed": false
     },
     {
-      "id": "food-07",
-      "en": "I don't eat meat",
+      "id": "food-18",
+      "en": "I'm hungry",
       "speaker": "any",
-      "text": "No como carne",
+      "text": "Tengo hambre",
       "reviewed": false
     },
     {
-      "id": "food-08",
-      "en": "Water, please",
+      "id": "food-19",
+      "en": "I'm thirsty",
       "speaker": "any",
-      "text": "Agua, por favor",
-      "reviewed": false
-    },
-    {
-      "id": "food-09",
-      "en": "Without ice, please",
-      "speaker": "any",
-      "text": "Sin hielo, por favor",
+      "text": "Tengo sed",
       "reviewed": false
     },
     {
@@ -72,6 +65,20 @@
       "en": "It's delicious",
       "speaker": "any",
       "text": "Está delicioso",
+      "reviewed": false
+    },
+    {
+      "id": "food-15",
+      "en": "To go, please",
+      "speaker": "any",
+      "text": "Para llevar, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-03",
+      "en": "Does this have nuts?",
+      "speaker": "any",
+      "text": "¿Esto tiene nueces?",
       "reviewed": false
     },
     {
@@ -96,25 +103,60 @@
       "reviewed": false
     },
     {
+      "id": "food-21",
+      "en": "A coffee with milk, please",
+      "speaker": "any",
+      "text": "Un café con leche, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-22",
+      "en": "Without sugar, please",
+      "speaker": "any",
+      "text": "Sin azúcar, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-23",
+      "en": "With sugar",
+      "speaker": "any",
+      "text": "Con azúcar",
+      "reviewed": false
+    },
+    {
+      "id": "food-24",
+      "en": "Tea, please",
+      "speaker": "any",
+      "text": "Un té, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-25",
+      "en": "A glass of orange juice",
+      "speaker": "any",
+      "text": "Un vaso de jugo de naranja",
+      "reviewed": false
+    },
+    {
+      "id": "food-09",
+      "en": "Without ice, please",
+      "speaker": "any",
+      "text": "Sin hielo, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-26",
+      "en": "Bottled water, please",
+      "speaker": "any",
+      "text": "Agua embotellada, por favor",
+      "reviewed": false
+    },
+    {
       "id": "food-14",
       "en": "Can you bring me more bread?",
       "speaker": "any",
       "formal": "¿Me puede traer más pan?",
       "casual": "¿Me puedes traer más pan?",
-      "reviewed": false
-    },
-    {
-      "id": "food-15",
-      "en": "To go, please",
-      "speaker": "any",
-      "text": "Para llevar, por favor",
-      "reviewed": false
-    },
-    {
-      "id": "food-16",
-      "en": "Where can I pay?",
-      "speaker": "any",
-      "text": "¿Dónde puedo pagar?",
       "reviewed": false
     },
     {
@@ -125,17 +167,173 @@
       "reviewed": false
     },
     {
-      "id": "food-18",
-      "en": "I'm hungry",
+      "id": "food-16",
+      "en": "Where can I pay?",
       "speaker": "any",
-      "text": "Tengo hambre",
+      "text": "¿Dónde puedo pagar?",
       "reviewed": false
     },
     {
-      "id": "food-19",
-      "en": "I'm thirsty",
+      "id": "food-27",
+      "en": "We're ready to order",
       "speaker": "any",
-      "text": "Tengo sed",
+      "text": "Ya podemos ordenar",
+      "reviewed": false
+    },
+    {
+      "id": "food-28",
+      "en": "I would like chicken",
+      "speaker": "any",
+      "text": "Quisiera pollo",
+      "reviewed": false
+    },
+    {
+      "id": "food-29",
+      "en": "I would like fish",
+      "speaker": "any",
+      "text": "Quisiera pescado",
+      "reviewed": false
+    },
+    {
+      "id": "food-30",
+      "en": "I would like rice and beans",
+      "speaker": "any",
+      "text": "Quisiera arroz con frijoles",
+      "reviewed": false
+    },
+    {
+      "id": "food-31",
+      "en": "A salad, please",
+      "speaker": "any",
+      "text": "Una ensalada, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-32",
+      "en": "What is the soup of the day?",
+      "speaker": "any",
+      "text": "¿Cuál es la sopa del día?",
+      "reviewed": false
+    },
+    {
+      "id": "food-07",
+      "en": "I don't eat meat",
+      "speaker": "any",
+      "text": "No como carne",
+      "reviewed": false
+    },
+    {
+      "id": "food-33",
+      "en": "I can't eat sugar",
+      "speaker": "any",
+      "text": "No puedo comer azúcar",
+      "reviewed": false
+    },
+    {
+      "id": "food-34",
+      "en": "Does it have gluten?",
+      "speaker": "any",
+      "text": "¿Tiene gluten?",
+      "reviewed": false
+    },
+    {
+      "id": "food-35",
+      "en": "No onion, please",
+      "speaker": "any",
+      "text": "Sin cebolla, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-36",
+      "en": "Well done, please",
+      "speaker": "any",
+      "text": "Bien cocido, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-37",
+      "en": "Can I have a napkin?",
+      "speaker": "any",
+      "formal": "¿Me puede dar una servilleta?",
+      "casual": "¿Me puedes dar una servilleta?",
+      "reviewed": false
+    },
+    {
+      "id": "food-38",
+      "en": "I need a spoon",
+      "speaker": "any",
+      "text": "Necesito una cuchara",
+      "reviewed": false
+    },
+    {
+      "id": "food-39",
+      "en": "I need a fork",
+      "speaker": "any",
+      "text": "Necesito un tenedor",
+      "reviewed": false
+    },
+    {
+      "id": "food-40",
+      "en": "I need a knife",
+      "speaker": "any",
+      "text": "Necesito un cuchillo",
+      "reviewed": false
+    },
+    {
+      "id": "food-41",
+      "en": "This is cold",
+      "speaker": "any",
+      "text": "Esto está frío",
+      "reviewed": false
+    },
+    {
+      "id": "food-42",
+      "en": "Can you heat it up?",
+      "speaker": "any",
+      "formal": "¿Me lo puede calentar?",
+      "casual": "¿Me lo puedes calentar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-43",
+      "en": "Another one, please",
+      "speaker": "any",
+      "text": "Otro, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-44",
+      "en": "No more, thank you",
+      "speaker": "any",
+      "text": "Ya no, gracias",
+      "reviewed": false
+    },
+    {
+      "id": "food-45",
+      "en": "Enjoy your meal",
+      "speaker": "any",
+      "text": "Buen provecho",
+      "reviewed": false
+    },
+    {
+      "id": "food-46",
+      "en": "What desserts do you have?",
+      "speaker": "any",
+      "text": "¿Qué postres tienen?",
+      "reviewed": false
+    },
+    {
+      "id": "food-47",
+      "en": "How much is this dish?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta este plato?",
+      "reviewed": false
+    },
+    {
+      "id": "food-48",
+      "en": "Is the tip included?",
+      "speaker": "any",
+      "text": "¿Está incluida la propina?",
       "reviewed": false
     },
     {
@@ -143,6 +341,48 @@
       "en": "What time is lunch?",
       "speaker": "any",
       "text": "¿A qué hora es el almuerzo?",
+      "reviewed": false
+    },
+    {
+      "id": "food-49",
+      "en": "What's for breakfast?",
+      "speaker": "any",
+      "text": "¿Qué hay de desayuno?",
+      "reviewed": false
+    },
+    {
+      "id": "food-50",
+      "en": "Do you have a children's menu?",
+      "speaker": "any",
+      "text": "¿Tienen menú para niños?",
+      "reviewed": false
+    },
+    {
+      "id": "food-51",
+      "en": "Sparkling water, please",
+      "speaker": "any",
+      "text": "Agua mineral con gas, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-52",
+      "en": "A beer, please",
+      "speaker": "any",
+      "text": "Una cerveza, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-53",
+      "en": "A glass of red wine",
+      "speaker": "any",
+      "text": "Una copa de vino tinto",
+      "reviewed": false
+    },
+    {
+      "id": "food-54",
+      "en": "Where is the market?",
+      "speaker": "any",
+      "text": "¿Dónde está el mercado?",
       "reviewed": false
     }
   ]
