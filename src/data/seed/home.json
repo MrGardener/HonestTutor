@@ -1,6 +1,6 @@
 {
   "id": "home",
-  "seedVersion": 1,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "home-01",
@@ -594,6 +594,881 @@
       "speaker": "me",
       "formal": "¿Quién le ayuda en casa?",
       "casual": "¿Quién te ayuda en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "home-084",
+      "en": "the house",
+      "speaker": "any",
+      "text": "la casa",
+      "reviewed": false
+    },
+    {
+      "id": "home-085",
+      "en": "the apartment",
+      "speaker": "any",
+      "text": "el departamento",
+      "reviewed": false
+    },
+    {
+      "id": "home-086",
+      "en": "the room",
+      "speaker": "any",
+      "text": "el cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "home-087",
+      "en": "the wall",
+      "speaker": "any",
+      "text": "la pared",
+      "reviewed": false
+    },
+    {
+      "id": "home-088",
+      "en": "the ceiling",
+      "speaker": "any",
+      "text": "el techo",
+      "reviewed": false
+    },
+    {
+      "id": "home-089",
+      "en": "the roof",
+      "speaker": "any",
+      "text": "el techo de la casa",
+      "reviewed": false
+    },
+    {
+      "id": "home-090",
+      "en": "the corner",
+      "speaker": "any",
+      "text": "la esquina",
+      "reviewed": false
+    },
+    {
+      "id": "home-091",
+      "en": "the threshold",
+      "speaker": "any",
+      "text": "el umbral",
+      "reviewed": false
+    },
+    {
+      "id": "home-092",
+      "en": "the doorknob",
+      "speaker": "any",
+      "text": "la perilla",
+      "reviewed": false
+    },
+    {
+      "id": "home-093",
+      "en": "the lock",
+      "speaker": "any",
+      "text": "la cerradura",
+      "reviewed": false
+    },
+    {
+      "id": "home-094",
+      "en": "the doorbell",
+      "speaker": "any",
+      "text": "el timbre",
+      "reviewed": false
+    },
+    {
+      "id": "home-095",
+      "en": "the stairs to the basement",
+      "speaker": "any",
+      "text": "las escaleras al sótano",
+      "reviewed": false
+    },
+    {
+      "id": "home-096",
+      "en": "the basement",
+      "speaker": "any",
+      "text": "el sótano",
+      "reviewed": false
+    },
+    {
+      "id": "home-097",
+      "en": "the upstairs",
+      "speaker": "any",
+      "text": "el piso de arriba",
+      "reviewed": false
+    },
+    {
+      "id": "home-098",
+      "en": "the downstairs",
+      "speaker": "any",
+      "text": "el piso de abajo",
+      "reviewed": false
+    },
+    {
+      "id": "home-099",
+      "en": "the landing",
+      "speaker": "any",
+      "text": "el descanso de la escalera",
+      "reviewed": false
+    },
+    {
+      "id": "home-100",
+      "en": "the elevator",
+      "speaker": "any",
+      "text": "el elevador",
+      "reviewed": false
+    },
+    {
+      "id": "home-101",
+      "en": "the steps outside",
+      "speaker": "any",
+      "text": "los escalones de afuera",
+      "reviewed": false
+    },
+    {
+      "id": "home-102",
+      "en": "the sidewalk",
+      "speaker": "any",
+      "text": "la banqueta",
+      "reviewed": false
+    },
+    {
+      "id": "home-103",
+      "en": "the driveway",
+      "speaker": "any",
+      "text": "la entrada de la cochera",
+      "reviewed": false
+    },
+    {
+      "id": "home-104",
+      "en": "the yard",
+      "speaker": "any",
+      "text": "el patio",
+      "reviewed": false
+    },
+    {
+      "id": "home-105",
+      "en": "the backyard",
+      "speaker": "any",
+      "text": "el patio de atrás",
+      "reviewed": false
+    },
+    {
+      "id": "home-106",
+      "en": "the garden",
+      "speaker": "any",
+      "text": "el jardín",
+      "reviewed": false
+    },
+    {
+      "id": "home-107",
+      "en": "the grass",
+      "speaker": "any",
+      "text": "el pasto",
+      "reviewed": false
+    },
+    {
+      "id": "home-108",
+      "en": "the fence",
+      "speaker": "any",
+      "text": "la cerca",
+      "reviewed": false
+    },
+    {
+      "id": "home-109",
+      "en": "the gate",
+      "speaker": "any",
+      "text": "el portón",
+      "reviewed": false
+    },
+    {
+      "id": "home-110",
+      "en": "the mailbox",
+      "speaker": "any",
+      "text": "el buzón",
+      "reviewed": false
+    },
+    {
+      "id": "home-111",
+      "en": "the curb",
+      "speaker": "any",
+      "text": "la orilla de la banqueta",
+      "reviewed": false
+    },
+    {
+      "id": "home-112",
+      "en": "the sofa cushion",
+      "speaker": "any",
+      "text": "el cojín del sofá",
+      "reviewed": false
+    },
+    {
+      "id": "home-113",
+      "en": "the armchair",
+      "speaker": "any",
+      "text": "el sillón",
+      "reviewed": false
+    },
+    {
+      "id": "home-114",
+      "en": "the rocking chair",
+      "speaker": "any",
+      "text": "la mecedora",
+      "reviewed": false
+    },
+    {
+      "id": "home-115",
+      "en": "the kitchen chair",
+      "speaker": "any",
+      "text": "la silla de la cocina",
+      "reviewed": false
+    },
+    {
+      "id": "home-116",
+      "en": "the chair with arms",
+      "speaker": "any",
+      "text": "la silla con brazos",
+      "reviewed": false
+    },
+    {
+      "id": "home-117",
+      "en": "the stool",
+      "speaker": "any",
+      "text": "el banquito",
+      "reviewed": false
+    },
+    {
+      "id": "home-118",
+      "en": "the bookshelf",
+      "speaker": "any",
+      "text": "el librero",
+      "reviewed": false
+    },
+    {
+      "id": "home-119",
+      "en": "the shelf",
+      "speaker": "any",
+      "text": "la repisa",
+      "reviewed": false
+    },
+    {
+      "id": "home-120",
+      "en": "the drawer",
+      "speaker": "any",
+      "text": "el cajón",
+      "reviewed": false
+    },
+    {
+      "id": "home-121",
+      "en": "the counter",
+      "speaker": "any",
+      "text": "la barra de la cocina",
+      "reviewed": false
+    },
+    {
+      "id": "home-122",
+      "en": "the oven",
+      "speaker": "any",
+      "text": "el horno",
+      "reviewed": false
+    },
+    {
+      "id": "home-123",
+      "en": "the dishwasher",
+      "speaker": "any",
+      "text": "el lavaplatos",
+      "reviewed": false
+    },
+    {
+      "id": "home-124",
+      "en": "the faucet",
+      "speaker": "any",
+      "text": "la llave del agua",
+      "reviewed": false
+    },
+    {
+      "id": "home-125",
+      "en": "the hot water",
+      "speaker": "any",
+      "text": "el agua caliente",
+      "reviewed": false
+    },
+    {
+      "id": "home-126",
+      "en": "the cold water",
+      "speaker": "any",
+      "text": "el agua fría",
+      "reviewed": false
+    },
+    {
+      "id": "home-127",
+      "en": "the pot",
+      "speaker": "any",
+      "text": "la olla",
+      "reviewed": false
+    },
+    {
+      "id": "home-128",
+      "en": "the pan",
+      "speaker": "any",
+      "text": "el sartén",
+      "reviewed": false
+    },
+    {
+      "id": "home-129",
+      "en": "the glass",
+      "speaker": "any",
+      "text": "el vaso",
+      "reviewed": false
+    },
+    {
+      "id": "home-130",
+      "en": "the fork",
+      "speaker": "any",
+      "text": "el tenedor",
+      "reviewed": false
+    },
+    {
+      "id": "home-131",
+      "en": "the spoon",
+      "speaker": "any",
+      "text": "la cuchara",
+      "reviewed": false
+    },
+    {
+      "id": "home-132",
+      "en": "the knife",
+      "speaker": "any",
+      "text": "el cuchillo",
+      "reviewed": false
+    },
+    {
+      "id": "home-133",
+      "en": "the napkin",
+      "speaker": "any",
+      "text": "la servilleta",
+      "reviewed": false
+    },
+    {
+      "id": "home-134",
+      "en": "the trash",
+      "speaker": "any",
+      "text": "la basura",
+      "reviewed": false
+    },
+    {
+      "id": "home-135",
+      "en": "the broom",
+      "speaker": "any",
+      "text": "la escoba",
+      "reviewed": false
+    },
+    {
+      "id": "home-136",
+      "en": "the mop",
+      "speaker": "any",
+      "text": "el trapeador",
+      "reviewed": false
+    },
+    {
+      "id": "home-137",
+      "en": "the vacuum cleaner",
+      "speaker": "any",
+      "text": "la aspiradora",
+      "reviewed": false
+    },
+    {
+      "id": "home-138",
+      "en": "the laundry basket",
+      "speaker": "any",
+      "text": "la canasta de la ropa",
+      "reviewed": false
+    },
+    {
+      "id": "home-139",
+      "en": "the clothes",
+      "speaker": "any",
+      "text": "la ropa",
+      "reviewed": false
+    },
+    {
+      "id": "home-140",
+      "en": "the shirt",
+      "speaker": "any",
+      "text": "la camisa",
+      "reviewed": false
+    },
+    {
+      "id": "home-141",
+      "en": "the pants",
+      "speaker": "any",
+      "text": "los pantalones",
+      "reviewed": false
+    },
+    {
+      "id": "home-142",
+      "en": "the socks",
+      "speaker": "any",
+      "text": "los calcetines",
+      "reviewed": false
+    },
+    {
+      "id": "home-143",
+      "en": "the non-slip socks",
+      "speaker": "any",
+      "text": "los calcetines antideslizantes",
+      "reviewed": false
+    },
+    {
+      "id": "home-144",
+      "en": "the pajamas",
+      "speaker": "any",
+      "text": "la pijama",
+      "reviewed": false
+    },
+    {
+      "id": "home-145",
+      "en": "the robe",
+      "speaker": "any",
+      "text": "la bata",
+      "reviewed": false
+    },
+    {
+      "id": "home-146",
+      "en": "the jacket",
+      "speaker": "any",
+      "text": "la chamarra",
+      "reviewed": false
+    },
+    {
+      "id": "home-147",
+      "en": "the bedspread",
+      "speaker": "any",
+      "text": "la colcha",
+      "reviewed": false
+    },
+    {
+      "id": "home-148",
+      "en": "the sheets",
+      "speaker": "any",
+      "text": "las sábanas",
+      "reviewed": false
+    },
+    {
+      "id": "home-149",
+      "en": "the mattress",
+      "speaker": "any",
+      "text": "el colchón",
+      "reviewed": false
+    },
+    {
+      "id": "home-150",
+      "en": "the headboard",
+      "speaker": "any",
+      "text": "la cabecera",
+      "reviewed": false
+    },
+    {
+      "id": "home-151",
+      "en": "the bed rail",
+      "speaker": "any",
+      "text": "el barandal de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "home-152",
+      "en": "the hospital bed",
+      "speaker": "any",
+      "text": "la cama de hospital",
+      "reviewed": false
+    },
+    {
+      "id": "home-153",
+      "en": "the commode",
+      "speaker": "any",
+      "text": "el cómodo con silla",
+      "reviewed": false
+    },
+    {
+      "id": "home-154",
+      "en": "the bedside commode",
+      "speaker": "any",
+      "text": "el excusado portátil",
+      "reviewed": false
+    },
+    {
+      "id": "home-155",
+      "en": "the toilet paper",
+      "speaker": "any",
+      "text": "el papel de baño",
+      "reviewed": false
+    },
+    {
+      "id": "home-156",
+      "en": "the soap",
+      "speaker": "any",
+      "text": "el jabón",
+      "reviewed": false
+    },
+    {
+      "id": "home-157",
+      "en": "the shampoo",
+      "speaker": "any",
+      "text": "el champú",
+      "reviewed": false
+    },
+    {
+      "id": "home-158",
+      "en": "the toothbrush",
+      "speaker": "any",
+      "text": "el cepillo de dientes",
+      "reviewed": false
+    },
+    {
+      "id": "home-159",
+      "en": "the toothpaste",
+      "speaker": "any",
+      "text": "la pasta de dientes",
+      "reviewed": false
+    },
+    {
+      "id": "home-160",
+      "en": "the comb",
+      "speaker": "any",
+      "text": "el peine",
+      "reviewed": false
+    },
+    {
+      "id": "home-161",
+      "en": "the razor",
+      "speaker": "any",
+      "text": "el rastrillo",
+      "reviewed": false
+    },
+    {
+      "id": "home-162",
+      "en": "the hair dryer",
+      "speaker": "any",
+      "text": "la secadora de pelo",
+      "reviewed": false
+    },
+    {
+      "id": "home-163",
+      "en": "the bath mat",
+      "speaker": "any",
+      "text": "el tapete del baño",
+      "reviewed": false
+    },
+    {
+      "id": "home-164",
+      "en": "the shower curtain",
+      "speaker": "any",
+      "text": "la cortina del baño",
+      "reviewed": false
+    },
+    {
+      "id": "home-165",
+      "en": "the handheld shower",
+      "speaker": "any",
+      "text": "la regadera de mano",
+      "reviewed": false
+    },
+    {
+      "id": "home-166",
+      "en": "the step into the tub",
+      "speaker": "any",
+      "text": "el borde de la tina",
+      "reviewed": false
+    },
+    {
+      "id": "home-167",
+      "en": "the medicine cabinet",
+      "speaker": "any",
+      "text": "el botiquín",
+      "reviewed": false
+    },
+    {
+      "id": "home-168",
+      "en": "the thermostat",
+      "speaker": "any",
+      "text": "el termostato",
+      "reviewed": false
+    },
+    {
+      "id": "home-169",
+      "en": "the heater",
+      "speaker": "any",
+      "text": "la calefacción",
+      "reviewed": false
+    },
+    {
+      "id": "home-170",
+      "en": "the air conditioner",
+      "speaker": "any",
+      "text": "el aire acondicionado",
+      "reviewed": false
+    },
+    {
+      "id": "home-171",
+      "en": "the fan",
+      "speaker": "any",
+      "text": "el ventilador",
+      "reviewed": false
+    },
+    {
+      "id": "home-172",
+      "en": "the outlet",
+      "speaker": "any",
+      "text": "el enchufe",
+      "reviewed": false
+    },
+    {
+      "id": "home-173",
+      "en": "the extension cord",
+      "speaker": "any",
+      "text": "la extensión",
+      "reviewed": false
+    },
+    {
+      "id": "home-174",
+      "en": "the smoke detector",
+      "speaker": "any",
+      "text": "el detector de humo",
+      "reviewed": false
+    },
+    {
+      "id": "home-175",
+      "en": "the flashlight",
+      "speaker": "any",
+      "text": "la linterna",
+      "reviewed": false
+    },
+    {
+      "id": "home-176",
+      "en": "the remote for the bed",
+      "speaker": "any",
+      "text": "el control de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "home-177",
+      "en": "the reacher",
+      "speaker": "any",
+      "text": "la pinza para alcanzar cosas",
+      "reviewed": false
+    },
+    {
+      "id": "home-178",
+      "en": "the sock aid",
+      "speaker": "any",
+      "text": "el ayudante para ponerse calcetines",
+      "reviewed": false
+    },
+    {
+      "id": "home-179",
+      "en": "the long-handled sponge",
+      "speaker": "any",
+      "text": "la esponja de mango largo",
+      "reviewed": false
+    },
+    {
+      "id": "home-180",
+      "en": "the walker basket",
+      "speaker": "any",
+      "text": "la canasta de la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "home-181",
+      "en": "the walker tray",
+      "speaker": "any",
+      "text": "la charola de la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "home-182",
+      "en": "the oxygen tank",
+      "speaker": "any",
+      "text": "el tanque de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "home-183",
+      "en": "the oxygen tubing",
+      "speaker": "any",
+      "text": "la manguera del oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "home-184",
+      "en": "the pet",
+      "speaker": "any",
+      "text": "la mascota",
+      "reviewed": false
+    },
+    {
+      "id": "home-185",
+      "en": "the dog",
+      "speaker": "any",
+      "text": "el perro",
+      "reviewed": false
+    },
+    {
+      "id": "home-186",
+      "en": "the cat",
+      "speaker": "any",
+      "text": "el gato",
+      "reviewed": false
+    },
+    {
+      "id": "home-187",
+      "en": "How many steps are there?",
+      "speaker": "me",
+      "text": "¿Cuántos escalones hay?",
+      "reviewed": false
+    },
+    {
+      "id": "home-188",
+      "en": "Is there a rail on both sides?",
+      "speaker": "me",
+      "text": "¿Hay barandal de los dos lados?",
+      "reviewed": false
+    },
+    {
+      "id": "home-189",
+      "en": "Is there a step into the shower?",
+      "speaker": "me",
+      "text": "¿Hay un escalón para entrar a la regadera?",
+      "reviewed": false
+    },
+    {
+      "id": "home-190",
+      "en": "Is the bathroom upstairs or downstairs?",
+      "speaker": "me",
+      "text": "¿El baño está arriba o abajo?",
+      "reviewed": false
+    },
+    {
+      "id": "home-191",
+      "en": "Can you get in and out of the tub?",
+      "speaker": "me",
+      "formal": "¿Puede entrar y salir de la tina?",
+      "casual": "¿Puedes entrar y salir de la tina?",
+      "reviewed": false
+    },
+    {
+      "id": "home-192",
+      "en": "Can you get on and off the toilet?",
+      "speaker": "me",
+      "formal": "¿Puede sentarse y pararse del inodoro?",
+      "casual": "¿Puedes sentarte y pararte del inodoro?",
+      "reviewed": false
+    },
+    {
+      "id": "home-193",
+      "en": "Is your bed high or low?",
+      "speaker": "me",
+      "formal": "¿Su cama es alta o baja?",
+      "casual": "¿Tu cama es alta o baja?",
+      "reviewed": false
+    },
+    {
+      "id": "home-194",
+      "en": "Which chair do you sit in most?",
+      "speaker": "me",
+      "formal": "¿En qué silla se sienta más?",
+      "casual": "¿En qué silla te sientas más?",
+      "reviewed": false
+    },
+    {
+      "id": "home-195",
+      "en": "Is there enough light at night?",
+      "speaker": "me",
+      "text": "¿Hay suficiente luz en la noche?",
+      "reviewed": false
+    },
+    {
+      "id": "home-196",
+      "en": "Are there cords on the floor?",
+      "speaker": "me",
+      "text": "¿Hay cables en el piso?",
+      "reviewed": false
+    },
+    {
+      "id": "home-197",
+      "en": "Does your walker fit through the door?",
+      "speaker": "me",
+      "formal": "¿Cabe su andadera por la puerta?",
+      "casual": "¿Cabe tu andadera por la puerta?",
+      "reviewed": false
+    },
+    {
+      "id": "home-198",
+      "en": "Keep the hallway clear",
+      "speaker": "me",
+      "formal": "Mantenga el pasillo despejado",
+      "casual": "Mantén el pasillo despejado",
+      "reviewed": false
+    },
+    {
+      "id": "home-199",
+      "en": "Move the rug out of the way",
+      "speaker": "me",
+      "formal": "Quite el tapete del camino",
+      "casual": "Quita el tapete del camino",
+      "reviewed": false
+    },
+    {
+      "id": "home-200",
+      "en": "Tape down the edge of the rug",
+      "speaker": "me",
+      "formal": "Pegue la orilla del tapete con cinta",
+      "casual": "Pega la orilla del tapete con cinta",
+      "reviewed": false
+    },
+    {
+      "id": "home-201",
+      "en": "Put a light in the hallway",
+      "speaker": "me",
+      "formal": "Ponga una luz en el pasillo",
+      "casual": "Pon una luz en el pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "home-202",
+      "en": "Put the things you use most within reach",
+      "speaker": "me",
+      "formal": "Ponga las cosas que más usa a su alcance",
+      "casual": "Pon las cosas que más usas a tu alcance",
+      "reviewed": false
+    },
+    {
+      "id": "home-203",
+      "en": "Don't stand on a chair",
+      "speaker": "me",
+      "formal": "No se suba a una silla",
+      "casual": "No te subas a una silla",
+      "reviewed": false
+    },
+    {
+      "id": "home-204",
+      "en": "Sit down to get dressed",
+      "speaker": "me",
+      "formal": "Siéntese para vestirse",
+      "casual": "Siéntate para vestirte",
+      "reviewed": false
+    },
+    {
+      "id": "home-205",
+      "en": "Sit on the tub bench to shower",
+      "speaker": "me",
+      "formal": "Siéntese en el banco para bañarse",
+      "casual": "Siéntate en el banco para bañarte",
+      "reviewed": false
+    },
+    {
+      "id": "home-206",
+      "en": "Use the grab bar, not the towel bar",
+      "speaker": "me",
+      "formal": "Use la barra de apoyo, no el toallero",
+      "casual": "Usa la barra de apoyo, no el toallero",
       "reviewed": false
     }
   ]

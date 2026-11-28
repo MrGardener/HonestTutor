@@ -1,25 +1,31 @@
 import { describe, expect, it } from 'vitest';
 import { BUILT_IN_PHRASES, BUILT_IN_TOPICS, builtInPhrasesFor, getBuiltInPhrase, seededText, SEED_LANG } from './index';
 import { spanishSoundsLike } from '../../pronounce/spanish';
+import { localGloss } from '../../practice/gloss';
 
 describe('seed content', () => {
-  it('has the 8 topics from the spec plus Around the house', () => {
+  it('has the spec topics plus the healthcare topics', () => {
     expect(BUILT_IN_TOPICS.map((t) => t.name)).toEqual([
       'Everyday basics',
-      'Food & restaurant',
-      'Health & doctor',
-      'Travel & transport',
       'Physical therapy tasks & questions',
       'Body parts',
       'Around the house',
-      'Silence-breakers',
+      'Nursing care & vital signs',
+      "Doctor's exam & medical history",
+      'Medications',
+      'Hospital stay, surgery & going home',
+      'Health & doctor',
       'Instructions for a healthcare worker',
+      'Numbers, days & times',
+      'Silence-breakers',
+      'Food & restaurant',
+      'Travel & transport',
     ]);
   });
 
-  it('has at least 50 phrases per topic', () => {
+  it('has at least 200 phrases per topic', () => {
     for (const t of BUILT_IN_TOPICS) {
-      expect(builtInPhrasesFor(t.id).length, t.id).toBeGreaterThanOrEqual(50);
+      expect(builtInPhrasesFor(t.id).length, t.id).toBeGreaterThanOrEqual(200);
     }
   });
 
@@ -75,5 +81,17 @@ describe('seed content', () => {
         expect(out, p.id).toMatch(/^[a-zA-Z0-9 -]+$/);
       }
     }
+  });
+
+  it('every Spanish word in the ready-made phrases has an English meaning for flashcards', () => {
+    const missing = new Set<string>();
+    for (const p of BUILT_IN_PHRASES) {
+      for (const f of ['formal', 'casual'] as const) {
+        for (const w of seededText(p, SEED_LANG, f)!.text.split(/\s+/)) {
+          if (/\p{L}/u.test(w) && !localGloss(w, SEED_LANG)) missing.add(w);
+        }
+      }
+    }
+    expect([...missing]).toEqual([]);
   });
 });

@@ -44,8 +44,10 @@ export function Help() {
           <strong>🎤 Say it, check me</strong>: say the phrase out loud. The app tells you if it understood you.
         </li>
         <li>
-          <strong>🃏 Flashcards</strong> (inside any topic): shows one phrase at a time in your language only. Guess what it means, then tap the card to see the
-          English. Tap "I knew it" or "Not yet". At the end you can practice just the ones you missed.
+          <strong>🃏 Flashcards</strong> (inside any topic, or "all topics" on the Topics screen): shows one phrase at a time in your language only. Press and hold a
+          word to see what that word means in English; let go and the word comes back. "Hold to see the whole phrase" shows the full English. Tap "I knew it,
+          next" or "Not yet, next" to count your guess. "Previous" and "Cards so far" let you go back and review. At the end you can practice just the ones you
+          missed.
         </li>
         <li>
           <strong>Formal / Casual</strong>: formal is polite, for patients and people you don't know. Casual is for friends and family.

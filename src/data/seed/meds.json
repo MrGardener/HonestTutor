@@ -1,0 +1,1550 @@
+{
+  "id": "meds",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "meds-001",
+      "en": "What medicines do you take?",
+      "speaker": "me",
+      "formal": "¿Qué medicinas toma?",
+      "casual": "¿Qué medicinas tomas?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-002",
+      "en": "Did you take your medicine today?",
+      "speaker": "me",
+      "formal": "¿Tomó su medicina hoy?",
+      "casual": "¿Tomaste tu medicina hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-003",
+      "en": "Take this medicine",
+      "speaker": "me",
+      "formal": "Tome esta medicina",
+      "casual": "Toma esta medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-004",
+      "en": "Take one pill",
+      "speaker": "me",
+      "formal": "Tome una pastilla",
+      "casual": "Toma una pastilla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-005",
+      "en": "Take two pills",
+      "speaker": "me",
+      "formal": "Tome dos pastillas",
+      "casual": "Toma dos pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-006",
+      "en": "Take half a pill",
+      "speaker": "me",
+      "formal": "Tome media pastilla",
+      "casual": "Toma media pastilla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-007",
+      "en": "Once a day",
+      "speaker": "me",
+      "text": "Una vez al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-008",
+      "en": "Twice a day",
+      "speaker": "me",
+      "text": "Dos veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-009",
+      "en": "Three times a day",
+      "speaker": "me",
+      "text": "Tres veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-010",
+      "en": "Four times a day",
+      "speaker": "me",
+      "text": "Cuatro veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-011",
+      "en": "Every four hours",
+      "speaker": "me",
+      "text": "Cada cuatro horas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-012",
+      "en": "Every six hours",
+      "speaker": "me",
+      "text": "Cada seis horas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-013",
+      "en": "Every eight hours",
+      "speaker": "me",
+      "text": "Cada ocho horas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-014",
+      "en": "Every twelve hours",
+      "speaker": "me",
+      "text": "Cada doce horas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-015",
+      "en": "In the morning",
+      "speaker": "me",
+      "text": "En la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "meds-016",
+      "en": "At night",
+      "speaker": "me",
+      "text": "En la noche",
+      "reviewed": false
+    },
+    {
+      "id": "meds-017",
+      "en": "At bedtime",
+      "speaker": "me",
+      "text": "Antes de dormir",
+      "reviewed": false
+    },
+    {
+      "id": "meds-018",
+      "en": "With food",
+      "speaker": "me",
+      "text": "Con comida",
+      "reviewed": false
+    },
+    {
+      "id": "meds-019",
+      "en": "On an empty stomach",
+      "speaker": "me",
+      "text": "En ayunas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-020",
+      "en": "Before meals",
+      "speaker": "me",
+      "text": "Antes de comer",
+      "reviewed": false
+    },
+    {
+      "id": "meds-021",
+      "en": "After meals",
+      "speaker": "me",
+      "text": "Después de comer",
+      "reviewed": false
+    },
+    {
+      "id": "meds-022",
+      "en": "With a full glass of water",
+      "speaker": "me",
+      "text": "Con un vaso lleno de agua",
+      "reviewed": false
+    },
+    {
+      "id": "meds-023",
+      "en": "Only when you need it",
+      "speaker": "me",
+      "formal": "Solo cuando lo necesite",
+      "casual": "Solo cuando lo necesites",
+      "reviewed": false
+    },
+    {
+      "id": "meds-024",
+      "en": "Only if you have pain",
+      "speaker": "me",
+      "formal": "Solo si tiene dolor",
+      "casual": "Solo si tienes dolor",
+      "reviewed": false
+    },
+    {
+      "id": "meds-025",
+      "en": "Don't take more than this",
+      "speaker": "me",
+      "formal": "No tome más de esto",
+      "casual": "No tomes más de esto",
+      "reviewed": false
+    },
+    {
+      "id": "meds-026",
+      "en": "Don't take more than four a day",
+      "speaker": "me",
+      "formal": "No tome más de cuatro al día",
+      "casual": "No tomes más de cuatro al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-027",
+      "en": "For seven days",
+      "speaker": "me",
+      "text": "Por siete días",
+      "reviewed": false
+    },
+    {
+      "id": "meds-028",
+      "en": "For ten days",
+      "speaker": "me",
+      "text": "Por diez días",
+      "reviewed": false
+    },
+    {
+      "id": "meds-029",
+      "en": "Until it's finished",
+      "speaker": "me",
+      "text": "Hasta que se termine",
+      "reviewed": false
+    },
+    {
+      "id": "meds-030",
+      "en": "Finish all the medicine",
+      "speaker": "me",
+      "formal": "Termine toda la medicina",
+      "casual": "Termina toda la medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-031",
+      "en": "Don't stop taking it",
+      "speaker": "me",
+      "formal": "No deje de tomarla",
+      "casual": "No dejes de tomarla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-032",
+      "en": "Even if you feel better",
+      "speaker": "me",
+      "formal": "Aunque se sienta mejor",
+      "casual": "Aunque te sientas mejor",
+      "reviewed": false
+    },
+    {
+      "id": "meds-033",
+      "en": "Don't skip doses",
+      "speaker": "me",
+      "formal": "No se salte ninguna dosis",
+      "casual": "No te saltes ninguna dosis",
+      "reviewed": false
+    },
+    {
+      "id": "meds-034",
+      "en": "If you forget a dose, take it when you remember",
+      "speaker": "me",
+      "formal": "Si se le olvida una dosis, tómela cuando se acuerde",
+      "casual": "Si se te olvida una dosis, tómala cuando te acuerdes",
+      "reviewed": false
+    },
+    {
+      "id": "meds-035",
+      "en": "Don't take two doses at once",
+      "speaker": "me",
+      "formal": "No tome dos dosis juntas",
+      "casual": "No tomes dos dosis juntas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-036",
+      "en": "Don't crush this pill",
+      "speaker": "me",
+      "formal": "No muela esta pastilla",
+      "casual": "No muelas esta pastilla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-037",
+      "en": "Don't chew it",
+      "speaker": "me",
+      "formal": "No la mastique",
+      "casual": "No la mastiques",
+      "reviewed": false
+    },
+    {
+      "id": "meds-038",
+      "en": "Swallow it whole",
+      "speaker": "me",
+      "formal": "Tráguesela entera",
+      "casual": "Trágatela entera",
+      "reviewed": false
+    },
+    {
+      "id": "meds-039",
+      "en": "Let it dissolve under your tongue",
+      "speaker": "me",
+      "formal": "Deje que se disuelva debajo de la lengua",
+      "casual": "Deja que se disuelva debajo de la lengua",
+      "reviewed": false
+    },
+    {
+      "id": "meds-040",
+      "en": "Shake it well",
+      "speaker": "me",
+      "formal": "Agítelo bien",
+      "casual": "Agítalo bien",
+      "reviewed": false
+    },
+    {
+      "id": "meds-041",
+      "en": "Use this spoon to measure",
+      "speaker": "me",
+      "formal": "Use esta cucharita para medir",
+      "casual": "Usa esta cucharita para medir",
+      "reviewed": false
+    },
+    {
+      "id": "meds-042",
+      "en": "One teaspoon",
+      "speaker": "me",
+      "text": "Una cucharadita",
+      "reviewed": false
+    },
+    {
+      "id": "meds-043",
+      "en": "Five milliliters",
+      "speaker": "me",
+      "text": "Cinco mililitros",
+      "reviewed": false
+    },
+    {
+      "id": "meds-044",
+      "en": "Put two drops in each eye",
+      "speaker": "me",
+      "formal": "Póngase dos gotas en cada ojo",
+      "casual": "Ponte dos gotas en cada ojo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-045",
+      "en": "Put the drops in your ear",
+      "speaker": "me",
+      "formal": "Póngase las gotas en el oído",
+      "casual": "Ponte las gotas en el oído",
+      "reviewed": false
+    },
+    {
+      "id": "meds-046",
+      "en": "Apply the cream twice a day",
+      "speaker": "me",
+      "formal": "Póngase la crema dos veces al día",
+      "casual": "Ponte la crema dos veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-047",
+      "en": "Apply a thin layer",
+      "speaker": "me",
+      "formal": "Póngase una capa delgada",
+      "casual": "Ponte una capa delgada",
+      "reviewed": false
+    },
+    {
+      "id": "meds-048",
+      "en": "Use the inhaler",
+      "speaker": "me",
+      "formal": "Use el inhalador",
+      "casual": "Usa el inhalador",
+      "reviewed": false
+    },
+    {
+      "id": "meds-049",
+      "en": "Two puffs",
+      "speaker": "me",
+      "text": "Dos inhalaciones",
+      "reviewed": false
+    },
+    {
+      "id": "meds-050",
+      "en": "Rinse your mouth after using it",
+      "speaker": "me",
+      "formal": "Enjuáguese la boca después de usarlo",
+      "casual": "Enjuágate la boca después de usarlo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-051",
+      "en": "Put on a new patch every day",
+      "speaker": "me",
+      "formal": "Póngase un parche nuevo cada día",
+      "casual": "Ponte un parche nuevo cada día",
+      "reviewed": false
+    },
+    {
+      "id": "meds-052",
+      "en": "Take off the old patch",
+      "speaker": "me",
+      "formal": "Quítese el parche viejo",
+      "casual": "Quítate el parche viejo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-053",
+      "en": "This is an injection",
+      "speaker": "me",
+      "text": "Esta es una inyección",
+      "reviewed": false
+    },
+    {
+      "id": "meds-054",
+      "en": "Inject it in your stomach",
+      "speaker": "me",
+      "formal": "Inyéctesela en el estómago",
+      "casual": "Inyéctatela en el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "meds-055",
+      "en": "Change the place each time",
+      "speaker": "me",
+      "formal": "Cambie de lugar cada vez",
+      "casual": "Cambia de lugar cada vez",
+      "reviewed": false
+    },
+    {
+      "id": "meds-056",
+      "en": "Check your blood sugar before you inject",
+      "speaker": "me",
+      "formal": "Revise su azúcar antes de inyectarse",
+      "casual": "Revisa tu azúcar antes de inyectarte",
+      "reviewed": false
+    },
+    {
+      "id": "meds-057",
+      "en": "This is your insulin",
+      "speaker": "me",
+      "formal": "Esta es su insulina",
+      "casual": "Esta es tu insulina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-058",
+      "en": "Keep the insulin in the refrigerator",
+      "speaker": "me",
+      "formal": "Guarde la insulina en el refrigerador",
+      "casual": "Guarda la insulina en el refrigerador",
+      "reviewed": false
+    },
+    {
+      "id": "meds-059",
+      "en": "Keep it in a cool, dry place",
+      "speaker": "me",
+      "formal": "Guárdela en un lugar fresco y seco",
+      "casual": "Guárdala en un lugar fresco y seco",
+      "reviewed": false
+    },
+    {
+      "id": "meds-060",
+      "en": "Keep it away from children",
+      "speaker": "me",
+      "formal": "Manténgala fuera del alcance de los niños",
+      "casual": "Mantenla fuera del alcance de los niños",
+      "reviewed": false
+    },
+    {
+      "id": "meds-061",
+      "en": "This is for pain",
+      "speaker": "me",
+      "text": "Esto es para el dolor",
+      "reviewed": false
+    },
+    {
+      "id": "meds-062",
+      "en": "This is for blood pressure",
+      "speaker": "me",
+      "text": "Esto es para la presión",
+      "reviewed": false
+    },
+    {
+      "id": "meds-063",
+      "en": "This is for diabetes",
+      "speaker": "me",
+      "text": "Esto es para la diabetes",
+      "reviewed": false
+    },
+    {
+      "id": "meds-064",
+      "en": "This is for your heart",
+      "speaker": "me",
+      "text": "Esto es para el corazón",
+      "reviewed": false
+    },
+    {
+      "id": "meds-065",
+      "en": "This is for cholesterol",
+      "speaker": "me",
+      "text": "Esto es para el colesterol",
+      "reviewed": false
+    },
+    {
+      "id": "meds-066",
+      "en": "This is for infection",
+      "speaker": "me",
+      "text": "Esto es para la infección",
+      "reviewed": false
+    },
+    {
+      "id": "meds-067",
+      "en": "This is an antibiotic",
+      "speaker": "me",
+      "text": "Este es un antibiótico",
+      "reviewed": false
+    },
+    {
+      "id": "meds-068",
+      "en": "This is a blood thinner",
+      "speaker": "me",
+      "text": "Esto es para adelgazar la sangre",
+      "reviewed": false
+    },
+    {
+      "id": "meds-069",
+      "en": "This is for your stomach",
+      "speaker": "me",
+      "text": "Esto es para el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "meds-070",
+      "en": "This is for nausea",
+      "speaker": "me",
+      "text": "Esto es para las náuseas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-071",
+      "en": "This is for sleep",
+      "speaker": "me",
+      "text": "Esto es para dormir",
+      "reviewed": false
+    },
+    {
+      "id": "meds-072",
+      "en": "This is for anxiety",
+      "speaker": "me",
+      "text": "Esto es para la ansiedad",
+      "reviewed": false
+    },
+    {
+      "id": "meds-073",
+      "en": "This is for depression",
+      "speaker": "me",
+      "text": "Esto es para la depresión",
+      "reviewed": false
+    },
+    {
+      "id": "meds-074",
+      "en": "This is for allergies",
+      "speaker": "me",
+      "text": "Esto es para las alergias",
+      "reviewed": false
+    },
+    {
+      "id": "meds-075",
+      "en": "This is for swelling",
+      "speaker": "me",
+      "text": "Esto es para la hinchazón",
+      "reviewed": false
+    },
+    {
+      "id": "meds-076",
+      "en": "This is a water pill",
+      "speaker": "me",
+      "text": "Esta es una pastilla para orinar",
+      "reviewed": false
+    },
+    {
+      "id": "meds-077",
+      "en": "It will make you urinate more",
+      "speaker": "me",
+      "formal": "Lo va a hacer orinar más",
+      "casual": "Te va a hacer orinar más",
+      "reviewed": false
+    },
+    {
+      "id": "meds-078",
+      "en": "This is a stool softener",
+      "speaker": "me",
+      "text": "Esto es para ablandar el excremento",
+      "reviewed": false
+    },
+    {
+      "id": "meds-079",
+      "en": "This is a vitamin",
+      "speaker": "me",
+      "text": "Esta es una vitamina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-080",
+      "en": "This is for your thyroid",
+      "speaker": "me",
+      "text": "Esto es para la tiroides",
+      "reviewed": false
+    },
+    {
+      "id": "meds-081",
+      "en": "This is for seizures",
+      "speaker": "me",
+      "text": "Esto es para las convulsiones",
+      "reviewed": false
+    },
+    {
+      "id": "meds-082",
+      "en": "This is an anti-inflammatory",
+      "speaker": "me",
+      "text": "Este es un antiinflamatorio",
+      "reviewed": false
+    },
+    {
+      "id": "meds-083",
+      "en": "This is a muscle relaxant",
+      "speaker": "me",
+      "text": "Este es un relajante muscular",
+      "reviewed": false
+    },
+    {
+      "id": "meds-084",
+      "en": "It may make you sleepy",
+      "speaker": "me",
+      "formal": "Le puede dar sueño",
+      "casual": "Te puede dar sueño",
+      "reviewed": false
+    },
+    {
+      "id": "meds-085",
+      "en": "Don't drive after taking it",
+      "speaker": "me",
+      "formal": "No maneje después de tomarla",
+      "casual": "No manejes después de tomarla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-086",
+      "en": "Don't drink alcohol with this medicine",
+      "speaker": "me",
+      "formal": "No tome alcohol con esta medicina",
+      "casual": "No tomes alcohol con esta medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-087",
+      "en": "Don't take it with grapefruit juice",
+      "speaker": "me",
+      "formal": "No la tome con jugo de toronja",
+      "casual": "No la tomes con jugo de toronja",
+      "reviewed": false
+    },
+    {
+      "id": "meds-088",
+      "en": "Avoid the sun",
+      "speaker": "me",
+      "formal": "Evite el sol",
+      "casual": "Evita el sol",
+      "reviewed": false
+    },
+    {
+      "id": "meds-089",
+      "en": "It may upset your stomach",
+      "speaker": "me",
+      "formal": "Le puede caer pesada al estómago",
+      "casual": "Te puede caer pesada al estómago",
+      "reviewed": false
+    },
+    {
+      "id": "meds-090",
+      "en": "Take it with food to avoid stomach pain",
+      "speaker": "me",
+      "formal": "Tómela con comida para evitar dolor de estómago",
+      "casual": "Tómala con comida para evitar dolor de estómago",
+      "reviewed": false
+    },
+    {
+      "id": "meds-091",
+      "en": "It may make you dizzy",
+      "speaker": "me",
+      "formal": "Le puede causar mareo",
+      "casual": "Te puede causar mareo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-092",
+      "en": "Stand up slowly",
+      "speaker": "me",
+      "formal": "Levántese despacio",
+      "casual": "Levántate despacio",
+      "reviewed": false
+    },
+    {
+      "id": "meds-093",
+      "en": "It may cause constipation",
+      "speaker": "me",
+      "text": "Puede causar estreñimiento",
+      "reviewed": false
+    },
+    {
+      "id": "meds-094",
+      "en": "It may cause diarrhea",
+      "speaker": "me",
+      "text": "Puede causar diarrea",
+      "reviewed": false
+    },
+    {
+      "id": "meds-095",
+      "en": "It may cause a dry mouth",
+      "speaker": "me",
+      "text": "Puede causar boca seca",
+      "reviewed": false
+    },
+    {
+      "id": "meds-096",
+      "en": "It may cause a headache",
+      "speaker": "me",
+      "text": "Puede causar dolor de cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "meds-097",
+      "en": "You may bruise easily",
+      "speaker": "me",
+      "formal": "Le pueden salir moretones fácilmente",
+      "casual": "Te pueden salir moretones fácilmente",
+      "reviewed": false
+    },
+    {
+      "id": "meds-098",
+      "en": "Watch for bleeding",
+      "speaker": "me",
+      "formal": "Esté pendiente de cualquier sangrado",
+      "casual": "Está pendiente de cualquier sangrado",
+      "reviewed": false
+    },
+    {
+      "id": "meds-099",
+      "en": "Call me if you have side effects",
+      "speaker": "me",
+      "formal": "Llámeme si tiene efectos secundarios",
+      "casual": "Llámame si tienes efectos secundarios",
+      "reviewed": false
+    },
+    {
+      "id": "meds-100",
+      "en": "Stop taking it if you get a rash",
+      "speaker": "me",
+      "formal": "Deje de tomarla si le salen ronchas",
+      "casual": "Deja de tomarla si te salen ronchas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-101",
+      "en": "Go to the emergency room if you can't breathe",
+      "speaker": "me",
+      "formal": "Vaya a urgencias si no puede respirar",
+      "casual": "Ve a urgencias si no puedes respirar",
+      "reviewed": false
+    },
+    {
+      "id": "meds-102",
+      "en": "Do you have any side effects?",
+      "speaker": "me",
+      "formal": "¿Tiene algún efecto secundario?",
+      "casual": "¿Tienes algún efecto secundario?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-103",
+      "en": "Does this medicine help?",
+      "speaker": "me",
+      "formal": "¿Le ayuda esta medicina?",
+      "casual": "¿Te ayuda esta medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-104",
+      "en": "Are you taking it every day?",
+      "speaker": "me",
+      "formal": "¿La está tomando todos los días?",
+      "casual": "¿La estás tomando todos los días?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-105",
+      "en": "How many do you have left?",
+      "speaker": "me",
+      "formal": "¿Cuántas le quedan?",
+      "casual": "¿Cuántas te quedan?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-106",
+      "en": "Do you need a refill?",
+      "speaker": "me",
+      "formal": "¿Necesita más medicina?",
+      "casual": "¿Necesitas más medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-107",
+      "en": "Can you afford your medicines?",
+      "speaker": "me",
+      "formal": "¿Puede pagar sus medicinas?",
+      "casual": "¿Puedes pagar tus medicinas?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-108",
+      "en": "Who gives you your medicines?",
+      "speaker": "me",
+      "formal": "¿Quién le da sus medicinas?",
+      "casual": "¿Quién te da tus medicinas?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-109",
+      "en": "Do you use a pill box?",
+      "speaker": "me",
+      "formal": "¿Usa un pastillero?",
+      "casual": "¿Usas un pastillero?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-110",
+      "en": "Bring your pill bottles",
+      "speaker": "me",
+      "formal": "Traiga sus frascos de medicina",
+      "casual": "Trae tus frascos de medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-111",
+      "en": "Read the label",
+      "speaker": "me",
+      "formal": "Lea la etiqueta",
+      "casual": "Lee la etiqueta",
+      "reviewed": false
+    },
+    {
+      "id": "meds-112",
+      "en": "This is the name of the medicine",
+      "speaker": "me",
+      "text": "Este es el nombre de la medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-113",
+      "en": "This is the dose",
+      "speaker": "me",
+      "text": "Esta es la dosis",
+      "reviewed": false
+    },
+    {
+      "id": "meds-114",
+      "en": "I'm changing your dose",
+      "speaker": "me",
+      "formal": "Le voy a cambiar la dosis",
+      "casual": "Te voy a cambiar la dosis",
+      "reviewed": false
+    },
+    {
+      "id": "meds-115",
+      "en": "Take a higher dose",
+      "speaker": "me",
+      "formal": "Tome una dosis más alta",
+      "casual": "Toma una dosis más alta",
+      "reviewed": false
+    },
+    {
+      "id": "meds-116",
+      "en": "Take a lower dose",
+      "speaker": "me",
+      "formal": "Tome una dosis más baja",
+      "casual": "Toma una dosis más baja",
+      "reviewed": false
+    },
+    {
+      "id": "meds-117",
+      "en": "Stop taking this medicine",
+      "speaker": "me",
+      "formal": "Deje de tomar esta medicina",
+      "casual": "Deja de tomar esta medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-118",
+      "en": "Start taking this new medicine",
+      "speaker": "me",
+      "formal": "Empiece a tomar esta medicina nueva",
+      "casual": "Empieza a tomar esta medicina nueva",
+      "reviewed": false
+    },
+    {
+      "id": "meds-119",
+      "en": "This replaces your old medicine",
+      "speaker": "me",
+      "formal": "Esta reemplaza su medicina anterior",
+      "casual": "Esta reemplaza tu medicina anterior",
+      "reviewed": false
+    },
+    {
+      "id": "meds-120",
+      "en": "Don't take both",
+      "speaker": "me",
+      "formal": "No tome las dos",
+      "casual": "No tomes las dos",
+      "reviewed": false
+    },
+    {
+      "id": "meds-121",
+      "en": "Take it at the same time every day",
+      "speaker": "me",
+      "formal": "Tómela a la misma hora todos los días",
+      "casual": "Tómala a la misma hora todos los días",
+      "reviewed": false
+    },
+    {
+      "id": "meds-122",
+      "en": "Set an alarm on your phone",
+      "speaker": "me",
+      "formal": "Ponga una alarma en su teléfono",
+      "casual": "Pon una alarma en tu teléfono",
+      "reviewed": false
+    },
+    {
+      "id": "meds-123",
+      "en": "Don't share your medicine",
+      "speaker": "me",
+      "formal": "No comparta su medicina",
+      "casual": "No compartas tu medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-124",
+      "en": "Don't take medicine from other people",
+      "speaker": "me",
+      "formal": "No tome medicina de otras personas",
+      "casual": "No tomes medicina de otras personas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-125",
+      "en": "Ask before taking anything new",
+      "speaker": "me",
+      "formal": "Pregunte antes de tomar algo nuevo",
+      "casual": "Pregunta antes de tomar algo nuevo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-126",
+      "en": "Including vitamins and herbs",
+      "speaker": "me",
+      "text": "Incluyendo vitaminas y hierbas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-127",
+      "en": "You can buy this at the pharmacy",
+      "speaker": "me",
+      "formal": "Esto lo puede comprar en la farmacia",
+      "casual": "Esto lo puedes comprar en la farmacia",
+      "reviewed": false
+    },
+    {
+      "id": "meds-128",
+      "en": "You don't need a prescription for this",
+      "speaker": "me",
+      "formal": "Para esto no necesita receta",
+      "casual": "Para esto no necesitas receta",
+      "reviewed": false
+    },
+    {
+      "id": "meds-129",
+      "en": "Here is your prescription",
+      "speaker": "me",
+      "formal": "Aquí está su receta",
+      "casual": "Aquí está tu receta",
+      "reviewed": false
+    },
+    {
+      "id": "meds-130",
+      "en": "Take the prescription to the pharmacy",
+      "speaker": "me",
+      "formal": "Lleve la receta a la farmacia",
+      "casual": "Lleva la receta a la farmacia",
+      "reviewed": false
+    },
+    {
+      "id": "meds-131",
+      "en": "The pharmacy will call you",
+      "speaker": "me",
+      "formal": "La farmacia le va a llamar",
+      "casual": "La farmacia te va a llamar",
+      "reviewed": false
+    },
+    {
+      "id": "meds-132",
+      "en": "Your medicine is ready",
+      "speaker": "me",
+      "formal": "Su medicina está lista",
+      "casual": "Tu medicina está lista",
+      "reviewed": false
+    },
+    {
+      "id": "meds-133",
+      "en": "Do you have insurance?",
+      "speaker": "me",
+      "formal": "¿Tiene seguro?",
+      "casual": "¿Tienes seguro?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-134",
+      "en": "There is a cheaper option",
+      "speaker": "me",
+      "text": "Hay una opción más barata",
+      "reviewed": false
+    },
+    {
+      "id": "meds-135",
+      "en": "This is the generic version",
+      "speaker": "me",
+      "text": "Esta es la versión genérica",
+      "reviewed": false
+    },
+    {
+      "id": "meds-136",
+      "en": "It's the same medicine",
+      "speaker": "me",
+      "text": "Es la misma medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-137",
+      "en": "Are you allergic to any medicine?",
+      "speaker": "me",
+      "formal": "¿Es alérgico a alguna medicina?",
+      "casual": "¿Eres alérgico a alguna medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-138",
+      "en": "What happened when you took it?",
+      "speaker": "me",
+      "formal": "¿Qué le pasó cuando la tomó?",
+      "casual": "¿Qué te pasó cuando la tomaste?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-139",
+      "en": "Have you taken this before?",
+      "speaker": "me",
+      "formal": "¿Ha tomado esto antes?",
+      "casual": "¿Has tomado esto antes?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-140",
+      "en": "When did you take the last dose?",
+      "speaker": "me",
+      "formal": "¿Cuándo tomó la última dosis?",
+      "casual": "¿Cuándo tomaste la última dosis?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-141",
+      "en": "How much did you take?",
+      "speaker": "me",
+      "formal": "¿Cuánto tomó?",
+      "casual": "¿Cuánto tomaste?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-142",
+      "en": "Did you take extra pills?",
+      "speaker": "me",
+      "formal": "¿Tomó pastillas de más?",
+      "casual": "¿Tomaste pastillas de más?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-143",
+      "en": "I'm going to give you something for the pain",
+      "speaker": "me",
+      "formal": "Le voy a dar algo para el dolor",
+      "casual": "Te voy a dar algo para el dolor",
+      "reviewed": false
+    },
+    {
+      "id": "meds-144",
+      "en": "It will work in thirty minutes",
+      "speaker": "me",
+      "text": "Va a hacer efecto en treinta minutos",
+      "reviewed": false
+    },
+    {
+      "id": "meds-145",
+      "en": "Let me know if it doesn't help",
+      "speaker": "me",
+      "formal": "Avíseme si no le ayuda",
+      "casual": "Avísame si no te ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "meds-146",
+      "en": "You can have more in four hours",
+      "speaker": "me",
+      "formal": "Puede tomar más en cuatro horas",
+      "casual": "Puedes tomar más en cuatro horas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-147",
+      "en": "It's too early for more medicine",
+      "speaker": "me",
+      "text": "Todavía es muy pronto para más medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-148",
+      "en": "This medicine is strong",
+      "speaker": "me",
+      "text": "Esta medicina es fuerte",
+      "reviewed": false
+    },
+    {
+      "id": "meds-149",
+      "en": "It can be addictive",
+      "speaker": "me",
+      "text": "Puede crear adicción",
+      "reviewed": false
+    },
+    {
+      "id": "meds-150",
+      "en": "Take only what you need",
+      "speaker": "me",
+      "formal": "Tome solo lo que necesite",
+      "casual": "Toma solo lo que necesites",
+      "reviewed": false
+    },
+    {
+      "id": "meds-151",
+      "en": "Keep it locked up",
+      "speaker": "me",
+      "formal": "Guárdela bajo llave",
+      "casual": "Guárdala bajo llave",
+      "reviewed": false
+    },
+    {
+      "id": "meds-152",
+      "en": "Throw away old medicine safely",
+      "speaker": "me",
+      "formal": "Tire la medicina vieja de forma segura",
+      "casual": "Tira la medicina vieja de forma segura",
+      "reviewed": false
+    },
+    {
+      "id": "meds-153",
+      "en": "Check the expiration date",
+      "speaker": "me",
+      "formal": "Revise la fecha de caducidad",
+      "casual": "Revisa la fecha de caducidad",
+      "reviewed": false
+    },
+    {
+      "id": "meds-154",
+      "en": "This medicine is expired",
+      "speaker": "me",
+      "text": "Esta medicina ya caducó",
+      "reviewed": false
+    },
+    {
+      "id": "meds-155",
+      "en": "Take your blood pressure before this pill",
+      "speaker": "me",
+      "formal": "Tómese la presión antes de esta pastilla",
+      "casual": "Tómate la presión antes de esta pastilla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-156",
+      "en": "Don't take it if your pressure is low",
+      "speaker": "me",
+      "formal": "No la tome si tiene la presión baja",
+      "casual": "No la tomes si tienes la presión baja",
+      "reviewed": false
+    },
+    {
+      "id": "meds-157",
+      "en": "Check your pulse before taking it",
+      "speaker": "me",
+      "formal": "Tómese el pulso antes de tomarla",
+      "casual": "Tómate el pulso antes de tomarla",
+      "reviewed": false
+    },
+    {
+      "id": "meds-158",
+      "en": "You need blood tests with this medicine",
+      "speaker": "me",
+      "formal": "Necesita análisis de sangre con esta medicina",
+      "casual": "Necesitas análisis de sangre con esta medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-159",
+      "en": "Eat the same amount of green vegetables",
+      "speaker": "me",
+      "formal": "Coma la misma cantidad de verduras verdes",
+      "casual": "Come la misma cantidad de verduras verdes",
+      "reviewed": false
+    },
+    {
+      "id": "meds-160",
+      "en": "Use a soft toothbrush",
+      "speaker": "me",
+      "formal": "Use un cepillo de dientes suave",
+      "casual": "Usa un cepillo de dientes suave",
+      "reviewed": false
+    },
+    {
+      "id": "meds-161",
+      "en": "Tell your dentist you take this",
+      "speaker": "me",
+      "formal": "Dígale a su dentista que toma esto",
+      "casual": "Dile a tu dentista que tomas esto",
+      "reviewed": false
+    },
+    {
+      "id": "meds-162",
+      "en": "Low blood sugar can make you shaky",
+      "speaker": "me",
+      "formal": "El azúcar baja lo puede hacer temblar",
+      "casual": "El azúcar baja te puede hacer temblar",
+      "reviewed": false
+    },
+    {
+      "id": "meds-163",
+      "en": "If your sugar is low, drink juice",
+      "speaker": "me",
+      "formal": "Si tiene el azúcar baja, tome jugo",
+      "casual": "Si tienes el azúcar baja, toma jugo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-164",
+      "en": "Always carry candy",
+      "speaker": "me",
+      "formal": "Siempre traiga dulces",
+      "casual": "Siempre trae dulces",
+      "reviewed": false
+    },
+    {
+      "id": "meds-165",
+      "en": "Use the nitroglycerin for chest pain",
+      "speaker": "me",
+      "formal": "Use la nitroglicerina para el dolor de pecho",
+      "casual": "Usa la nitroglicerina para el dolor de pecho",
+      "reviewed": false
+    },
+    {
+      "id": "meds-166",
+      "en": "Put one under your tongue",
+      "speaker": "me",
+      "formal": "Póngase una debajo de la lengua",
+      "casual": "Ponte una debajo de la lengua",
+      "reviewed": false
+    },
+    {
+      "id": "meds-167",
+      "en": "If the pain doesn't go away, call 911",
+      "speaker": "me",
+      "formal": "Si el dolor no se quita, llame al 911",
+      "casual": "Si el dolor no se quita, llama al 911",
+      "reviewed": false
+    },
+    {
+      "id": "meds-168",
+      "en": "Breathe in slowly with the inhaler",
+      "speaker": "me",
+      "formal": "Inhale despacio con el inhalador",
+      "casual": "Inhala despacio con el inhalador",
+      "reviewed": false
+    },
+    {
+      "id": "meds-169",
+      "en": "Hold your breath for ten seconds",
+      "speaker": "me",
+      "formal": "Aguante la respiración diez segundos",
+      "casual": "Aguanta la respiración diez segundos",
+      "reviewed": false
+    },
+    {
+      "id": "meds-170",
+      "en": "Use the spacer",
+      "speaker": "me",
+      "formal": "Use el espaciador",
+      "casual": "Usa el espaciador",
+      "reviewed": false
+    },
+    {
+      "id": "meds-171",
+      "en": "This is your rescue inhaler",
+      "speaker": "me",
+      "formal": "Este es su inhalador de rescate",
+      "casual": "Este es tu inhalador de rescate",
+      "reviewed": false
+    },
+    {
+      "id": "meds-172",
+      "en": "Use it when you can't breathe well",
+      "speaker": "me",
+      "formal": "Úselo cuando no pueda respirar bien",
+      "casual": "Úsalo cuando no puedas respirar bien",
+      "reviewed": false
+    },
+    {
+      "id": "meds-173",
+      "en": "These are your eye drops",
+      "speaker": "me",
+      "formal": "Estas son sus gotas para los ojos",
+      "casual": "Estas son tus gotas para los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "meds-174",
+      "en": "Wait five minutes between drops",
+      "speaker": "me",
+      "formal": "Espere cinco minutos entre gotas",
+      "casual": "Espera cinco minutos entre gotas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-175",
+      "en": "Wash your hands first",
+      "speaker": "me",
+      "formal": "Lávese las manos primero",
+      "casual": "Lávate las manos primero",
+      "reviewed": false
+    },
+    {
+      "id": "meds-176",
+      "en": "Don't touch the tip",
+      "speaker": "me",
+      "formal": "No toque la punta",
+      "casual": "No toques la punta",
+      "reviewed": false
+    },
+    {
+      "id": "meds-177",
+      "en": "I'm going to give you medicine through the IV",
+      "speaker": "me",
+      "formal": "Le voy a dar medicina por el suero",
+      "casual": "Te voy a dar medicina por el suero",
+      "reviewed": false
+    },
+    {
+      "id": "meds-178",
+      "en": "You may feel cold in your arm",
+      "speaker": "me",
+      "formal": "Puede sentir frío en el brazo",
+      "casual": "Puedes sentir frío en el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-179",
+      "en": "This is a suppository",
+      "speaker": "me",
+      "text": "Este es un supositorio",
+      "reviewed": false
+    },
+    {
+      "id": "meds-180",
+      "en": "Lie on your left side",
+      "speaker": "me",
+      "formal": "Acuéstese sobre el lado izquierdo",
+      "casual": "Acuéstate sobre el lado izquierdo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-181",
+      "en": "This is a liquid medicine",
+      "speaker": "me",
+      "text": "Esta es una medicina líquida",
+      "reviewed": false
+    },
+    {
+      "id": "meds-182",
+      "en": "It tastes bad",
+      "speaker": "me",
+      "text": "Sabe mal",
+      "reviewed": false
+    },
+    {
+      "id": "meds-183",
+      "en": "Mix it with juice",
+      "speaker": "me",
+      "formal": "Mézclela con jugo",
+      "casual": "Mézclala con jugo",
+      "reviewed": false
+    },
+    {
+      "id": "meds-184",
+      "en": "I'll write it down for you",
+      "speaker": "me",
+      "formal": "Se lo voy a escribir",
+      "casual": "Te lo voy a escribir",
+      "reviewed": false
+    },
+    {
+      "id": "meds-185",
+      "en": "Here is your medicine schedule",
+      "speaker": "me",
+      "formal": "Aquí está su horario de medicinas",
+      "casual": "Aquí está tu horario de medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-186",
+      "en": "Show me how you take it",
+      "speaker": "me",
+      "formal": "Enséñeme cómo la toma",
+      "casual": "Enséñame cómo la tomas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-187",
+      "en": "Very good, that's right",
+      "speaker": "me",
+      "text": "Muy bien, así es",
+      "reviewed": false
+    },
+    {
+      "id": "meds-188",
+      "en": "I take pills for my heart",
+      "speaker": "patient",
+      "text": "Tomo pastillas para el corazón",
+      "reviewed": false
+    },
+    {
+      "id": "meds-189",
+      "en": "I forgot to take my medicine",
+      "speaker": "patient",
+      "text": "Se me olvidó tomar mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-190",
+      "en": "I ran out of my medicine",
+      "speaker": "patient",
+      "text": "Se me acabó la medicina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-191",
+      "en": "This medicine makes me dizzy",
+      "speaker": "patient",
+      "text": "Esta medicina me marea",
+      "reviewed": false
+    },
+    {
+      "id": "meds-192",
+      "en": "I can't swallow pills",
+      "speaker": "patient",
+      "text": "No puedo tragar pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "meds-193",
+      "en": "I'm allergic to aspirin",
+      "speaker": "patient",
+      "text": "Soy alérgico a la aspirina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-194",
+      "en": "I'm allergic to ibuprofen",
+      "speaker": "patient",
+      "text": "Soy alérgico al ibuprofeno",
+      "reviewed": false
+    },
+    {
+      "id": "meds-195",
+      "en": "How many should I take?",
+      "speaker": "patient",
+      "text": "¿Cuántas tengo que tomar?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-196",
+      "en": "When should I take it?",
+      "speaker": "patient",
+      "text": "¿Cuándo la tengo que tomar?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-197",
+      "en": "Can I take it with my other medicines?",
+      "speaker": "patient",
+      "text": "¿La puedo tomar con mis otras medicinas?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-198",
+      "en": "Is it okay to drink alcohol?",
+      "speaker": "patient",
+      "text": "¿Puedo tomar alcohol?",
+      "reviewed": false
+    },
+    {
+      "id": "meds-199",
+      "en": "The medicine is too expensive",
+      "speaker": "patient",
+      "text": "La medicina está muy cara",
+      "reviewed": false
+    },
+    {
+      "id": "meds-200",
+      "en": "I don't have insurance",
+      "speaker": "patient",
+      "text": "No tengo seguro",
+      "reviewed": false
+    },
+    {
+      "id": "meds-201",
+      "en": "I take insulin",
+      "speaker": "patient",
+      "text": "Me inyecto insulina",
+      "reviewed": false
+    },
+    {
+      "id": "meds-202",
+      "en": "I already took it this morning",
+      "speaker": "patient",
+      "text": "Ya la tomé en la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "meds-203",
+      "en": "Is there a side effect?",
+      "speaker": "patient",
+      "text": "¿Tiene algún efecto secundario?",
+      "reviewed": false
+    }
+  ]
+}

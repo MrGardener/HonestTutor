@@ -149,7 +149,7 @@ test('ready-made phrases in another language are translated and cached', async (
   await onboard(page, 'Large', 'French');
   await page.getByRole('button', { name: 'Topics' }).click();
   await page.getByRole('button', { name: /Everyday basics/ }).click();
-  await page.getByRole('button', { name: /Good morning/ }).click();
+  await page.getByRole('button', { name: 'Good morning', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Bonjour' })).toBeVisible();
   await page.getByRole('button', { name: 'Back' }).click();
   await expect(page.getByText('Bonjour')).toBeVisible();

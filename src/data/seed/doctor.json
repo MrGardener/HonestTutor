@@ -1,0 +1,1601 @@
+{
+  "id": "doctor",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "doctor-001",
+      "en": "Hello, I'm your doctor",
+      "speaker": "me",
+      "formal": "Hola, soy su doctor",
+      "casual": "Hola, soy tu doctor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-002",
+      "en": "What brings you in today?",
+      "speaker": "me",
+      "formal": "¿Qué lo trae por aquí hoy?",
+      "casual": "¿Qué te trae por aquí hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-003",
+      "en": "How can I help you?",
+      "speaker": "me",
+      "formal": "¿En qué le puedo ayudar?",
+      "casual": "¿En qué te puedo ayudar?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-004",
+      "en": "What are your symptoms?",
+      "speaker": "me",
+      "formal": "¿Qué síntomas tiene?",
+      "casual": "¿Qué síntomas tienes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-005",
+      "en": "When did it start?",
+      "speaker": "me",
+      "text": "¿Cuándo empezó?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-006",
+      "en": "How long have you had this?",
+      "speaker": "me",
+      "formal": "¿Desde hace cuánto tiempo tiene esto?",
+      "casual": "¿Desde hace cuánto tiempo tienes esto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-007",
+      "en": "Did it start suddenly or slowly?",
+      "speaker": "me",
+      "text": "¿Empezó de repente o poco a poco?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-008",
+      "en": "Is it getting better or worse?",
+      "speaker": "me",
+      "text": "¿Está mejorando o empeorando?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-009",
+      "en": "Is it constant or does it come and go?",
+      "speaker": "me",
+      "text": "¿Es constante o va y viene?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-010",
+      "en": "What makes it better?",
+      "speaker": "me",
+      "formal": "¿Qué lo hace sentir mejor?",
+      "casual": "¿Qué te hace sentir mejor?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-011",
+      "en": "What makes it worse?",
+      "speaker": "me",
+      "formal": "¿Qué lo hace sentir peor?",
+      "casual": "¿Qué te hace sentir peor?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-012",
+      "en": "Show me where it hurts",
+      "speaker": "me",
+      "formal": "Enséñeme dónde le duele",
+      "casual": "Enséñame dónde te duele",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-013",
+      "en": "Does the pain move anywhere?",
+      "speaker": "me",
+      "text": "¿El dolor se va a otra parte?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-014",
+      "en": "What kind of pain is it?",
+      "speaker": "me",
+      "text": "¿Cómo es el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-015",
+      "en": "Is it sharp or dull?",
+      "speaker": "me",
+      "text": "¿Es agudo o sordo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-016",
+      "en": "Is it burning?",
+      "speaker": "me",
+      "text": "¿Es ardor?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-017",
+      "en": "Is it throbbing?",
+      "speaker": "me",
+      "text": "¿Es punzante?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-018",
+      "en": "Is it like pressure?",
+      "speaker": "me",
+      "text": "¿Es como presión?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-019",
+      "en": "Is it a cramp?",
+      "speaker": "me",
+      "text": "¿Es como un calambre?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-020",
+      "en": "Have you had this before?",
+      "speaker": "me",
+      "formal": "¿Ha tenido esto antes?",
+      "casual": "¿Has tenido esto antes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-021",
+      "en": "Have you taken anything for it?",
+      "speaker": "me",
+      "formal": "¿Ha tomado algo para esto?",
+      "casual": "¿Has tomado algo para esto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-022",
+      "en": "Did it help?",
+      "speaker": "me",
+      "formal": "¿Le ayudó?",
+      "casual": "¿Te ayudó?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-023",
+      "en": "Do you have a fever?",
+      "speaker": "me",
+      "formal": "¿Tiene fiebre?",
+      "casual": "¿Tienes fiebre?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-024",
+      "en": "Do you have chills?",
+      "speaker": "me",
+      "formal": "¿Tiene escalofríos?",
+      "casual": "¿Tienes escalofríos?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-025",
+      "en": "Do you have a headache?",
+      "speaker": "me",
+      "formal": "¿Le duele la cabeza?",
+      "casual": "¿Te duele la cabeza?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-026",
+      "en": "Do you have a cough?",
+      "speaker": "me",
+      "formal": "¿Tiene tos?",
+      "casual": "¿Tienes tos?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-027",
+      "en": "Are you coughing up phlegm?",
+      "speaker": "me",
+      "formal": "¿Tiene flemas?",
+      "casual": "¿Tienes flemas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-028",
+      "en": "What color is the phlegm?",
+      "speaker": "me",
+      "text": "¿De qué color son las flemas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-029",
+      "en": "Is there blood?",
+      "speaker": "me",
+      "text": "¿Hay sangre?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-030",
+      "en": "Do you have chest pain?",
+      "speaker": "me",
+      "formal": "¿Tiene dolor de pecho?",
+      "casual": "¿Tienes dolor de pecho?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-031",
+      "en": "Are you short of breath?",
+      "speaker": "me",
+      "formal": "¿Le falta el aire?",
+      "casual": "¿Te falta el aire?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-032",
+      "en": "Do you have palpitations?",
+      "speaker": "me",
+      "formal": "¿Siente palpitaciones?",
+      "casual": "¿Sientes palpitaciones?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-033",
+      "en": "Do you have nausea?",
+      "speaker": "me",
+      "formal": "¿Tiene náuseas?",
+      "casual": "¿Tienes náuseas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-034",
+      "en": "Have you vomited?",
+      "speaker": "me",
+      "formal": "¿Ha vomitado?",
+      "casual": "¿Has vomitado?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-035",
+      "en": "Do you have diarrhea?",
+      "speaker": "me",
+      "formal": "¿Tiene diarrea?",
+      "casual": "¿Tienes diarrea?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-036",
+      "en": "Are you constipated?",
+      "speaker": "me",
+      "formal": "¿Está estreñido?",
+      "casual": "¿Estás estreñido?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-037",
+      "en": "Is there blood in your stool?",
+      "speaker": "me",
+      "text": "¿Hay sangre en el excremento?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-038",
+      "en": "Do you have pain when you urinate?",
+      "speaker": "me",
+      "formal": "¿Tiene dolor al orinar?",
+      "casual": "¿Tienes dolor al orinar?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-039",
+      "en": "Are you urinating more than usual?",
+      "speaker": "me",
+      "formal": "¿Orina más de lo normal?",
+      "casual": "¿Orinas más de lo normal?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-040",
+      "en": "Have you lost weight?",
+      "speaker": "me",
+      "formal": "¿Ha bajado de peso?",
+      "casual": "¿Has bajado de peso?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-041",
+      "en": "Have you gained weight?",
+      "speaker": "me",
+      "formal": "¿Ha subido de peso?",
+      "casual": "¿Has subido de peso?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-042",
+      "en": "How is your appetite?",
+      "speaker": "me",
+      "formal": "¿Cómo está su apetito?",
+      "casual": "¿Cómo está tu apetito?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-043",
+      "en": "Are you sleeping well?",
+      "speaker": "me",
+      "formal": "¿Está durmiendo bien?",
+      "casual": "¿Estás durmiendo bien?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-044",
+      "en": "Are you tired all the time?",
+      "speaker": "me",
+      "formal": "¿Se siente cansado todo el tiempo?",
+      "casual": "¿Te sientes cansado todo el tiempo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-045",
+      "en": "Do you feel dizzy?",
+      "speaker": "me",
+      "formal": "¿Se siente mareado?",
+      "casual": "¿Te sientes mareado?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-046",
+      "en": "Have you fainted?",
+      "speaker": "me",
+      "formal": "¿Se ha desmayado?",
+      "casual": "¿Te has desmayado?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-047",
+      "en": "Do you have numbness or tingling?",
+      "speaker": "me",
+      "formal": "¿Siente entumecimiento u hormigueo?",
+      "casual": "¿Sientes entumecimiento u hormigueo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-048",
+      "en": "Where do you feel it?",
+      "speaker": "me",
+      "formal": "¿Dónde lo siente?",
+      "casual": "¿Dónde lo sientes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-049",
+      "en": "Do you have swelling?",
+      "speaker": "me",
+      "formal": "¿Tiene hinchazón?",
+      "casual": "¿Tienes hinchazón?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-050",
+      "en": "Do you have a rash?",
+      "speaker": "me",
+      "formal": "¿Tiene ronchas?",
+      "casual": "¿Tienes ronchas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-051",
+      "en": "Does it itch?",
+      "speaker": "me",
+      "formal": "¿Le da comezón?",
+      "casual": "¿Te da comezón?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-052",
+      "en": "Have you hit your head?",
+      "speaker": "me",
+      "formal": "¿Se pegó en la cabeza?",
+      "casual": "¿Te pegaste en la cabeza?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-053",
+      "en": "Did you fall?",
+      "speaker": "me",
+      "formal": "¿Se cayó?",
+      "casual": "¿Te caíste?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-054",
+      "en": "How did it happen?",
+      "speaker": "me",
+      "text": "¿Cómo pasó?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-055",
+      "en": "Do you have any medical problems?",
+      "speaker": "me",
+      "formal": "¿Tiene algún problema de salud?",
+      "casual": "¿Tienes algún problema de salud?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-056",
+      "en": "Do you have high blood pressure?",
+      "speaker": "me",
+      "formal": "¿Tiene presión alta?",
+      "casual": "¿Tienes presión alta?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-057",
+      "en": "Do you have diabetes?",
+      "speaker": "me",
+      "formal": "¿Tiene diabetes?",
+      "casual": "¿Tienes diabetes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-058",
+      "en": "Do you have heart problems?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas del corazón?",
+      "casual": "¿Tienes problemas del corazón?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-059",
+      "en": "Do you have asthma?",
+      "speaker": "me",
+      "formal": "¿Tiene asma?",
+      "casual": "¿Tienes asma?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-060",
+      "en": "Do you have kidney problems?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas de los riñones?",
+      "casual": "¿Tienes problemas de los riñones?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-061",
+      "en": "Do you have liver problems?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas del hígado?",
+      "casual": "¿Tienes problemas del hígado?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-062",
+      "en": "Have you had a stroke?",
+      "speaker": "me",
+      "formal": "¿Ha tenido un derrame cerebral?",
+      "casual": "¿Has tenido un derrame cerebral?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-063",
+      "en": "Have you had a heart attack?",
+      "speaker": "me",
+      "formal": "¿Ha tenido un infarto?",
+      "casual": "¿Has tenido un infarto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-064",
+      "en": "Have you had cancer?",
+      "speaker": "me",
+      "formal": "¿Ha tenido cáncer?",
+      "casual": "¿Has tenido cáncer?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-065",
+      "en": "Have you had surgery?",
+      "speaker": "me",
+      "formal": "¿Lo han operado?",
+      "casual": "¿Te han operado?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-066",
+      "en": "What surgery did you have?",
+      "speaker": "me",
+      "formal": "¿Qué operación tuvo?",
+      "casual": "¿Qué operación tuviste?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-067",
+      "en": "When was your surgery?",
+      "speaker": "me",
+      "formal": "¿Cuándo fue su operación?",
+      "casual": "¿Cuándo fue tu operación?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-068",
+      "en": "Have you been in the hospital before?",
+      "speaker": "me",
+      "formal": "¿Ha estado en el hospital antes?",
+      "casual": "¿Has estado en el hospital antes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-069",
+      "en": "What medicines do you take?",
+      "speaker": "me",
+      "formal": "¿Qué medicinas toma?",
+      "casual": "¿Qué medicinas tomas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-070",
+      "en": "Do you have your medicine list?",
+      "speaker": "me",
+      "formal": "¿Tiene su lista de medicinas?",
+      "casual": "¿Tienes tu lista de medicinas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-071",
+      "en": "Do you take any vitamins or herbs?",
+      "speaker": "me",
+      "formal": "¿Toma vitaminas o hierbas?",
+      "casual": "¿Tomas vitaminas o hierbas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-072",
+      "en": "Are you allergic to anything?",
+      "speaker": "me",
+      "formal": "¿Es alérgico a algo?",
+      "casual": "¿Eres alérgico a algo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-073",
+      "en": "What happens when you take it?",
+      "speaker": "me",
+      "formal": "¿Qué le pasa cuando lo toma?",
+      "casual": "¿Qué te pasa cuando lo tomas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-074",
+      "en": "Does anyone in your family have diabetes?",
+      "speaker": "me",
+      "formal": "¿Alguien en su familia tiene diabetes?",
+      "casual": "¿Alguien en tu familia tiene diabetes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-075",
+      "en": "Does anyone in your family have heart disease?",
+      "speaker": "me",
+      "formal": "¿Alguien en su familia tiene enfermedades del corazón?",
+      "casual": "¿Alguien en tu familia tiene enfermedades del corazón?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-076",
+      "en": "Does anyone in your family have cancer?",
+      "speaker": "me",
+      "formal": "¿Alguien en su familia tiene cáncer?",
+      "casual": "¿Alguien en tu familia tiene cáncer?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-077",
+      "en": "Do you smoke? How much?",
+      "speaker": "me",
+      "formal": "¿Fuma? ¿Cuánto?",
+      "casual": "¿Fumas? ¿Cuánto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-078",
+      "en": "How many drinks a week?",
+      "speaker": "me",
+      "text": "¿Cuántas bebidas a la semana?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-079",
+      "en": "Do you exercise?",
+      "speaker": "me",
+      "formal": "¿Hace ejercicio?",
+      "casual": "¿Haces ejercicio?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-080",
+      "en": "What do you do for work?",
+      "speaker": "me",
+      "formal": "¿En qué trabaja?",
+      "casual": "¿En qué trabajas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-081",
+      "en": "Who do you live with?",
+      "speaker": "me",
+      "formal": "¿Con quién vive?",
+      "casual": "¿Con quién vives?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-082",
+      "en": "Could you be pregnant?",
+      "speaker": "me",
+      "formal": "¿Podría estar embarazada?",
+      "casual": "¿Podrías estar embarazada?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-083",
+      "en": "When was your last period?",
+      "speaker": "me",
+      "formal": "¿Cuándo fue su última regla?",
+      "casual": "¿Cuándo fue tu última regla?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-084",
+      "en": "Are you breastfeeding?",
+      "speaker": "me",
+      "formal": "¿Está dando pecho?",
+      "casual": "¿Estás dando pecho?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-085",
+      "en": "Are your vaccines up to date?",
+      "speaker": "me",
+      "formal": "¿Tiene sus vacunas al día?",
+      "casual": "¿Tienes tus vacunas al día?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-086",
+      "en": "I'm going to examine you",
+      "speaker": "me",
+      "formal": "Lo voy a examinar",
+      "casual": "Te voy a examinar",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-087",
+      "en": "Please sit on the table",
+      "speaker": "me",
+      "formal": "Siéntese en la camilla, por favor",
+      "casual": "Siéntate en la camilla, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-088",
+      "en": "Please lie down",
+      "speaker": "me",
+      "formal": "Acuéstese, por favor",
+      "casual": "Acuéstate, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-089",
+      "en": "Please put on this gown",
+      "speaker": "me",
+      "formal": "Póngase esta bata, por favor",
+      "casual": "Ponte esta bata, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-090",
+      "en": "Open in the back",
+      "speaker": "me",
+      "text": "Abierta por detrás",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-091",
+      "en": "Take off your shirt, please",
+      "speaker": "me",
+      "formal": "Quítese la camisa, por favor",
+      "casual": "Quítate la camisa, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-092",
+      "en": "You can get dressed now",
+      "speaker": "me",
+      "formal": "Ya se puede vestir",
+      "casual": "Ya te puedes vestir",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-093",
+      "en": "Look up",
+      "speaker": "me",
+      "formal": "Mire hacia arriba",
+      "casual": "Mira hacia arriba",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-094",
+      "en": "Look down",
+      "speaker": "me",
+      "formal": "Mire hacia abajo",
+      "casual": "Mira hacia abajo",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-095",
+      "en": "Look at the light",
+      "speaker": "me",
+      "formal": "Mire la luz",
+      "casual": "Mira la luz",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-096",
+      "en": "Follow my finger",
+      "speaker": "me",
+      "formal": "Siga mi dedo",
+      "casual": "Sigue mi dedo",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-097",
+      "en": "Say \"ah\"",
+      "speaker": "me",
+      "formal": "Diga \"a\"",
+      "casual": "Di \"a\"",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-098",
+      "en": "Stick out your tongue",
+      "speaker": "me",
+      "formal": "Saque la lengua",
+      "casual": "Saca la lengua",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-099",
+      "en": "I'm going to look in your ears",
+      "speaker": "me",
+      "formal": "Voy a revisar sus oídos",
+      "casual": "Voy a revisar tus oídos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-100",
+      "en": "I'm going to press on your stomach",
+      "speaker": "me",
+      "formal": "Voy a presionar su estómago",
+      "casual": "Voy a presionar tu estómago",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-101",
+      "en": "Tell me if it hurts when I press",
+      "speaker": "me",
+      "formal": "Dígame si le duele cuando aprieto",
+      "casual": "Dime si te duele cuando aprieto",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-102",
+      "en": "Does it hurt more when I let go?",
+      "speaker": "me",
+      "formal": "¿Le duele más cuando suelto?",
+      "casual": "¿Te duele más cuando suelto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-103",
+      "en": "Breathe in through your mouth",
+      "speaker": "me",
+      "formal": "Respire por la boca",
+      "casual": "Respira por la boca",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-104",
+      "en": "Breathe in and out",
+      "speaker": "me",
+      "formal": "Inhale y exhale",
+      "casual": "Inhala y exhala",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-105",
+      "en": "Hold your breath",
+      "speaker": "me",
+      "formal": "Aguante la respiración",
+      "casual": "Aguanta la respiración",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-106",
+      "en": "Push against my hand",
+      "speaker": "me",
+      "formal": "Empuje mi mano",
+      "casual": "Empuja mi mano",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-107",
+      "en": "Pull toward you",
+      "speaker": "me",
+      "formal": "Jale hacia usted",
+      "casual": "Jala hacia ti",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-108",
+      "en": "Walk to the door and back",
+      "speaker": "me",
+      "formal": "Camine a la puerta y regrese",
+      "casual": "Camina a la puerta y regresa",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-109",
+      "en": "Touch your nose with your finger",
+      "speaker": "me",
+      "formal": "Tóquese la nariz con el dedo",
+      "casual": "Tócate la nariz con el dedo",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-110",
+      "en": "Close your eyes",
+      "speaker": "me",
+      "formal": "Cierre los ojos",
+      "casual": "Cierra los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-111",
+      "en": "Can you feel this?",
+      "speaker": "me",
+      "formal": "¿Siente esto?",
+      "casual": "¿Sientes esto?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-112",
+      "en": "Is it sharp or dull? (touch test)",
+      "speaker": "me",
+      "text": "¿Se siente picudo o romo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-113",
+      "en": "I'm going to check your reflexes",
+      "speaker": "me",
+      "formal": "Voy a revisar sus reflejos",
+      "casual": "Voy a revisar tus reflejos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-114",
+      "en": "Relax your leg",
+      "speaker": "me",
+      "formal": "Relaje la pierna",
+      "casual": "Relaja la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-115",
+      "en": "I need some tests",
+      "speaker": "me",
+      "formal": "Necesito hacerle unos exámenes",
+      "casual": "Necesito hacerte unos exámenes",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-116",
+      "en": "We need a blood test",
+      "speaker": "me",
+      "text": "Necesitamos un análisis de sangre",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-117",
+      "en": "We need a urine test",
+      "speaker": "me",
+      "text": "Necesitamos un análisis de orina",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-118",
+      "en": "We need an X-ray",
+      "speaker": "me",
+      "text": "Necesitamos una radiografía",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-119",
+      "en": "We need a CT scan",
+      "speaker": "me",
+      "text": "Necesitamos una tomografía",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-120",
+      "en": "We need an MRI",
+      "speaker": "me",
+      "text": "Necesitamos una resonancia magnética",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-121",
+      "en": "We need an ultrasound",
+      "speaker": "me",
+      "text": "Necesitamos un ultrasonido",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-122",
+      "en": "We need an EKG",
+      "speaker": "me",
+      "text": "Necesitamos un electrocardiograma",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-123",
+      "en": "The test doesn't hurt",
+      "speaker": "me",
+      "text": "El examen no duele",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-124",
+      "en": "You need to fast before the test",
+      "speaker": "me",
+      "formal": "Tiene que estar en ayunas para el examen",
+      "casual": "Tienes que estar en ayunas para el examen",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-125",
+      "en": "The results are normal",
+      "speaker": "me",
+      "text": "Los resultados están normales",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-126",
+      "en": "The results are not normal",
+      "speaker": "me",
+      "text": "Los resultados no están normales",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-127",
+      "en": "I will call you with the results",
+      "speaker": "me",
+      "formal": "Le voy a llamar con los resultados",
+      "casual": "Te voy a llamar con los resultados",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-128",
+      "en": "You have an infection",
+      "speaker": "me",
+      "formal": "Tiene una infección",
+      "casual": "Tienes una infección",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-129",
+      "en": "It's a virus",
+      "speaker": "me",
+      "text": "Es un virus",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-130",
+      "en": "You need antibiotics",
+      "speaker": "me",
+      "formal": "Necesita antibióticos",
+      "casual": "Necesitas antibióticos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-131",
+      "en": "You have a broken bone",
+      "speaker": "me",
+      "formal": "Tiene un hueso roto",
+      "casual": "Tienes un hueso roto",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-132",
+      "en": "It's a sprain",
+      "speaker": "me",
+      "text": "Es una torcedura",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-133",
+      "en": "It's not serious",
+      "speaker": "me",
+      "text": "No es grave",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-134",
+      "en": "It's serious",
+      "speaker": "me",
+      "text": "Es grave",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-135",
+      "en": "You need to stay in the hospital",
+      "speaker": "me",
+      "formal": "Tiene que quedarse en el hospital",
+      "casual": "Tienes que quedarte en el hospital",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-136",
+      "en": "You need surgery",
+      "speaker": "me",
+      "formal": "Necesita una operación",
+      "casual": "Necesitas una operación",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-137",
+      "en": "You need to see a specialist",
+      "speaker": "me",
+      "formal": "Necesita ver a un especialista",
+      "casual": "Necesitas ver a un especialista",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-138",
+      "en": "I'm going to refer you",
+      "speaker": "me",
+      "formal": "Lo voy a mandar con otro doctor",
+      "casual": "Te voy a mandar con otro doctor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-139",
+      "en": "You can go home today",
+      "speaker": "me",
+      "formal": "Se puede ir a casa hoy",
+      "casual": "Te puedes ir a casa hoy",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-140",
+      "en": "Rest for a few days",
+      "speaker": "me",
+      "formal": "Descanse unos días",
+      "casual": "Descansa unos días",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-141",
+      "en": "Drink plenty of fluids",
+      "speaker": "me",
+      "formal": "Tome muchos líquidos",
+      "casual": "Toma muchos líquidos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-142",
+      "en": "Come back if you get worse",
+      "speaker": "me",
+      "formal": "Regrese si se pone peor",
+      "casual": "Regresa si te pones peor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-143",
+      "en": "Come back in two weeks",
+      "speaker": "me",
+      "formal": "Regrese en dos semanas",
+      "casual": "Regresa en dos semanas",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-144",
+      "en": "Go to the emergency room if this happens",
+      "speaker": "me",
+      "formal": "Vaya a urgencias si le pasa esto",
+      "casual": "Ve a urgencias si te pasa esto",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-145",
+      "en": "Do you have any questions?",
+      "speaker": "me",
+      "formal": "¿Tiene alguna pregunta?",
+      "casual": "¿Tienes alguna pregunta?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-146",
+      "en": "Do you understand?",
+      "speaker": "me",
+      "formal": "¿Me entiende?",
+      "casual": "¿Me entiendes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-147",
+      "en": "Can you tell me in your own words?",
+      "speaker": "me",
+      "formal": "¿Me lo puede decir con sus propias palabras?",
+      "casual": "¿Me lo puedes decir con tus propias palabras?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-148",
+      "en": "I'm going to write a prescription",
+      "speaker": "me",
+      "formal": "Le voy a dar una receta",
+      "casual": "Te voy a dar una receta",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-149",
+      "en": "I need your consent",
+      "speaker": "me",
+      "formal": "Necesito su permiso",
+      "casual": "Necesito tu permiso",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-150",
+      "en": "Please sign here",
+      "speaker": "me",
+      "formal": "Firme aquí, por favor",
+      "casual": "Firma aquí, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-151",
+      "en": "These are the risks",
+      "speaker": "me",
+      "text": "Estos son los riesgos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-152",
+      "en": "These are the benefits",
+      "speaker": "me",
+      "text": "Estos son los beneficios",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-153",
+      "en": "What do you think?",
+      "speaker": "me",
+      "formal": "¿Qué piensa?",
+      "casual": "¿Qué piensas?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-154",
+      "en": "Would you like your family here?",
+      "speaker": "me",
+      "formal": "¿Quiere que esté su familia aquí?",
+      "casual": "¿Quieres que esté tu familia aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-155",
+      "en": "I have bad news",
+      "speaker": "me",
+      "text": "Tengo malas noticias",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-156",
+      "en": "I'm very sorry",
+      "speaker": "me",
+      "text": "Lo siento mucho",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-157",
+      "en": "We will do everything we can",
+      "speaker": "me",
+      "text": "Vamos a hacer todo lo posible",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-158",
+      "en": "You are in good hands",
+      "speaker": "me",
+      "formal": "Está en buenas manos",
+      "casual": "Estás en buenas manos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-159",
+      "en": "Your heart sounds good",
+      "speaker": "me",
+      "formal": "Su corazón se oye bien",
+      "casual": "Tu corazón se oye bien",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-160",
+      "en": "Your lungs sound clear",
+      "speaker": "me",
+      "formal": "Sus pulmones se oyen bien",
+      "casual": "Tus pulmones se oyen bien",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-161",
+      "en": "Your blood sugar is high",
+      "speaker": "me",
+      "formal": "Tiene el azúcar alta",
+      "casual": "Tienes el azúcar alta",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-162",
+      "en": "You need to lose weight",
+      "speaker": "me",
+      "formal": "Necesita bajar de peso",
+      "casual": "Necesitas bajar de peso",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-163",
+      "en": "Eat less salt",
+      "speaker": "me",
+      "formal": "Coma menos sal",
+      "casual": "Come menos sal",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-164",
+      "en": "Eat less sugar",
+      "speaker": "me",
+      "formal": "Coma menos azúcar",
+      "casual": "Come menos azúcar",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-165",
+      "en": "Walk thirty minutes a day",
+      "speaker": "me",
+      "formal": "Camine treinta minutos al día",
+      "casual": "Camina treinta minutos al día",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-166",
+      "en": "You should stop smoking",
+      "speaker": "me",
+      "formal": "Debe dejar de fumar",
+      "casual": "Debes dejar de fumar",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-167",
+      "en": "Check your blood pressure at home",
+      "speaker": "me",
+      "formal": "Tómese la presión en casa",
+      "casual": "Tómate la presión en casa",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-168",
+      "en": "Write down your numbers",
+      "speaker": "me",
+      "formal": "Apunte sus números",
+      "casual": "Apunta tus números",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-169",
+      "en": "Bring all your medicines next time",
+      "speaker": "me",
+      "formal": "Traiga todas sus medicinas la próxima vez",
+      "casual": "Trae todas tus medicinas la próxima vez",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-170",
+      "en": "Is there anything else?",
+      "speaker": "me",
+      "text": "¿Hay algo más?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-171",
+      "en": "How old are you?",
+      "speaker": "me",
+      "formal": "¿Cuántos años tiene?",
+      "casual": "¿Cuántos años tienes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-172",
+      "en": "Are you right-handed or left-handed?",
+      "speaker": "me",
+      "formal": "¿Es diestro o zurdo?",
+      "casual": "¿Eres diestro o zurdo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-173",
+      "en": "Do you wear glasses?",
+      "speaker": "me",
+      "formal": "¿Usa lentes?",
+      "casual": "¿Usas lentes?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-174",
+      "en": "Do you have trouble hearing?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas para oír?",
+      "casual": "¿Tienes problemas para oír?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-175",
+      "en": "Do you have trouble seeing?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas para ver?",
+      "casual": "¿Tienes problemas para ver?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-176",
+      "en": "Do you have trouble swallowing?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas para tragar?",
+      "casual": "¿Tienes problemas para tragar?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-177",
+      "en": "Do you have trouble walking?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas para caminar?",
+      "casual": "¿Tienes problemas para caminar?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-178",
+      "en": "Do you use a cane or walker?",
+      "speaker": "me",
+      "formal": "¿Usa bastón o andadera?",
+      "casual": "¿Usas bastón o andadera?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-179",
+      "en": "Have you felt down or hopeless?",
+      "speaker": "me",
+      "formal": "¿Se ha sentido decaído o sin esperanza?",
+      "casual": "¿Te has sentido decaído o sin esperanza?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-180",
+      "en": "Do you have thoughts of hurting yourself?",
+      "speaker": "me",
+      "formal": "¿Ha pensado en hacerse daño?",
+      "casual": "¿Has pensado en hacerte daño?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-181",
+      "en": "Are you under a lot of stress?",
+      "speaker": "me",
+      "formal": "¿Tiene mucho estrés?",
+      "casual": "¿Tienes mucho estrés?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-182",
+      "en": "Do you have memory problems?",
+      "speaker": "me",
+      "formal": "¿Tiene problemas de memoria?",
+      "casual": "¿Tienes problemas de memoria?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-183",
+      "en": "Did you lose consciousness?",
+      "speaker": "me",
+      "formal": "¿Perdió el conocimiento?",
+      "casual": "¿Perdiste el conocimiento?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-184",
+      "en": "Did you have a seizure?",
+      "speaker": "me",
+      "formal": "¿Tuvo una convulsión?",
+      "casual": "¿Tuviste una convulsión?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-185",
+      "en": "Do you have blurry vision?",
+      "speaker": "me",
+      "formal": "¿Ve borroso?",
+      "casual": "¿Ves borroso?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-186",
+      "en": "Is one side of your body weak?",
+      "speaker": "me",
+      "formal": "¿Tiene un lado del cuerpo débil?",
+      "casual": "¿Tienes un lado del cuerpo débil?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-187",
+      "en": "Smile for me",
+      "speaker": "me",
+      "formal": "Sonría",
+      "casual": "Sonríe",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-188",
+      "en": "Raise both arms",
+      "speaker": "me",
+      "formal": "Levante los dos brazos",
+      "casual": "Levanta los dos brazos",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-189",
+      "en": "Repeat after me",
+      "speaker": "me",
+      "formal": "Repita después de mí",
+      "casual": "Repite después de mí",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-190",
+      "en": "When did you last eat?",
+      "speaker": "me",
+      "formal": "¿Cuándo comió por última vez?",
+      "casual": "¿Cuándo comiste por última vez?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-191",
+      "en": "When did you last take your medicine?",
+      "speaker": "me",
+      "formal": "¿Cuándo tomó su medicina por última vez?",
+      "casual": "¿Cuándo tomaste tu medicina por última vez?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-192",
+      "en": "It hurts when I breathe",
+      "speaker": "patient",
+      "text": "Me duele cuando respiro",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-193",
+      "en": "It hurts when I walk",
+      "speaker": "patient",
+      "text": "Me duele cuando camino",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-194",
+      "en": "It hurts at night",
+      "speaker": "patient",
+      "text": "Me duele en la noche",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-195",
+      "en": "It started three days ago",
+      "speaker": "patient",
+      "text": "Empezó hace tres días",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-196",
+      "en": "I've had this for a week",
+      "speaker": "patient",
+      "text": "Tengo esto desde hace una semana",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-197",
+      "en": "I don't feel well",
+      "speaker": "patient",
+      "text": "No me siento bien",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-198",
+      "en": "I have a lot of pain",
+      "speaker": "patient",
+      "text": "Tengo mucho dolor",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-199",
+      "en": "I'm allergic to sulfa",
+      "speaker": "patient",
+      "text": "Soy alérgico a la sulfa",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-200",
+      "en": "I had surgery on my knee",
+      "speaker": "patient",
+      "text": "Me operaron la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-201",
+      "en": "My mother had diabetes",
+      "speaker": "patient",
+      "text": "Mi mamá tenía diabetes",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-202",
+      "en": "I don't remember the name of my medicine",
+      "speaker": "patient",
+      "text": "No me acuerdo del nombre de mi medicina",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-203",
+      "en": "What do I have?",
+      "speaker": "patient",
+      "text": "¿Qué tengo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-204",
+      "en": "Is it contagious?",
+      "speaker": "patient",
+      "text": "¿Es contagioso?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-205",
+      "en": "Can I go back to work?",
+      "speaker": "patient",
+      "text": "¿Puedo regresar al trabajo?",
+      "reviewed": false
+    },
+    {
+      "id": "doctor-206",
+      "en": "How long will it take to heal?",
+      "speaker": "patient",
+      "text": "¿Cuánto tiempo va a tardar en sanar?",
+      "reviewed": false
+    }
+  ]
+}

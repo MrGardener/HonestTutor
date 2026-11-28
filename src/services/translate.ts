@@ -61,8 +61,8 @@ export function parseMyMemory(data: MyMemoryResponse): ParsedMyMemory {
   return { kind: 'ok', text: decodeEntities(text).trim(), match: Number(data.responseData?.match ?? 0) };
 }
 
-async function callMyMemory(fetchFn: FetchLike, english: string, code: string): Promise<ParsedMyMemory> {
-  const params = new URLSearchParams({ q: english, langpair: `en|${code}` });
+async function callMyMemory(fetchFn: FetchLike, text: string, code: string, from = 'en'): Promise<ParsedMyMemory> {
+  const params = new URLSearchParams({ q: text, langpair: `${from}|${code}` });
   if (APP_CONFIG.myMemoryEmail) params.set('de', APP_CONFIG.myMemoryEmail);
   const res = await fetchWithTimeout(fetchFn, `${APP_CONFIG.translateUrl}?${params}`, {}, APP_CONFIG.translateTimeoutMs);
   if (res.status === 429) return { kind: 'quota' };
@@ -99,5 +99,30 @@ export async function translate(
   } catch (err) {
     console.warn('Translation failed', err);
     return { ok: false, reason: isOnline() ? 'error' : 'offline' };
+  }
+}
+
+/** Translate a word or phrase from the practice language back into English (for flashcard hints). */
+export async function toEnglish(
+  text: string,
+  langKey: string,
+  cache: TranslationCacheStore,
+  fetchFn: FetchLike = fetch.bind(globalThis),
+): Promise<string | null> {
+  const key = `toEn|${langKey}|${text.trim().toLowerCase()}`;
+  const cached = await cache.get(key).catch(() => undefined);
+  if (cached) return cached;
+  if (!isOnline()) return null;
+  const lang = getLanguage(langKey);
+  try {
+    let parsed = await callMyMemory(fetchFn, text, 'en', lang.translateCode);
+    if (parsed.kind === 'bad-language' && lang.translateCode.includes('-')) {
+      parsed = await callMyMemory(fetchFn, text, 'en', lang.translateCode.split('-')[0]);
+    }
+    if (parsed.kind !== 'ok') return null;
+    await cache.put(key, parsed.text).catch(() => undefined);
+    return parsed.text;
+  } catch {
+    return null;
   }
 }

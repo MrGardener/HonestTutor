@@ -1,6 +1,6 @@
 {
   "id": "smalltalk",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "smalltalk-20",
@@ -400,6 +400,1160 @@
       "en": "Happy holidays",
       "speaker": "any",
       "text": "Felices fiestas",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-053",
+      "en": "How is your day going?",
+      "speaker": "any",
+      "formal": "¿Cómo va su día?",
+      "casual": "¿Cómo va tu día?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-054",
+      "en": "How was your morning?",
+      "speaker": "any",
+      "formal": "¿Cómo estuvo su mañana?",
+      "casual": "¿Cómo estuvo tu mañana?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-055",
+      "en": "How was your night?",
+      "speaker": "any",
+      "formal": "¿Cómo pasó la noche?",
+      "casual": "¿Cómo pasaste la noche?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-056",
+      "en": "How was your week?",
+      "speaker": "any",
+      "formal": "¿Cómo estuvo su semana?",
+      "casual": "¿Cómo estuvo tu semana?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-057",
+      "en": "What did you do this weekend?",
+      "speaker": "any",
+      "formal": "¿Qué hizo este fin de semana?",
+      "casual": "¿Qué hiciste este fin de semana?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-058",
+      "en": "Did you go out?",
+      "speaker": "any",
+      "formal": "¿Salió?",
+      "casual": "¿Saliste?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-059",
+      "en": "Did anyone visit you?",
+      "speaker": "any",
+      "formal": "¿Lo visitó alguien?",
+      "casual": "¿Te visitó alguien?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-060",
+      "en": "Who came to visit?",
+      "speaker": "any",
+      "formal": "¿Quién vino a visitarlo?",
+      "casual": "¿Quién vino a visitarte?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-061",
+      "en": "Your family is very nice",
+      "speaker": "any",
+      "formal": "Su familia es muy amable",
+      "casual": "Tu familia es muy amable",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-062",
+      "en": "Is that your daughter?",
+      "speaker": "any",
+      "formal": "¿Es su hija?",
+      "casual": "¿Es tu hija?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-063",
+      "en": "Is that your son?",
+      "speaker": "any",
+      "formal": "¿Es su hijo?",
+      "casual": "¿Es tu hijo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-064",
+      "en": "Is that your husband?",
+      "speaker": "any",
+      "formal": "¿Es su esposo?",
+      "casual": "¿Es tu esposo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-065",
+      "en": "Is that your wife?",
+      "speaker": "any",
+      "formal": "¿Es su esposa?",
+      "casual": "¿Es tu esposa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-066",
+      "en": "What are their names?",
+      "speaker": "any",
+      "text": "¿Cómo se llaman?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-067",
+      "en": "How old are they?",
+      "speaker": "any",
+      "text": "¿Cuántos años tienen?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-068",
+      "en": "Do they live nearby?",
+      "speaker": "any",
+      "text": "¿Viven cerca?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-069",
+      "en": "How many grandchildren do you have?",
+      "speaker": "any",
+      "formal": "¿Cuántos nietos tiene?",
+      "casual": "¿Cuántos nietos tienes?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-070",
+      "en": "Do you have great-grandchildren?",
+      "speaker": "any",
+      "formal": "¿Tiene bisnietos?",
+      "casual": "¿Tienes bisnietos?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-071",
+      "en": "Do you have brothers and sisters?",
+      "speaker": "any",
+      "formal": "¿Tiene hermanos?",
+      "casual": "¿Tienes hermanos?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-072",
+      "en": "Where do they live?",
+      "speaker": "any",
+      "text": "¿Dónde viven?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-073",
+      "en": "Are you married?",
+      "speaker": "any",
+      "formal": "¿Es casado?",
+      "casual": "¿Eres casado?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-074",
+      "en": "How long have you been married?",
+      "speaker": "any",
+      "formal": "¿Cuántos años lleva de casado?",
+      "casual": "¿Cuántos años llevas de casado?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-075",
+      "en": "How did you meet?",
+      "speaker": "any",
+      "text": "¿Cómo se conocieron?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-076",
+      "en": "That's a beautiful photo",
+      "speaker": "any",
+      "text": "Qué bonita foto",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-077",
+      "en": "Who is in this photo?",
+      "speaker": "any",
+      "text": "¿Quién está en esta foto?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-078",
+      "en": "Where were you born?",
+      "speaker": "any",
+      "formal": "¿Dónde nació?",
+      "casual": "¿Dónde naciste?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-079",
+      "en": "When did you come to this country?",
+      "speaker": "any",
+      "formal": "¿Cuándo llegó a este país?",
+      "casual": "¿Cuándo llegaste a este país?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-080",
+      "en": "Do you go back to visit?",
+      "speaker": "any",
+      "formal": "¿Regresa de visita?",
+      "casual": "¿Regresas de visita?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-081",
+      "en": "What do you miss most?",
+      "speaker": "any",
+      "formal": "¿Qué es lo que más extraña?",
+      "casual": "¿Qué es lo que más extrañas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-082",
+      "en": "What is the food like there?",
+      "speaker": "any",
+      "text": "¿Cómo es la comida allá?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-083",
+      "en": "What is your favorite dish?",
+      "speaker": "any",
+      "formal": "¿Cuál es su platillo favorito?",
+      "casual": "¿Cuál es tu platillo favorito?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-084",
+      "en": "Do you cook for your family?",
+      "speaker": "any",
+      "formal": "¿Cocina para su familia?",
+      "casual": "¿Cocinas para tu familia?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-085",
+      "en": "Who cooks at home?",
+      "speaker": "any",
+      "formal": "¿Quién cocina en su casa?",
+      "casual": "¿Quién cocina en tu casa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-086",
+      "en": "I love Mexican food",
+      "speaker": "any",
+      "text": "Me encanta la comida mexicana",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-087",
+      "en": "What do you like to eat for breakfast?",
+      "speaker": "any",
+      "formal": "¿Qué le gusta desayunar?",
+      "casual": "¿Qué te gusta desayunar?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-088",
+      "en": "Do you like coffee?",
+      "speaker": "any",
+      "formal": "¿Le gusta el café?",
+      "casual": "¿Te gusta el café?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-089",
+      "en": "Do you prefer coffee or tea?",
+      "speaker": "any",
+      "formal": "¿Prefiere café o té?",
+      "casual": "¿Prefieres café o té?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-090",
+      "en": "Do you like sweets?",
+      "speaker": "any",
+      "formal": "¿Le gustan los dulces?",
+      "casual": "¿Te gustan los dulces?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-091",
+      "en": "What did you do for work before?",
+      "speaker": "any",
+      "formal": "¿En qué trabajaba antes?",
+      "casual": "¿En qué trabajabas antes?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-092",
+      "en": "Are you retired?",
+      "speaker": "any",
+      "formal": "¿Está jubilado?",
+      "casual": "¿Estás jubilado?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-093",
+      "en": "How long did you work there?",
+      "speaker": "any",
+      "formal": "¿Cuánto tiempo trabajó ahí?",
+      "casual": "¿Cuánto tiempo trabajaste ahí?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-094",
+      "en": "That sounds like hard work",
+      "speaker": "any",
+      "text": "Suena a mucho trabajo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-095",
+      "en": "Do you have hobbies?",
+      "speaker": "any",
+      "formal": "¿Tiene pasatiempos?",
+      "casual": "¿Tienes pasatiempos?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-096",
+      "en": "Do you like to read?",
+      "speaker": "any",
+      "formal": "¿Le gusta leer?",
+      "casual": "¿Te gusta leer?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-097",
+      "en": "Do you like to garden?",
+      "speaker": "any",
+      "formal": "¿Le gusta el jardín?",
+      "casual": "¿Te gusta el jardín?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-098",
+      "en": "What do you grow in your garden?",
+      "speaker": "any",
+      "formal": "¿Qué siembra en su jardín?",
+      "casual": "¿Qué siembras en tu jardín?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-099",
+      "en": "Do you like to walk?",
+      "speaker": "any",
+      "formal": "¿Le gusta caminar?",
+      "casual": "¿Te gusta caminar?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-100",
+      "en": "Do you like to sing?",
+      "speaker": "any",
+      "formal": "¿Le gusta cantar?",
+      "casual": "¿Te gusta cantar?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-101",
+      "en": "Do you play any games?",
+      "speaker": "any",
+      "formal": "¿Juega algún juego?",
+      "casual": "¿Juegas algún juego?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-102",
+      "en": "Do you like to play cards?",
+      "speaker": "any",
+      "formal": "¿Le gusta jugar a las cartas?",
+      "casual": "¿Te gusta jugar a las cartas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-103",
+      "en": "Do you like dominoes?",
+      "speaker": "any",
+      "formal": "¿Le gusta el dominó?",
+      "casual": "¿Te gusta el dominó?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-104",
+      "en": "Do you knit or sew?",
+      "speaker": "any",
+      "formal": "¿Teje o cose?",
+      "casual": "¿Tejes o coses?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-105",
+      "en": "Do you like to fish?",
+      "speaker": "any",
+      "formal": "¿Le gusta pescar?",
+      "casual": "¿Te gusta pescar?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-106",
+      "en": "Do you like animals?",
+      "speaker": "any",
+      "formal": "¿Le gustan los animales?",
+      "casual": "¿Te gustan los animales?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-107",
+      "en": "What kind of dog do you have?",
+      "speaker": "any",
+      "formal": "¿Qué tipo de perro tiene?",
+      "casual": "¿Qué tipo de perro tienes?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-108",
+      "en": "Who is taking care of your dog?",
+      "speaker": "any",
+      "formal": "¿Quién está cuidando a su perro?",
+      "casual": "¿Quién está cuidando a tu perro?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-109",
+      "en": "What is your favorite song?",
+      "speaker": "any",
+      "formal": "¿Cuál es su canción favorita?",
+      "casual": "¿Cuál es tu canción favorita?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-110",
+      "en": "Who is your favorite singer?",
+      "speaker": "any",
+      "formal": "¿Quién es su cantante favorito?",
+      "casual": "¿Quién es tu cantante favorito?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-111",
+      "en": "Do you like to watch movies?",
+      "speaker": "any",
+      "formal": "¿Le gusta ver películas?",
+      "casual": "¿Te gusta ver películas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-112",
+      "en": "What is your favorite show?",
+      "speaker": "any",
+      "formal": "¿Cuál es su programa favorito?",
+      "casual": "¿Cuál es tu programa favorito?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-113",
+      "en": "Do you watch the news?",
+      "speaker": "any",
+      "formal": "¿Ve las noticias?",
+      "casual": "¿Ves las noticias?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-114",
+      "en": "Do you watch soap operas?",
+      "speaker": "any",
+      "formal": "¿Ve telenovelas?",
+      "casual": "¿Ves telenovelas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-115",
+      "en": "Did you see the game last night?",
+      "speaker": "any",
+      "formal": "¿Vio el partido de anoche?",
+      "casual": "¿Viste el partido de anoche?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-116",
+      "en": "Who won?",
+      "speaker": "any",
+      "text": "¿Quién ganó?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-117",
+      "en": "Who is your favorite player?",
+      "speaker": "any",
+      "formal": "¿Quién es su jugador favorito?",
+      "casual": "¿Quién es tu jugador favorito?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-118",
+      "en": "Do you like baseball?",
+      "speaker": "any",
+      "formal": "¿Le gusta el béisbol?",
+      "casual": "¿Te gusta el béisbol?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-119",
+      "en": "Do you like boxing?",
+      "speaker": "any",
+      "formal": "¿Le gusta el box?",
+      "casual": "¿Te gusta el box?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-120",
+      "en": "Do you go to church on Sundays?",
+      "speaker": "any",
+      "formal": "¿Va a misa los domingos?",
+      "casual": "¿Vas a misa los domingos?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-121",
+      "en": "What are you doing for the holidays?",
+      "speaker": "any",
+      "formal": "¿Qué va a hacer en las fiestas?",
+      "casual": "¿Qué vas a hacer en las fiestas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-122",
+      "en": "Do you celebrate Christmas?",
+      "speaker": "any",
+      "formal": "¿Celebra la Navidad?",
+      "casual": "¿Celebras la Navidad?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-123",
+      "en": "Do you make tamales?",
+      "speaker": "any",
+      "formal": "¿Hace tamales?",
+      "casual": "¿Haces tamales?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-124",
+      "en": "Happy Mother's Day",
+      "speaker": "any",
+      "text": "Feliz Día de las Madres",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-125",
+      "en": "Happy Father's Day",
+      "speaker": "any",
+      "text": "Feliz Día del Padre",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-126",
+      "en": "Happy Easter",
+      "speaker": "any",
+      "text": "Felices Pascuas",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-127",
+      "en": "Happy Thanksgiving",
+      "speaker": "any",
+      "text": "Feliz Día de Acción de Gracias",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-128",
+      "en": "When is your birthday?",
+      "speaker": "any",
+      "formal": "¿Cuándo es su cumpleaños?",
+      "casual": "¿Cuándo es tu cumpleaños?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-129",
+      "en": "Happy birthday!",
+      "speaker": "any",
+      "text": "¡Feliz cumpleaños!",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-130",
+      "en": "It's sunny today",
+      "speaker": "any",
+      "text": "Hoy hace sol",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-131",
+      "en": "It's windy today",
+      "speaker": "any",
+      "text": "Hoy hace viento",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-132",
+      "en": "It's cloudy",
+      "speaker": "any",
+      "text": "Está nublado",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-133",
+      "en": "It might rain later",
+      "speaker": "any",
+      "text": "Tal vez llueva más tarde",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-134",
+      "en": "It's snowing",
+      "speaker": "any",
+      "text": "Está nevando",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-135",
+      "en": "It's humid today",
+      "speaker": "any",
+      "text": "Hoy está húmedo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-136",
+      "en": "Do you like the heat or the cold?",
+      "speaker": "any",
+      "formal": "¿Le gusta más el calor o el frío?",
+      "casual": "¿Te gusta más el calor o el frío?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-137",
+      "en": "What is the weather like in your hometown?",
+      "speaker": "any",
+      "formal": "¿Cómo es el clima en su pueblo?",
+      "casual": "¿Cómo es el clima en tu pueblo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-138",
+      "en": "I like your hair",
+      "speaker": "any",
+      "formal": "Me gusta su pelo",
+      "casual": "Me gusta tu pelo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-139",
+      "en": "I like your glasses",
+      "speaker": "any",
+      "formal": "Me gustan sus lentes",
+      "casual": "Me gustan tus lentes",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-140",
+      "en": "That's a nice color",
+      "speaker": "any",
+      "text": "Qué bonito color",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-141",
+      "en": "You have a beautiful smile",
+      "speaker": "any",
+      "formal": "Tiene una sonrisa muy bonita",
+      "casual": "Tienes una sonrisa muy bonita",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-142",
+      "en": "You have a nice home",
+      "speaker": "any",
+      "formal": "Tiene una casa muy bonita",
+      "casual": "Tienes una casa muy bonita",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-143",
+      "en": "Your garden is beautiful",
+      "speaker": "any",
+      "formal": "Su jardín está muy bonito",
+      "casual": "Tu jardín está muy bonito",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-144",
+      "en": "You are very strong",
+      "speaker": "any",
+      "formal": "Es muy fuerte",
+      "casual": "Eres muy fuerte",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-145",
+      "en": "You are very funny",
+      "speaker": "any",
+      "formal": "Es muy chistoso",
+      "casual": "Eres muy chistoso",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-146",
+      "en": "You make me laugh",
+      "speaker": "any",
+      "formal": "Usted me hace reír",
+      "casual": "Tú me haces reír",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-147",
+      "en": "You are a hard worker",
+      "speaker": "any",
+      "formal": "Es muy trabajador",
+      "casual": "Eres muy trabajador",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-148",
+      "en": "You are improving every day",
+      "speaker": "any",
+      "formal": "Está mejorando cada día",
+      "casual": "Estás mejorando cada día",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-149",
+      "en": "I'm happy to see you",
+      "speaker": "any",
+      "formal": "Me da gusto verlo",
+      "casual": "Me da gusto verte",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-150",
+      "en": "I enjoy talking with you",
+      "speaker": "any",
+      "formal": "Me gusta platicar con usted",
+      "casual": "Me gusta platicar contigo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-151",
+      "en": "Thank you for the conversation",
+      "speaker": "any",
+      "text": "Gracias por la plática",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-152",
+      "en": "Tell me about your family",
+      "speaker": "any",
+      "formal": "Platíqueme de su familia",
+      "casual": "Platícame de tu familia",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-153",
+      "en": "Tell me about your hometown",
+      "speaker": "any",
+      "formal": "Platíqueme de su pueblo",
+      "casual": "Platícame de tu pueblo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-154",
+      "en": "Tell me a story",
+      "speaker": "any",
+      "formal": "Cuénteme una historia",
+      "casual": "Cuéntame una historia",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-155",
+      "en": "How interesting!",
+      "speaker": "any",
+      "text": "¡Qué interesante!",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-156",
+      "en": "How nice!",
+      "speaker": "any",
+      "text": "¡Qué bonito!",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-157",
+      "en": "That's wonderful",
+      "speaker": "any",
+      "text": "Qué maravilla",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-158",
+      "en": "That's sad",
+      "speaker": "any",
+      "text": "Qué triste",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-159",
+      "en": "I'm sorry to hear that",
+      "speaker": "any",
+      "text": "Siento mucho oír eso",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-160",
+      "en": "Wow, really?",
+      "speaker": "any",
+      "text": "¿En serio?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-161",
+      "en": "I didn't know that",
+      "speaker": "any",
+      "text": "No sabía eso",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-162",
+      "en": "You're right",
+      "speaker": "any",
+      "formal": "Tiene razón",
+      "casual": "Tienes razón",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-163",
+      "en": "Me neither",
+      "speaker": "any",
+      "text": "Yo tampoco",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-164",
+      "en": "I think so too",
+      "speaker": "any",
+      "text": "Yo también creo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-165",
+      "en": "What do you think?",
+      "speaker": "any",
+      "formal": "¿Qué opina?",
+      "casual": "¿Qué opinas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-166",
+      "en": "Do you speak English a little?",
+      "speaker": "any",
+      "formal": "¿Habla un poco de inglés?",
+      "casual": "¿Hablas un poco de inglés?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-167",
+      "en": "Can you help me with my Spanish?",
+      "speaker": "any",
+      "formal": "¿Me ayuda con mi español?",
+      "casual": "¿Me ayudas con mi español?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-168",
+      "en": "How do you say this?",
+      "speaker": "any",
+      "text": "¿Cómo se dice esto?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-169",
+      "en": "Did I say it right?",
+      "speaker": "any",
+      "text": "¿Lo dije bien?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-170",
+      "en": "Sorry, my Spanish is bad",
+      "speaker": "any",
+      "text": "Perdón, mi español es malo",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-171",
+      "en": "You speak very clearly",
+      "speaker": "any",
+      "formal": "Habla muy claro",
+      "casual": "Hablas muy claro",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-172",
+      "en": "Where did you learn English?",
+      "speaker": "any",
+      "formal": "¿Dónde aprendió inglés?",
+      "casual": "¿Dónde aprendiste inglés?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-173",
+      "en": "What are you reading?",
+      "speaker": "any",
+      "formal": "¿Qué está leyendo?",
+      "casual": "¿Qué estás leyendo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-174",
+      "en": "What are you watching?",
+      "speaker": "any",
+      "formal": "¿Qué está viendo?",
+      "casual": "¿Qué estás viendo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-175",
+      "en": "Is this show good?",
+      "speaker": "any",
+      "text": "¿Está bueno este programa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-176",
+      "en": "Do you want me to change the channel?",
+      "speaker": "any",
+      "formal": "¿Quiere que le cambie de canal?",
+      "casual": "¿Quieres que le cambie de canal?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-177",
+      "en": "Do you want some music?",
+      "speaker": "any",
+      "formal": "¿Quiere un poco de música?",
+      "casual": "¿Quieres un poco de música?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-178",
+      "en": "What kind of music do you want?",
+      "speaker": "any",
+      "formal": "¿Qué música quiere oír?",
+      "casual": "¿Qué música quieres oír?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-179",
+      "en": "Are you feeling better today?",
+      "speaker": "any",
+      "formal": "¿Se siente mejor hoy?",
+      "casual": "¿Te sientes mejor hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-180",
+      "en": "You look happy today",
+      "speaker": "any",
+      "formal": "Se ve contento hoy",
+      "casual": "Te ves contento hoy",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-181",
+      "en": "You look tired",
+      "speaker": "any",
+      "formal": "Se ve cansado",
+      "casual": "Te ves cansado",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-182",
+      "en": "Did you rest well?",
+      "speaker": "any",
+      "formal": "¿Descansó bien?",
+      "casual": "¿Descansaste bien?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-183",
+      "en": "Are you excited to go home?",
+      "speaker": "any",
+      "formal": "¿Tiene ganas de irse a casa?",
+      "casual": "¿Tienes ganas de irte a casa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-184",
+      "en": "What will you do first at home?",
+      "speaker": "any",
+      "formal": "¿Qué va a hacer primero en casa?",
+      "casual": "¿Qué vas a hacer primero en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-185",
+      "en": "I'll miss you",
+      "speaker": "any",
+      "formal": "Lo voy a extrañar",
+      "casual": "Te voy a extrañar",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-186",
+      "en": "It was nice to meet you",
+      "speaker": "any",
+      "formal": "Fue un gusto conocerlo",
+      "casual": "Fue un gusto conocerte",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-187",
+      "en": "I hope to see you again",
+      "speaker": "any",
+      "formal": "Espero verlo otra vez",
+      "casual": "Espero verte otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-188",
+      "en": "Take care of yourself",
+      "speaker": "any",
+      "formal": "Cuídese mucho",
+      "casual": "Cuídate mucho",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-189",
+      "en": "Say hi to your family for me",
+      "speaker": "any",
+      "formal": "Salude a su familia",
+      "casual": "Saluda a tu familia",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-190",
+      "en": "Have a good afternoon",
+      "speaker": "any",
+      "formal": "Que tenga buena tarde",
+      "casual": "Que tengas buena tarde",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-191",
+      "en": "Have a good evening",
+      "speaker": "any",
+      "formal": "Que pase buena noche",
+      "casual": "Que pases buena noche",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-192",
+      "en": "Do you like to travel?",
+      "speaker": "any",
+      "formal": "¿Le gusta viajar?",
+      "casual": "¿Te gusta viajar?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-193",
+      "en": "Where have you traveled?",
+      "speaker": "any",
+      "formal": "¿A dónde ha viajado?",
+      "casual": "¿A dónde has viajado?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-194",
+      "en": "What is your favorite place?",
+      "speaker": "any",
+      "formal": "¿Cuál es su lugar favorito?",
+      "casual": "¿Cuál es tu lugar favorito?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-195",
+      "en": "Have you been to the beach?",
+      "speaker": "any",
+      "formal": "¿Ha ido a la playa?",
+      "casual": "¿Has ido a la playa?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-196",
+      "en": "Do you like the mountains?",
+      "speaker": "any",
+      "formal": "¿Le gustan las montañas?",
+      "casual": "¿Te gustan las montañas?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-197",
+      "en": "What was your first job?",
+      "speaker": "any",
+      "formal": "¿Cuál fue su primer trabajo?",
+      "casual": "¿Cuál fue tu primer trabajo?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-198",
+      "en": "What was it like when you were young?",
+      "speaker": "any",
+      "formal": "¿Cómo era cuando usted era joven?",
+      "casual": "¿Cómo era cuando eras joven?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-199",
+      "en": "What is the secret to a long life?",
+      "speaker": "any",
+      "text": "¿Cuál es el secreto para vivir muchos años?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-200",
+      "en": "Do you have any advice for me?",
+      "speaker": "any",
+      "formal": "¿Tiene algún consejo para mí?",
+      "casual": "¿Tienes algún consejo para mí?",
+      "reviewed": false
+    },
+    {
+      "id": "smalltalk-201",
+      "en": "What makes you happy?",
+      "speaker": "any",
+      "formal": "¿Qué lo hace feliz?",
+      "casual": "¿Qué te hace feliz?",
       "reviewed": false
     }
   ]

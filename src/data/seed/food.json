@@ -1,6 +1,6 @@
 {
   "id": "food",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "food-08",
@@ -383,6 +383,1076 @@
       "en": "Where is the market?",
       "speaker": "any",
       "text": "¿Dónde está el mercado?",
+      "reviewed": false
+    },
+    {
+      "id": "food-055",
+      "en": "Breakfast",
+      "speaker": "any",
+      "text": "el desayuno",
+      "reviewed": false
+    },
+    {
+      "id": "food-056",
+      "en": "Lunch",
+      "speaker": "any",
+      "text": "el almuerzo",
+      "reviewed": false
+    },
+    {
+      "id": "food-057",
+      "en": "Dinner",
+      "speaker": "any",
+      "text": "la cena",
+      "reviewed": false
+    },
+    {
+      "id": "food-058",
+      "en": "Snack",
+      "speaker": "any",
+      "text": "la merienda",
+      "reviewed": false
+    },
+    {
+      "id": "food-059",
+      "en": "Water",
+      "speaker": "any",
+      "text": "el agua",
+      "reviewed": false
+    },
+    {
+      "id": "food-060",
+      "en": "Milk",
+      "speaker": "any",
+      "text": "la leche",
+      "reviewed": false
+    },
+    {
+      "id": "food-061",
+      "en": "Coffee",
+      "speaker": "any",
+      "text": "el café",
+      "reviewed": false
+    },
+    {
+      "id": "food-062",
+      "en": "Juice",
+      "speaker": "any",
+      "text": "el jugo",
+      "reviewed": false
+    },
+    {
+      "id": "food-063",
+      "en": "Soda",
+      "speaker": "any",
+      "text": "el refresco",
+      "reviewed": false
+    },
+    {
+      "id": "food-064",
+      "en": "Bread",
+      "speaker": "any",
+      "text": "el pan",
+      "reviewed": false
+    },
+    {
+      "id": "food-065",
+      "en": "Tortillas",
+      "speaker": "any",
+      "text": "las tortillas",
+      "reviewed": false
+    },
+    {
+      "id": "food-066",
+      "en": "Rice",
+      "speaker": "any",
+      "text": "el arroz",
+      "reviewed": false
+    },
+    {
+      "id": "food-067",
+      "en": "Beans",
+      "speaker": "any",
+      "text": "los frijoles",
+      "reviewed": false
+    },
+    {
+      "id": "food-068",
+      "en": "Eggs",
+      "speaker": "any",
+      "text": "los huevos",
+      "reviewed": false
+    },
+    {
+      "id": "food-069",
+      "en": "Scrambled eggs",
+      "speaker": "any",
+      "text": "huevos revueltos",
+      "reviewed": false
+    },
+    {
+      "id": "food-070",
+      "en": "Fried eggs",
+      "speaker": "any",
+      "text": "huevos estrellados",
+      "reviewed": false
+    },
+    {
+      "id": "food-071",
+      "en": "Chicken",
+      "speaker": "any",
+      "text": "el pollo",
+      "reviewed": false
+    },
+    {
+      "id": "food-072",
+      "en": "Beef",
+      "speaker": "any",
+      "text": "la carne de res",
+      "reviewed": false
+    },
+    {
+      "id": "food-073",
+      "en": "Pork",
+      "speaker": "any",
+      "text": "el puerco",
+      "reviewed": false
+    },
+    {
+      "id": "food-074",
+      "en": "Fish",
+      "speaker": "any",
+      "text": "el pescado",
+      "reviewed": false
+    },
+    {
+      "id": "food-075",
+      "en": "Shrimp",
+      "speaker": "any",
+      "text": "los camarones",
+      "reviewed": false
+    },
+    {
+      "id": "food-076",
+      "en": "Ham",
+      "speaker": "any",
+      "text": "el jamón",
+      "reviewed": false
+    },
+    {
+      "id": "food-077",
+      "en": "Cheese",
+      "speaker": "any",
+      "text": "el queso",
+      "reviewed": false
+    },
+    {
+      "id": "food-078",
+      "en": "Butter",
+      "speaker": "any",
+      "text": "la mantequilla",
+      "reviewed": false
+    },
+    {
+      "id": "food-079",
+      "en": "Salt",
+      "speaker": "any",
+      "text": "la sal",
+      "reviewed": false
+    },
+    {
+      "id": "food-080",
+      "en": "Pepper",
+      "speaker": "any",
+      "text": "la pimienta",
+      "reviewed": false
+    },
+    {
+      "id": "food-081",
+      "en": "Sugar",
+      "speaker": "any",
+      "text": "el azúcar",
+      "reviewed": false
+    },
+    {
+      "id": "food-082",
+      "en": "Oil",
+      "speaker": "any",
+      "text": "el aceite",
+      "reviewed": false
+    },
+    {
+      "id": "food-083",
+      "en": "Soup",
+      "speaker": "any",
+      "text": "la sopa",
+      "reviewed": false
+    },
+    {
+      "id": "food-084",
+      "en": "Chicken soup",
+      "speaker": "any",
+      "text": "el caldo de pollo",
+      "reviewed": false
+    },
+    {
+      "id": "food-085",
+      "en": "Salad",
+      "speaker": "any",
+      "text": "la ensalada",
+      "reviewed": false
+    },
+    {
+      "id": "food-086",
+      "en": "Vegetables",
+      "speaker": "any",
+      "text": "las verduras",
+      "reviewed": false
+    },
+    {
+      "id": "food-087",
+      "en": "Fruit",
+      "speaker": "any",
+      "text": "la fruta",
+      "reviewed": false
+    },
+    {
+      "id": "food-088",
+      "en": "Apple",
+      "speaker": "any",
+      "text": "la manzana",
+      "reviewed": false
+    },
+    {
+      "id": "food-089",
+      "en": "Banana",
+      "speaker": "any",
+      "text": "el plátano",
+      "reviewed": false
+    },
+    {
+      "id": "food-090",
+      "en": "Orange",
+      "speaker": "any",
+      "text": "la naranja",
+      "reviewed": false
+    },
+    {
+      "id": "food-091",
+      "en": "Grapes",
+      "speaker": "any",
+      "text": "las uvas",
+      "reviewed": false
+    },
+    {
+      "id": "food-092",
+      "en": "Strawberries",
+      "speaker": "any",
+      "text": "las fresas",
+      "reviewed": false
+    },
+    {
+      "id": "food-093",
+      "en": "Watermelon",
+      "speaker": "any",
+      "text": "la sandía",
+      "reviewed": false
+    },
+    {
+      "id": "food-094",
+      "en": "Mango",
+      "speaker": "any",
+      "text": "el mango",
+      "reviewed": false
+    },
+    {
+      "id": "food-095",
+      "en": "Avocado",
+      "speaker": "any",
+      "text": "el aguacate",
+      "reviewed": false
+    },
+    {
+      "id": "food-096",
+      "en": "Tomato",
+      "speaker": "any",
+      "text": "el jitomate",
+      "reviewed": false
+    },
+    {
+      "id": "food-097",
+      "en": "Onion",
+      "speaker": "any",
+      "text": "la cebolla",
+      "reviewed": false
+    },
+    {
+      "id": "food-098",
+      "en": "Garlic",
+      "speaker": "any",
+      "text": "el ajo",
+      "reviewed": false
+    },
+    {
+      "id": "food-099",
+      "en": "Potato",
+      "speaker": "any",
+      "text": "la papa",
+      "reviewed": false
+    },
+    {
+      "id": "food-100",
+      "en": "Carrot",
+      "speaker": "any",
+      "text": "la zanahoria",
+      "reviewed": false
+    },
+    {
+      "id": "food-101",
+      "en": "Lettuce",
+      "speaker": "any",
+      "text": "la lechuga",
+      "reviewed": false
+    },
+    {
+      "id": "food-102",
+      "en": "Corn",
+      "speaker": "any",
+      "text": "el elote",
+      "reviewed": false
+    },
+    {
+      "id": "food-103",
+      "en": "Chile pepper",
+      "speaker": "any",
+      "text": "el chile",
+      "reviewed": false
+    },
+    {
+      "id": "food-104",
+      "en": "Lemon",
+      "speaker": "any",
+      "text": "el limón",
+      "reviewed": false
+    },
+    {
+      "id": "food-105",
+      "en": "Oatmeal",
+      "speaker": "any",
+      "text": "la avena",
+      "reviewed": false
+    },
+    {
+      "id": "food-106",
+      "en": "Cereal",
+      "speaker": "any",
+      "text": "el cereal",
+      "reviewed": false
+    },
+    {
+      "id": "food-107",
+      "en": "Yogurt",
+      "speaker": "any",
+      "text": "el yogur",
+      "reviewed": false
+    },
+    {
+      "id": "food-108",
+      "en": "Ice cream",
+      "speaker": "any",
+      "text": "el helado",
+      "reviewed": false
+    },
+    {
+      "id": "food-109",
+      "en": "Cake",
+      "speaker": "any",
+      "text": "el pastel",
+      "reviewed": false
+    },
+    {
+      "id": "food-110",
+      "en": "Cookies",
+      "speaker": "any",
+      "text": "las galletas",
+      "reviewed": false
+    },
+    {
+      "id": "food-111",
+      "en": "Candy",
+      "speaker": "any",
+      "text": "los dulces",
+      "reviewed": false
+    },
+    {
+      "id": "food-112",
+      "en": "Chocolate",
+      "speaker": "any",
+      "text": "el chocolate",
+      "reviewed": false
+    },
+    {
+      "id": "food-113",
+      "en": "Hot chocolate",
+      "speaker": "any",
+      "text": "el chocolate caliente",
+      "reviewed": false
+    },
+    {
+      "id": "food-114",
+      "en": "Tea with honey",
+      "speaker": "any",
+      "text": "té con miel",
+      "reviewed": false
+    },
+    {
+      "id": "food-115",
+      "en": "Decaf coffee",
+      "speaker": "any",
+      "text": "café descafeinado",
+      "reviewed": false
+    },
+    {
+      "id": "food-116",
+      "en": "Black coffee",
+      "speaker": "any",
+      "text": "café negro",
+      "reviewed": false
+    },
+    {
+      "id": "food-117",
+      "en": "Cold water",
+      "speaker": "any",
+      "text": "agua fría",
+      "reviewed": false
+    },
+    {
+      "id": "food-118",
+      "en": "Warm water",
+      "speaker": "any",
+      "text": "agua tibia",
+      "reviewed": false
+    },
+    {
+      "id": "food-119",
+      "en": "A straw, please",
+      "speaker": "any",
+      "text": "Un popote, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-120",
+      "en": "A cup",
+      "speaker": "any",
+      "text": "una taza",
+      "reviewed": false
+    },
+    {
+      "id": "food-121",
+      "en": "A glass",
+      "speaker": "any",
+      "text": "un vaso",
+      "reviewed": false
+    },
+    {
+      "id": "food-122",
+      "en": "A plate",
+      "speaker": "any",
+      "text": "un plato",
+      "reviewed": false
+    },
+    {
+      "id": "food-123",
+      "en": "A bowl",
+      "speaker": "any",
+      "text": "un tazón",
+      "reviewed": false
+    },
+    {
+      "id": "food-124",
+      "en": "Is it hot?",
+      "speaker": "any",
+      "text": "¿Está caliente?",
+      "reviewed": false
+    },
+    {
+      "id": "food-125",
+      "en": "Careful, it's hot",
+      "speaker": "any",
+      "text": "Cuidado, está caliente",
+      "reviewed": false
+    },
+    {
+      "id": "food-126",
+      "en": "It's too hot",
+      "speaker": "any",
+      "text": "Está muy caliente",
+      "reviewed": false
+    },
+    {
+      "id": "food-127",
+      "en": "It's too cold",
+      "speaker": "any",
+      "text": "Está muy frío",
+      "reviewed": false
+    },
+    {
+      "id": "food-128",
+      "en": "It's too salty",
+      "speaker": "any",
+      "text": "Está muy salado",
+      "reviewed": false
+    },
+    {
+      "id": "food-129",
+      "en": "It's too sweet",
+      "speaker": "any",
+      "text": "Está muy dulce",
+      "reviewed": false
+    },
+    {
+      "id": "food-130",
+      "en": "It needs salt",
+      "speaker": "any",
+      "text": "Le falta sal",
+      "reviewed": false
+    },
+    {
+      "id": "food-131",
+      "en": "It tastes good",
+      "speaker": "any",
+      "text": "Sabe rico",
+      "reviewed": false
+    },
+    {
+      "id": "food-132",
+      "en": "It tastes bad",
+      "speaker": "any",
+      "text": "Sabe feo",
+      "reviewed": false
+    },
+    {
+      "id": "food-133",
+      "en": "Do you like it?",
+      "speaker": "any",
+      "formal": "¿Le gusta?",
+      "casual": "¿Te gusta?",
+      "reviewed": false
+    },
+    {
+      "id": "food-134",
+      "en": "Do you want more?",
+      "speaker": "any",
+      "formal": "¿Quiere más?",
+      "casual": "¿Quieres más?",
+      "reviewed": false
+    },
+    {
+      "id": "food-135",
+      "en": "Do you want something to eat?",
+      "speaker": "any",
+      "formal": "¿Quiere algo de comer?",
+      "casual": "¿Quieres algo de comer?",
+      "reviewed": false
+    },
+    {
+      "id": "food-136",
+      "en": "Do you want something to drink?",
+      "speaker": "any",
+      "formal": "¿Quiere algo de tomar?",
+      "casual": "¿Quieres algo de tomar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-137",
+      "en": "What would you like to eat?",
+      "speaker": "any",
+      "formal": "¿Qué le gustaría comer?",
+      "casual": "¿Qué te gustaría comer?",
+      "reviewed": false
+    },
+    {
+      "id": "food-138",
+      "en": "What would you like to drink?",
+      "speaker": "any",
+      "formal": "¿Qué le gustaría tomar?",
+      "casual": "¿Qué te gustaría tomar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-139",
+      "en": "Are you full?",
+      "speaker": "any",
+      "formal": "¿Ya se llenó?",
+      "casual": "¿Ya te llenaste?",
+      "reviewed": false
+    },
+    {
+      "id": "food-140",
+      "en": "Eat a little more",
+      "speaker": "any",
+      "formal": "Coma un poco más",
+      "casual": "Come un poco más",
+      "reviewed": false
+    },
+    {
+      "id": "food-141",
+      "en": "Eat slowly",
+      "speaker": "any",
+      "formal": "Coma despacio",
+      "casual": "Come despacio",
+      "reviewed": false
+    },
+    {
+      "id": "food-142",
+      "en": "Chew well",
+      "speaker": "any",
+      "formal": "Mastique bien",
+      "casual": "Mastica bien",
+      "reviewed": false
+    },
+    {
+      "id": "food-143",
+      "en": "Take small bites",
+      "speaker": "any",
+      "formal": "Dé bocados pequeños",
+      "casual": "Da bocados pequeños",
+      "reviewed": false
+    },
+    {
+      "id": "food-144",
+      "en": "Sit up straight to eat",
+      "speaker": "any",
+      "formal": "Siéntese derecho para comer",
+      "casual": "Siéntate derecho para comer",
+      "reviewed": false
+    },
+    {
+      "id": "food-145",
+      "en": "Can you open this for me?",
+      "speaker": "any",
+      "formal": "¿Me puede abrir esto?",
+      "casual": "¿Me puedes abrir esto?",
+      "reviewed": false
+    },
+    {
+      "id": "food-146",
+      "en": "I'll cut it for you",
+      "speaker": "any",
+      "formal": "Se lo corto",
+      "casual": "Te lo corto",
+      "reviewed": false
+    },
+    {
+      "id": "food-147",
+      "en": "Let me help you",
+      "speaker": "any",
+      "formal": "Le ayudo",
+      "casual": "Te ayudo",
+      "reviewed": false
+    },
+    {
+      "id": "food-148",
+      "en": "Do you need a bib?",
+      "speaker": "any",
+      "formal": "¿Necesita un babero?",
+      "casual": "¿Necesitas un babero?",
+      "reviewed": false
+    },
+    {
+      "id": "food-149",
+      "en": "I'm allergic to eggs",
+      "speaker": "any",
+      "text": "Soy alérgico al huevo",
+      "reviewed": false
+    },
+    {
+      "id": "food-150",
+      "en": "I'm allergic to milk",
+      "speaker": "any",
+      "text": "Soy alérgico a la leche",
+      "reviewed": false
+    },
+    {
+      "id": "food-151",
+      "en": "I'm allergic to wheat",
+      "speaker": "any",
+      "text": "Soy alérgico al trigo",
+      "reviewed": false
+    },
+    {
+      "id": "food-152",
+      "en": "I'm lactose intolerant",
+      "speaker": "any",
+      "text": "No tolero la lactosa",
+      "reviewed": false
+    },
+    {
+      "id": "food-153",
+      "en": "I'm vegetarian",
+      "speaker": "any",
+      "text": "Soy vegetariano",
+      "reviewed": false
+    },
+    {
+      "id": "food-154",
+      "en": "I'm on a diet",
+      "speaker": "any",
+      "text": "Estoy a dieta",
+      "reviewed": false
+    },
+    {
+      "id": "food-155",
+      "en": "I can't eat salt",
+      "speaker": "any",
+      "text": "No puedo comer sal",
+      "reviewed": false
+    },
+    {
+      "id": "food-156",
+      "en": "I can't eat fried food",
+      "speaker": "any",
+      "text": "No puedo comer frituras",
+      "reviewed": false
+    },
+    {
+      "id": "food-157",
+      "en": "Do you have sugar-free?",
+      "speaker": "any",
+      "formal": "¿Tiene sin azúcar?",
+      "casual": "¿Tienes sin azúcar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-158",
+      "en": "Is this sugar-free?",
+      "speaker": "any",
+      "text": "¿Esto es sin azúcar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-159",
+      "en": "Is it homemade?",
+      "speaker": "any",
+      "text": "¿Es hecho en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "food-160",
+      "en": "What is this dish?",
+      "speaker": "any",
+      "text": "¿Qué es este platillo?",
+      "reviewed": false
+    },
+    {
+      "id": "food-161",
+      "en": "What does it have?",
+      "speaker": "any",
+      "text": "¿Qué lleva?",
+      "reviewed": false
+    },
+    {
+      "id": "food-162",
+      "en": "Without cheese, please",
+      "speaker": "any",
+      "text": "Sin queso, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-163",
+      "en": "With everything",
+      "speaker": "any",
+      "text": "Con todo",
+      "reviewed": false
+    },
+    {
+      "id": "food-164",
+      "en": "The menu in Spanish, please",
+      "speaker": "any",
+      "text": "El menú en español, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-165",
+      "en": "Is there a wait?",
+      "speaker": "any",
+      "text": "¿Hay que esperar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-166",
+      "en": "How long is the wait?",
+      "speaker": "any",
+      "text": "¿Cuánto hay que esperar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-167",
+      "en": "For here or to go?",
+      "speaker": "any",
+      "text": "¿Para comer aquí o para llevar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-168",
+      "en": "For here",
+      "speaker": "any",
+      "text": "Para comer aquí",
+      "reviewed": false
+    },
+    {
+      "id": "food-169",
+      "en": "Can I have a box?",
+      "speaker": "any",
+      "formal": "¿Me da una caja para llevar?",
+      "casual": "¿Me das una caja para llevar?",
+      "reviewed": false
+    },
+    {
+      "id": "food-170",
+      "en": "Separate checks, please",
+      "speaker": "any",
+      "text": "Cuentas separadas, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-171",
+      "en": "It's on me",
+      "speaker": "any",
+      "text": "Yo invito",
+      "reviewed": false
+    },
+    {
+      "id": "food-172",
+      "en": "Thank you, it was delicious",
+      "speaker": "any",
+      "text": "Gracias, estuvo delicioso",
+      "reviewed": false
+    },
+    {
+      "id": "food-173",
+      "en": "Where is the grocery store?",
+      "speaker": "any",
+      "text": "¿Dónde está la tienda?",
+      "reviewed": false
+    },
+    {
+      "id": "food-174",
+      "en": "Where is the bakery?",
+      "speaker": "any",
+      "text": "¿Dónde está la panadería?",
+      "reviewed": false
+    },
+    {
+      "id": "food-175",
+      "en": "I need to buy food",
+      "speaker": "any",
+      "text": "Necesito comprar comida",
+      "reviewed": false
+    },
+    {
+      "id": "food-176",
+      "en": "A kilo of tortillas",
+      "speaker": "any",
+      "text": "Un kilo de tortillas",
+      "reviewed": false
+    },
+    {
+      "id": "food-177",
+      "en": "How much per pound?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta la libra?",
+      "reviewed": false
+    },
+    {
+      "id": "food-178",
+      "en": "Is it fresh?",
+      "speaker": "any",
+      "text": "¿Está fresco?",
+      "reviewed": false
+    },
+    {
+      "id": "food-179",
+      "en": "Is it ripe?",
+      "speaker": "any",
+      "text": "¿Está maduro?",
+      "reviewed": false
+    },
+    {
+      "id": "food-180",
+      "en": "Do you deliver?",
+      "speaker": "any",
+      "text": "¿Hacen entregas a domicilio?",
+      "reviewed": false
+    },
+    {
+      "id": "food-181",
+      "en": "I would like to order",
+      "speaker": "any",
+      "text": "Quisiera ordenar",
+      "reviewed": false
+    },
+    {
+      "id": "food-182",
+      "en": "I'd like the same",
+      "speaker": "any",
+      "text": "Quiero lo mismo",
+      "reviewed": false
+    },
+    {
+      "id": "food-183",
+      "en": "What is the special today?",
+      "speaker": "any",
+      "text": "¿Cuál es la especialidad de hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "food-184",
+      "en": "Do you have tacos?",
+      "speaker": "any",
+      "text": "¿Tienen tacos?",
+      "reviewed": false
+    },
+    {
+      "id": "food-185",
+      "en": "I would like tacos",
+      "speaker": "any",
+      "text": "Quisiera tacos",
+      "reviewed": false
+    },
+    {
+      "id": "food-186",
+      "en": "Corn or flour tortillas?",
+      "speaker": "any",
+      "text": "¿Tortillas de maíz o de harina?",
+      "reviewed": false
+    },
+    {
+      "id": "food-187",
+      "en": "Corn, please",
+      "speaker": "any",
+      "text": "De maíz, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-188",
+      "en": "Flour, please",
+      "speaker": "any",
+      "text": "De harina, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "food-189",
+      "en": "With salsa",
+      "speaker": "any",
+      "text": "Con salsa",
+      "reviewed": false
+    },
+    {
+      "id": "food-190",
+      "en": "Mild salsa",
+      "speaker": "any",
+      "text": "Salsa que no pique",
+      "reviewed": false
+    },
+    {
+      "id": "food-191",
+      "en": "Green or red salsa?",
+      "speaker": "any",
+      "text": "¿Salsa verde o roja?",
+      "reviewed": false
+    },
+    {
+      "id": "food-192",
+      "en": "Is the water safe to drink?",
+      "speaker": "any",
+      "text": "¿Se puede tomar el agua?",
+      "reviewed": false
+    },
+    {
+      "id": "food-193",
+      "en": "Did you eat today?",
+      "speaker": "any",
+      "formal": "¿Ya comió hoy?",
+      "casual": "¿Ya comiste hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "food-194",
+      "en": "What did you eat?",
+      "speaker": "any",
+      "formal": "¿Qué comió?",
+      "casual": "¿Qué comiste?",
+      "reviewed": false
+    },
+    {
+      "id": "food-195",
+      "en": "Food",
+      "speaker": "any",
+      "text": "la comida",
+      "reviewed": false
+    },
+    {
+      "id": "food-196",
+      "en": "Meat",
+      "speaker": "any",
+      "text": "la carne",
+      "reviewed": false
+    },
+    {
+      "id": "food-197",
+      "en": "Pasta",
+      "speaker": "any",
+      "text": "la pasta",
+      "reviewed": false
+    },
+    {
+      "id": "food-198",
+      "en": "Pizza",
+      "speaker": "any",
+      "text": "la pizza",
+      "reviewed": false
+    },
+    {
+      "id": "food-199",
+      "en": "Sandwich",
+      "speaker": "any",
+      "text": "el sándwich",
+      "reviewed": false
+    },
+    {
+      "id": "food-200",
+      "en": "Hamburger",
+      "speaker": "any",
+      "text": "la hamburguesa",
+      "reviewed": false
+    },
+    {
+      "id": "food-201",
+      "en": "French fries",
+      "speaker": "any",
+      "text": "las papas fritas",
+      "reviewed": false
+    },
+    {
+      "id": "food-202",
+      "en": "Peanut butter",
+      "speaker": "any",
+      "text": "la crema de cacahuate",
+      "reviewed": false
+    },
+    {
+      "id": "food-203",
+      "en": "Jelly",
+      "speaker": "any",
+      "text": "la mermelada",
+      "reviewed": false
+    },
+    {
+      "id": "food-204",
+      "en": "Tea",
+      "speaker": "any",
+      "text": "el té",
       "reviewed": false
     }
   ]

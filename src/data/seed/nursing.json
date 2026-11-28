@@ -1,0 +1,1645 @@
+{
+  "id": "nursing",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "nursing-001",
+      "en": "Hello, I'm your nurse",
+      "speaker": "me",
+      "formal": "Hola, soy su enfermera",
+      "casual": "Hola, soy tu enfermera",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-002",
+      "en": "I'm going to take care of you today",
+      "speaker": "me",
+      "formal": "Hoy voy a cuidarlo",
+      "casual": "Hoy voy a cuidarte",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-003",
+      "en": "What is your name?",
+      "speaker": "me",
+      "formal": "¿Cuál es su nombre?",
+      "casual": "¿Cuál es tu nombre?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-004",
+      "en": "What is your date of birth?",
+      "speaker": "me",
+      "formal": "¿Cuál es su fecha de nacimiento?",
+      "casual": "¿Cuál es tu fecha de nacimiento?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-005",
+      "en": "How are you feeling?",
+      "speaker": "me",
+      "formal": "¿Cómo se siente?",
+      "casual": "¿Cómo te sientes?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-006",
+      "en": "Do you have pain?",
+      "speaker": "me",
+      "formal": "¿Tiene dolor?",
+      "casual": "¿Tienes dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-007",
+      "en": "Where is the pain?",
+      "speaker": "me",
+      "formal": "¿Dónde tiene el dolor?",
+      "casual": "¿Dónde tienes el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-008",
+      "en": "I'm going to check your vital signs",
+      "speaker": "me",
+      "formal": "Voy a tomarle los signos vitales",
+      "casual": "Voy a tomarte los signos vitales",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-009",
+      "en": "I'm going to take your blood pressure",
+      "speaker": "me",
+      "formal": "Voy a tomarle la presión",
+      "casual": "Voy a tomarte la presión",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-010",
+      "en": "Give me your arm, please",
+      "speaker": "me",
+      "formal": "Deme su brazo, por favor",
+      "casual": "Dame tu brazo, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-011",
+      "en": "You will feel pressure on your arm",
+      "speaker": "me",
+      "formal": "Va a sentir presión en el brazo",
+      "casual": "Vas a sentir presión en el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-012",
+      "en": "I'm going to take your temperature",
+      "speaker": "me",
+      "formal": "Voy a tomarle la temperatura",
+      "casual": "Voy a tomarte la temperatura",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-013",
+      "en": "Open your mouth, please",
+      "speaker": "me",
+      "formal": "Abra la boca, por favor",
+      "casual": "Abre la boca, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-014",
+      "en": "Put this under your tongue",
+      "speaker": "me",
+      "formal": "Póngase esto debajo de la lengua",
+      "casual": "Ponte esto debajo de la lengua",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-015",
+      "en": "Close your mouth",
+      "speaker": "me",
+      "formal": "Cierre la boca",
+      "casual": "Cierra la boca",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-016",
+      "en": "I'm going to check your pulse",
+      "speaker": "me",
+      "formal": "Voy a tomarle el pulso",
+      "casual": "Voy a tomarte el pulso",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-017",
+      "en": "I'm going to check your oxygen",
+      "speaker": "me",
+      "formal": "Voy a revisar su oxígeno",
+      "casual": "Voy a revisar tu oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-018",
+      "en": "I'm going to put this on your finger",
+      "speaker": "me",
+      "formal": "Le voy a poner esto en el dedo",
+      "casual": "Te voy a poner esto en el dedo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-019",
+      "en": "Your blood pressure is normal",
+      "speaker": "me",
+      "formal": "Su presión está normal",
+      "casual": "Tu presión está normal",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-020",
+      "en": "Your blood pressure is high",
+      "speaker": "me",
+      "formal": "Su presión está alta",
+      "casual": "Tu presión está alta",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-021",
+      "en": "Your blood pressure is low",
+      "speaker": "me",
+      "formal": "Su presión está baja",
+      "casual": "Tu presión está baja",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-022",
+      "en": "You have a fever",
+      "speaker": "me",
+      "formal": "Tiene fiebre",
+      "casual": "Tienes fiebre",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-023",
+      "en": "You don't have a fever",
+      "speaker": "me",
+      "formal": "No tiene fiebre",
+      "casual": "No tienes fiebre",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-024",
+      "en": "Breathe normally",
+      "speaker": "me",
+      "formal": "Respire normal",
+      "casual": "Respira normal",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-025",
+      "en": "I'm going to listen to your lungs",
+      "speaker": "me",
+      "formal": "Voy a escuchar sus pulmones",
+      "casual": "Voy a escuchar tus pulmones",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-026",
+      "en": "I'm going to listen to your heart",
+      "speaker": "me",
+      "formal": "Voy a escuchar su corazón",
+      "casual": "Voy a escuchar tu corazón",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-027",
+      "en": "Take a deep breath and hold it",
+      "speaker": "me",
+      "formal": "Respire hondo y aguante",
+      "casual": "Respira hondo y aguanta",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-028",
+      "en": "Cough, please",
+      "speaker": "me",
+      "formal": "Tosa, por favor",
+      "casual": "Tose, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-029",
+      "en": "I'm going to check your blood sugar",
+      "speaker": "me",
+      "formal": "Voy a revisar su azúcar",
+      "casual": "Voy a revisar tu azúcar",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-030",
+      "en": "I need a drop of blood from your finger",
+      "speaker": "me",
+      "formal": "Necesito una gota de sangre de su dedo",
+      "casual": "Necesito una gota de sangre de tu dedo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-031",
+      "en": "You will feel a small pinch",
+      "speaker": "me",
+      "formal": "Va a sentir un piquete",
+      "casual": "Vas a sentir un piquete",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-032",
+      "en": "I need to draw blood",
+      "speaker": "me",
+      "formal": "Necesito sacarle sangre",
+      "casual": "Necesito sacarte sangre",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-033",
+      "en": "Make a fist, please",
+      "speaker": "me",
+      "formal": "Cierre el puño, por favor",
+      "casual": "Cierra el puño, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-034",
+      "en": "Relax your hand",
+      "speaker": "me",
+      "formal": "Relaje la mano",
+      "casual": "Relaja la mano",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-035",
+      "en": "Hold this cotton here",
+      "speaker": "me",
+      "formal": "Detenga este algodón aquí",
+      "casual": "Detén este algodón aquí",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-036",
+      "en": "Press here",
+      "speaker": "me",
+      "formal": "Apriete aquí",
+      "casual": "Aprieta aquí",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-037",
+      "en": "I'm going to put in an IV",
+      "speaker": "me",
+      "formal": "Le voy a poner un suero",
+      "casual": "Te voy a poner un suero",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-038",
+      "en": "This is for fluids and medicine",
+      "speaker": "me",
+      "text": "Esto es para líquidos y medicina",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-039",
+      "en": "Does the IV hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele el suero?",
+      "casual": "¿Te duele el suero?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-040",
+      "en": "Don't pull on the tube",
+      "speaker": "me",
+      "formal": "No jale el tubo",
+      "casual": "No jales el tubo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-041",
+      "en": "Call me if it hurts or swells",
+      "speaker": "me",
+      "formal": "Llámeme si le duele o se hincha",
+      "casual": "Llámame si te duele o se hincha",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-042",
+      "en": "This is the call button",
+      "speaker": "me",
+      "text": "Este es el botón para llamar",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-043",
+      "en": "Press this button if you need me",
+      "speaker": "me",
+      "formal": "Apriete este botón si me necesita",
+      "casual": "Aprieta este botón si me necesitas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-044",
+      "en": "Do you need anything?",
+      "speaker": "me",
+      "formal": "¿Necesita algo?",
+      "casual": "¿Necesitas algo?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-045",
+      "en": "I'll be right back",
+      "speaker": "me",
+      "text": "Ahorita regreso",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-046",
+      "en": "I'll come back in a few minutes",
+      "speaker": "me",
+      "text": "Regreso en unos minutos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-047",
+      "en": "Are you comfortable?",
+      "speaker": "me",
+      "formal": "¿Está cómodo?",
+      "casual": "¿Estás cómodo?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-048",
+      "en": "Do you want another pillow?",
+      "speaker": "me",
+      "formal": "¿Quiere otra almohada?",
+      "casual": "¿Quieres otra almohada?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-049",
+      "en": "Are you cold?",
+      "speaker": "me",
+      "formal": "¿Tiene frío?",
+      "casual": "¿Tienes frío?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-050",
+      "en": "Are you hot?",
+      "speaker": "me",
+      "formal": "¿Tiene calor?",
+      "casual": "¿Tienes calor?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-051",
+      "en": "Are you thirsty?",
+      "speaker": "me",
+      "formal": "¿Tiene sed?",
+      "casual": "¿Tienes sed?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-052",
+      "en": "Are you hungry?",
+      "speaker": "me",
+      "formal": "¿Tiene hambre?",
+      "casual": "¿Tienes hambre?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-053",
+      "en": "You can't eat or drink right now",
+      "speaker": "me",
+      "formal": "No puede comer ni tomar nada por ahora",
+      "casual": "No puedes comer ni tomar nada por ahora",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-054",
+      "en": "Nothing to eat after midnight",
+      "speaker": "me",
+      "text": "Nada de comer después de la medianoche",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-055",
+      "en": "You can drink a little water",
+      "speaker": "me",
+      "formal": "Puede tomar un poco de agua",
+      "casual": "Puedes tomar un poco de agua",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-056",
+      "en": "Small sips only",
+      "speaker": "me",
+      "text": "Solo traguitos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-057",
+      "en": "Do you need to use the bathroom?",
+      "speaker": "me",
+      "formal": "¿Necesita ir al baño?",
+      "casual": "¿Necesitas ir al baño?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-058",
+      "en": "Do you need the bedpan?",
+      "speaker": "me",
+      "formal": "¿Necesita el cómodo?",
+      "casual": "¿Necesitas el cómodo?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-059",
+      "en": "Do you need the urinal?",
+      "speaker": "me",
+      "formal": "¿Necesita el orinal?",
+      "casual": "¿Necesitas el orinal?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-060",
+      "en": "When did you last urinate?",
+      "speaker": "me",
+      "formal": "¿Cuándo orinó por última vez?",
+      "casual": "¿Cuándo orinaste por última vez?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-061",
+      "en": "When was your last bowel movement?",
+      "speaker": "me",
+      "formal": "¿Cuándo fue la última vez que hizo del baño?",
+      "casual": "¿Cuándo fue la última vez que hiciste del baño?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-062",
+      "en": "Does it burn when you urinate?",
+      "speaker": "me",
+      "formal": "¿Le arde al orinar?",
+      "casual": "¿Te arde al orinar?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-063",
+      "en": "I need a urine sample",
+      "speaker": "me",
+      "text": "Necesito una muestra de orina",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-064",
+      "en": "Urinate in this cup, please",
+      "speaker": "me",
+      "formal": "Orine en este vaso, por favor",
+      "casual": "Orina en este vaso, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-065",
+      "en": "I need a stool sample",
+      "speaker": "me",
+      "text": "Necesito una muestra de excremento",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-066",
+      "en": "Let me help you to the bathroom",
+      "speaker": "me",
+      "formal": "Déjeme ayudarle a ir al baño",
+      "casual": "Déjame ayudarte a ir al baño",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-067",
+      "en": "Don't get up alone",
+      "speaker": "me",
+      "formal": "No se levante solo",
+      "casual": "No te levantes solo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-068",
+      "en": "Call me before you get up",
+      "speaker": "me",
+      "formal": "Llámeme antes de levantarse",
+      "casual": "Llámame antes de levantarte",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-069",
+      "en": "You are at risk of falling",
+      "speaker": "me",
+      "formal": "Tiene riesgo de caerse",
+      "casual": "Tienes riesgo de caerte",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-070",
+      "en": "Wear your non-slip socks",
+      "speaker": "me",
+      "formal": "Póngase los calcetines antideslizantes",
+      "casual": "Ponte los calcetines antideslizantes",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-071",
+      "en": "The bed rails will stay up",
+      "speaker": "me",
+      "text": "Los barandales de la cama se quedan arriba",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-072",
+      "en": "I'm going to raise the head of the bed",
+      "speaker": "me",
+      "text": "Voy a subir la cabecera de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-073",
+      "en": "I'm going to lower the bed",
+      "speaker": "me",
+      "text": "Voy a bajar la cama",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-074",
+      "en": "I'm going to turn you",
+      "speaker": "me",
+      "formal": "Lo voy a voltear",
+      "casual": "Te voy a voltear",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-075",
+      "en": "We need to change your position every two hours",
+      "speaker": "me",
+      "formal": "Hay que cambiarlo de posición cada dos horas",
+      "casual": "Hay que cambiarte de posición cada dos horas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-076",
+      "en": "Roll toward me",
+      "speaker": "me",
+      "formal": "Voltéese hacia mí",
+      "casual": "Voltéate hacia mí",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-077",
+      "en": "Roll away from me",
+      "speaker": "me",
+      "formal": "Voltéese hacia el otro lado",
+      "casual": "Voltéate hacia el otro lado",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-078",
+      "en": "Bend your knees",
+      "speaker": "me",
+      "formal": "Doble las rodillas",
+      "casual": "Dobla las rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-079",
+      "en": "Lift your hips",
+      "speaker": "me",
+      "formal": "Levante la cadera",
+      "casual": "Levanta la cadera",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-080",
+      "en": "I'm going to change the sheets",
+      "speaker": "me",
+      "text": "Voy a cambiar las sábanas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-081",
+      "en": "I'm going to help you bathe",
+      "speaker": "me",
+      "formal": "Le voy a ayudar a bañarse",
+      "casual": "Te voy a ayudar a bañarte",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-082",
+      "en": "Do you want to wash up?",
+      "speaker": "me",
+      "formal": "¿Quiere asearse?",
+      "casual": "¿Quieres asearte?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-083",
+      "en": "Here is a towel",
+      "speaker": "me",
+      "formal": "Aquí tiene una toalla",
+      "casual": "Aquí tienes una toalla",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-084",
+      "en": "Do you want to brush your teeth?",
+      "speaker": "me",
+      "formal": "¿Quiere lavarse los dientes?",
+      "casual": "¿Quieres lavarte los dientes?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-085",
+      "en": "Do you wear dentures?",
+      "speaker": "me",
+      "formal": "¿Usa dentadura postiza?",
+      "casual": "¿Usas dentadura postiza?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-086",
+      "en": "Do you want to comb your hair?",
+      "speaker": "me",
+      "formal": "¿Quiere peinarse?",
+      "casual": "¿Quieres peinarte?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-087",
+      "en": "I'm going to check your skin",
+      "speaker": "me",
+      "formal": "Voy a revisar su piel",
+      "casual": "Voy a revisar tu piel",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-088",
+      "en": "Do you have any sores?",
+      "speaker": "me",
+      "formal": "¿Tiene alguna llaga?",
+      "casual": "¿Tienes alguna llaga?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-089",
+      "en": "I'm going to change your dressing",
+      "speaker": "me",
+      "formal": "Voy a cambiar su vendaje",
+      "casual": "Voy a cambiar tu vendaje",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-090",
+      "en": "Let me see the wound",
+      "speaker": "me",
+      "formal": "Déjeme ver la herida",
+      "casual": "Déjame ver la herida",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-091",
+      "en": "The wound looks good",
+      "speaker": "me",
+      "text": "La herida se ve bien",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-092",
+      "en": "The wound is healing",
+      "speaker": "me",
+      "text": "La herida está sanando",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-093",
+      "en": "Keep the wound dry",
+      "speaker": "me",
+      "formal": "Mantenga la herida seca",
+      "casual": "Mantén la herida seca",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-094",
+      "en": "Don't touch the bandage",
+      "speaker": "me",
+      "formal": "No toque la venda",
+      "casual": "No toques la venda",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-095",
+      "en": "I'm going to clean the wound",
+      "speaker": "me",
+      "text": "Voy a limpiar la herida",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-096",
+      "en": "This may sting a little",
+      "speaker": "me",
+      "text": "Esto puede arder un poco",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-097",
+      "en": "I'm going to give you your medicine",
+      "speaker": "me",
+      "formal": "Le voy a dar su medicina",
+      "casual": "Te voy a dar tu medicina",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-098",
+      "en": "Take this pill with water",
+      "speaker": "me",
+      "formal": "Tómese esta pastilla con agua",
+      "casual": "Tómate esta pastilla con agua",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-099",
+      "en": "Can you swallow pills?",
+      "speaker": "me",
+      "formal": "¿Puede tragar pastillas?",
+      "casual": "¿Puedes tragar pastillas?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-100",
+      "en": "This is for your pain",
+      "speaker": "me",
+      "formal": "Esto es para su dolor",
+      "casual": "Esto es para tu dolor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-101",
+      "en": "This is for your blood pressure",
+      "speaker": "me",
+      "formal": "Esto es para su presión",
+      "casual": "Esto es para tu presión",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-102",
+      "en": "This is an injection",
+      "speaker": "me",
+      "text": "Esta es una inyección",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-103",
+      "en": "I'm going to give you an injection",
+      "speaker": "me",
+      "formal": "Le voy a poner una inyección",
+      "casual": "Te voy a poner una inyección",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-104",
+      "en": "In your arm",
+      "speaker": "me",
+      "text": "En el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-105",
+      "en": "In your stomach",
+      "speaker": "me",
+      "text": "En el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-106",
+      "en": "You may feel sleepy",
+      "speaker": "me",
+      "formal": "Puede sentir sueño",
+      "casual": "Puedes sentir sueño",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-107",
+      "en": "Tell me if you feel worse",
+      "speaker": "me",
+      "formal": "Dígame si se siente peor",
+      "casual": "Dime si te sientes peor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-108",
+      "en": "On a scale of zero to ten, how is your pain now?",
+      "speaker": "me",
+      "formal": "Del cero al diez, ¿cómo está su dolor ahora?",
+      "casual": "Del cero al diez, ¿cómo está tu dolor ahora?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-109",
+      "en": "Is the pain better?",
+      "speaker": "me",
+      "text": "¿Está mejor el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-110",
+      "en": "Is the pain worse?",
+      "speaker": "me",
+      "text": "¿Está peor el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-111",
+      "en": "I'll tell the doctor",
+      "speaker": "me",
+      "text": "Le voy a avisar al doctor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-112",
+      "en": "The doctor will come soon",
+      "speaker": "me",
+      "text": "El doctor viene pronto",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-113",
+      "en": "I'm going to put on gloves",
+      "speaker": "me",
+      "text": "Me voy a poner guantes",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-114",
+      "en": "I'm going to wash my hands",
+      "speaker": "me",
+      "text": "Me voy a lavar las manos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-115",
+      "en": "Please wear a mask",
+      "speaker": "me",
+      "formal": "Por favor, use cubrebocas",
+      "casual": "Por favor, usa cubrebocas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-116",
+      "en": "You need to stay in isolation",
+      "speaker": "me",
+      "formal": "Tiene que estar en aislamiento",
+      "casual": "Tienes que estar en aislamiento",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-117",
+      "en": "Visitors must wear a gown and mask",
+      "speaker": "me",
+      "text": "Las visitas tienen que usar bata y cubrebocas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-118",
+      "en": "Do you have any allergies?",
+      "speaker": "me",
+      "formal": "¿Tiene alguna alergia?",
+      "casual": "¿Tienes alguna alergia?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-119",
+      "en": "Are you allergic to any medicine?",
+      "speaker": "me",
+      "formal": "¿Es alérgico a alguna medicina?",
+      "casual": "¿Eres alérgico a alguna medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-120",
+      "en": "Are you allergic to latex?",
+      "speaker": "me",
+      "formal": "¿Es alérgico al látex?",
+      "casual": "¿Eres alérgico al látex?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-121",
+      "en": "Are you allergic to any food?",
+      "speaker": "me",
+      "formal": "¿Es alérgico a alguna comida?",
+      "casual": "¿Eres alérgico a alguna comida?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-122",
+      "en": "I'm going to put this bracelet on you",
+      "speaker": "me",
+      "formal": "Le voy a poner esta pulsera",
+      "casual": "Te voy a poner esta pulsera",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-123",
+      "en": "Don't take off the bracelet",
+      "speaker": "me",
+      "formal": "No se quite la pulsera",
+      "casual": "No te quites la pulsera",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-124",
+      "en": "How much do you weigh?",
+      "speaker": "me",
+      "formal": "¿Cuánto pesa?",
+      "casual": "¿Cuánto pesas?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-125",
+      "en": "Please step on the scale",
+      "speaker": "me",
+      "formal": "Súbase a la báscula, por favor",
+      "casual": "Súbete a la báscula, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-126",
+      "en": "How tall are you?",
+      "speaker": "me",
+      "formal": "¿Cuánto mide?",
+      "casual": "¿Cuánto mides?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-127",
+      "en": "Do you smoke?",
+      "speaker": "me",
+      "formal": "¿Fuma?",
+      "casual": "¿Fumas?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-128",
+      "en": "Do you drink alcohol?",
+      "speaker": "me",
+      "formal": "¿Toma alcohol?",
+      "casual": "¿Tomas alcohol?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-129",
+      "en": "Do you use drugs?",
+      "speaker": "me",
+      "formal": "¿Usa drogas?",
+      "casual": "¿Usas drogas?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-130",
+      "en": "Do you feel safe at home?",
+      "speaker": "me",
+      "formal": "¿Se siente seguro en casa?",
+      "casual": "¿Te sientes seguro en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-131",
+      "en": "Do you have a living will?",
+      "speaker": "me",
+      "formal": "¿Tiene un testamento en vida?",
+      "casual": "¿Tienes un testamento en vida?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-132",
+      "en": "Who can we call in an emergency?",
+      "speaker": "me",
+      "text": "¿A quién podemos llamar en caso de emergencia?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-133",
+      "en": "What is their phone number?",
+      "speaker": "me",
+      "text": "¿Cuál es su número de teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-134",
+      "en": "Do you need an interpreter?",
+      "speaker": "me",
+      "formal": "¿Necesita un intérprete?",
+      "casual": "¿Necesitas un intérprete?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-135",
+      "en": "I'm going to call an interpreter",
+      "speaker": "me",
+      "text": "Voy a llamar a un intérprete",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-136",
+      "en": "Are you dizzy?",
+      "speaker": "me",
+      "formal": "¿Está mareado?",
+      "casual": "¿Estás mareado?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-137",
+      "en": "Are you nauseous?",
+      "speaker": "me",
+      "formal": "¿Tiene náuseas?",
+      "casual": "¿Tienes náuseas?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-138",
+      "en": "Did you vomit?",
+      "speaker": "me",
+      "formal": "¿Vomitó?",
+      "casual": "¿Vomitaste?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-139",
+      "en": "Here is a bag in case you vomit",
+      "speaker": "me",
+      "formal": "Aquí tiene una bolsa por si vomita",
+      "casual": "Aquí tienes una bolsa por si vomitas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-140",
+      "en": "Do you have trouble breathing?",
+      "speaker": "me",
+      "formal": "¿Le cuesta respirar?",
+      "casual": "¿Te cuesta respirar?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-141",
+      "en": "I'm going to give you oxygen",
+      "speaker": "me",
+      "formal": "Le voy a poner oxígeno",
+      "casual": "Te voy a poner oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-142",
+      "en": "Keep the oxygen in your nose",
+      "speaker": "me",
+      "formal": "Mantenga el oxígeno en la nariz",
+      "casual": "Mantén el oxígeno en la nariz",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-143",
+      "en": "Did you sleep well?",
+      "speaker": "me",
+      "formal": "¿Durmió bien?",
+      "casual": "¿Dormiste bien?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-144",
+      "en": "Try to rest",
+      "speaker": "me",
+      "formal": "Trate de descansar",
+      "casual": "Trata de descansar",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-145",
+      "en": "Try to sleep",
+      "speaker": "me",
+      "formal": "Trate de dormir",
+      "casual": "Trata de dormir",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-146",
+      "en": "Do you want the light off?",
+      "speaker": "me",
+      "formal": "¿Quiere que apague la luz?",
+      "casual": "¿Quieres que apague la luz?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-147",
+      "en": "Do you want the TV on?",
+      "speaker": "me",
+      "formal": "¿Quiere que prenda la tele?",
+      "casual": "¿Quieres que prenda la tele?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-148",
+      "en": "Your family is here",
+      "speaker": "me",
+      "formal": "Su familia está aquí",
+      "casual": "Tu familia está aquí",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-149",
+      "en": "Visiting hours are over",
+      "speaker": "me",
+      "text": "Ya terminó la hora de visita",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-150",
+      "en": "I'm going to check on you every hour",
+      "speaker": "me",
+      "formal": "Voy a revisarlo cada hora",
+      "casual": "Voy a revisarte cada hora",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-151",
+      "en": "My shift ends at seven",
+      "speaker": "me",
+      "text": "Mi turno termina a las siete",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-152",
+      "en": "Another nurse will take care of you tonight",
+      "speaker": "me",
+      "formal": "Otra enfermera lo va a cuidar esta noche",
+      "casual": "Otra enfermera te va a cuidar esta noche",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-153",
+      "en": "Your nurse tonight is Maria",
+      "speaker": "me",
+      "formal": "Su enfermera de esta noche es María",
+      "casual": "Tu enfermera de esta noche es María",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-154",
+      "en": "Let me know if you need anything",
+      "speaker": "me",
+      "formal": "Avíseme si necesita algo",
+      "casual": "Avísame si necesitas algo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-155",
+      "en": "I'm sorry for the wait",
+      "speaker": "me",
+      "formal": "Disculpe la espera",
+      "casual": "Disculpa la espera",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-156",
+      "en": "Thank you for your patience",
+      "speaker": "me",
+      "formal": "Gracias por su paciencia",
+      "casual": "Gracias por tu paciencia",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-157",
+      "en": "Everything looks good",
+      "speaker": "me",
+      "text": "Todo se ve bien",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-158",
+      "en": "You are doing well",
+      "speaker": "me",
+      "formal": "Va muy bien",
+      "casual": "Vas muy bien",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-159",
+      "en": "Don't worry, I'm here",
+      "speaker": "me",
+      "formal": "No se preocupe, aquí estoy",
+      "casual": "No te preocupes, aquí estoy",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-160",
+      "en": "I'm going to explain what I'm doing",
+      "speaker": "me",
+      "formal": "Le voy a explicar lo que estoy haciendo",
+      "casual": "Te voy a explicar lo que estoy haciendo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-161",
+      "en": "Is it okay if I touch you here?",
+      "speaker": "me",
+      "formal": "¿Está bien si lo toco aquí?",
+      "casual": "¿Está bien si te toco aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-162",
+      "en": "Tell me if it hurts",
+      "speaker": "me",
+      "formal": "Dígame si le duele",
+      "casual": "Dime si te duele",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-163",
+      "en": "Tell me if you want me to stop",
+      "speaker": "me",
+      "formal": "Dígame si quiere que pare",
+      "casual": "Dime si quieres que pare",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-164",
+      "en": "I'm almost done",
+      "speaker": "me",
+      "text": "Ya casi termino",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-165",
+      "en": "We're done",
+      "speaker": "me",
+      "text": "Ya terminamos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-166",
+      "en": "I'm going to put a catheter in",
+      "speaker": "me",
+      "formal": "Le voy a poner una sonda",
+      "casual": "Te voy a poner una sonda",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-167",
+      "en": "The catheter drains your urine",
+      "speaker": "me",
+      "text": "La sonda saca la orina",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-168",
+      "en": "I'm going to take out the catheter",
+      "speaker": "me",
+      "formal": "Le voy a quitar la sonda",
+      "casual": "Te voy a quitar la sonda",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-169",
+      "en": "I'm going to take out the IV",
+      "speaker": "me",
+      "formal": "Le voy a quitar el suero",
+      "casual": "Te voy a quitar el suero",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-170",
+      "en": "Your swelling is going down",
+      "speaker": "me",
+      "text": "La hinchazón está bajando",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-171",
+      "en": "Elevate your leg",
+      "speaker": "me",
+      "formal": "Suba la pierna",
+      "casual": "Sube la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-172",
+      "en": "I'm going to put on compression stockings",
+      "speaker": "me",
+      "formal": "Le voy a poner medias de compresión",
+      "casual": "Te voy a poner medias de compresión",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-173",
+      "en": "Move your feet often",
+      "speaker": "me",
+      "formal": "Mueva los pies seguido",
+      "casual": "Mueve los pies seguido",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-174",
+      "en": "Use this to breathe deeply",
+      "speaker": "me",
+      "formal": "Use esto para respirar profundo",
+      "casual": "Usa esto para respirar profundo",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-175",
+      "en": "Do this ten times an hour",
+      "speaker": "me",
+      "formal": "Haga esto diez veces por hora",
+      "casual": "Haz esto diez veces por hora",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-176",
+      "en": "I'm going to check your feet",
+      "speaker": "me",
+      "formal": "Voy a revisar sus pies",
+      "casual": "Voy a revisar tus pies",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-177",
+      "en": "Can you feel this?",
+      "speaker": "me",
+      "formal": "¿Siente esto?",
+      "casual": "¿Sientes esto?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-178",
+      "en": "Wiggle your toes",
+      "speaker": "me",
+      "formal": "Mueva los dedos de los pies",
+      "casual": "Mueve los dedos de los pies",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-179",
+      "en": "Squeeze both my hands",
+      "speaker": "me",
+      "formal": "Apriete mis dos manos",
+      "casual": "Aprieta mis dos manos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-180",
+      "en": "Smile, please",
+      "speaker": "me",
+      "formal": "Sonría, por favor",
+      "casual": "Sonríe, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-181",
+      "en": "Do you know where you are?",
+      "speaker": "me",
+      "formal": "¿Sabe dónde está?",
+      "casual": "¿Sabes dónde estás?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-182",
+      "en": "What day is it today?",
+      "speaker": "me",
+      "text": "¿Qué día es hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-183",
+      "en": "Who is the president?",
+      "speaker": "me",
+      "text": "¿Quién es el presidente?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-184",
+      "en": "Are you confused?",
+      "speaker": "me",
+      "formal": "¿Se siente confundido?",
+      "casual": "¿Te sientes confundido?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-185",
+      "en": "Are you anxious?",
+      "speaker": "me",
+      "formal": "¿Se siente nervioso?",
+      "casual": "¿Te sientes nervioso?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-186",
+      "en": "Are you sad?",
+      "speaker": "me",
+      "formal": "¿Se siente triste?",
+      "casual": "¿Te sientes triste?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-187",
+      "en": "Do you want to talk to someone?",
+      "speaker": "me",
+      "formal": "¿Quiere hablar con alguien?",
+      "casual": "¿Quieres hablar con alguien?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-188",
+      "en": "Do you want a chaplain?",
+      "speaker": "me",
+      "formal": "¿Quiere ver al capellán?",
+      "casual": "¿Quieres ver al capellán?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-189",
+      "en": "Your meal is here",
+      "speaker": "me",
+      "formal": "Aquí está su comida",
+      "casual": "Aquí está tu comida",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-190",
+      "en": "Can you feed yourself?",
+      "speaker": "me",
+      "formal": "¿Puede comer solo?",
+      "casual": "¿Puedes comer solo?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-191",
+      "en": "I'll help you eat",
+      "speaker": "me",
+      "formal": "Le ayudo a comer",
+      "casual": "Te ayudo a comer",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-192",
+      "en": "Sit up to eat",
+      "speaker": "me",
+      "formal": "Siéntese para comer",
+      "casual": "Siéntate para comer",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-193",
+      "en": "You are on a special diet",
+      "speaker": "me",
+      "formal": "Está en una dieta especial",
+      "casual": "Estás en una dieta especial",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-194",
+      "en": "Low-salt diet",
+      "speaker": "me",
+      "text": "Dieta baja en sal",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-195",
+      "en": "Diabetic diet",
+      "speaker": "me",
+      "text": "Dieta para diabéticos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-196",
+      "en": "Liquid diet",
+      "speaker": "me",
+      "text": "Dieta de líquidos",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-197",
+      "en": "Please eat a little more",
+      "speaker": "me",
+      "formal": "Por favor, coma un poco más",
+      "casual": "Por favor, come un poco más",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-198",
+      "en": "Drink more water",
+      "speaker": "me",
+      "formal": "Tome más agua",
+      "casual": "Toma más agua",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-199",
+      "en": "I need to measure what you drink",
+      "speaker": "me",
+      "formal": "Necesito medir lo que toma",
+      "casual": "Necesito medir lo que tomas",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-200",
+      "en": "I need to measure your urine",
+      "speaker": "me",
+      "formal": "Necesito medir su orina",
+      "casual": "Necesito medir tu orina",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-201",
+      "en": "I'm going to give you a sponge bath",
+      "speaker": "me",
+      "formal": "Le voy a dar un baño de esponja",
+      "casual": "Te voy a dar un baño de esponja",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-202",
+      "en": "Your gown is open in the back",
+      "speaker": "me",
+      "text": "La bata se abre por detrás",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-203",
+      "en": "I'll get you a clean gown",
+      "speaker": "me",
+      "formal": "Le traigo una bata limpia",
+      "casual": "Te traigo una bata limpia",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-204",
+      "en": "I have pain",
+      "speaker": "patient",
+      "text": "Tengo dolor",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-205",
+      "en": "I need help",
+      "speaker": "patient",
+      "text": "Necesito ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-206",
+      "en": "I need to urinate",
+      "speaker": "patient",
+      "text": "Necesito orinar",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-207",
+      "en": "I can't sleep",
+      "speaker": "patient",
+      "text": "No puedo dormir",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-208",
+      "en": "I'm cold, can I have a blanket?",
+      "speaker": "patient",
+      "formal": "Tengo frío, ¿me da una cobija?",
+      "casual": "Tengo frío, ¿me das una cobija?",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-209",
+      "en": "My IV hurts",
+      "speaker": "patient",
+      "text": "Me duele el suero",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-210",
+      "en": "I feel short of breath",
+      "speaker": "patient",
+      "text": "Me falta el aire",
+      "reviewed": false
+    },
+    {
+      "id": "nursing-211",
+      "en": "I feel like vomiting",
+      "speaker": "patient",
+      "text": "Tengo ganas de vomitar",
+      "reviewed": false
+    }
+  ]
+}

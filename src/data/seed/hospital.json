@@ -1,0 +1,1594 @@
+{
+  "id": "hospital",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "hospital-001",
+      "en": "Welcome to the hospital",
+      "speaker": "me",
+      "text": "Bienvenido al hospital",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-002",
+      "en": "This is your room",
+      "speaker": "me",
+      "formal": "Este es su cuarto",
+      "casual": "Este es tu cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-003",
+      "en": "This is your bed",
+      "speaker": "me",
+      "formal": "Esta es su cama",
+      "casual": "Esta es tu cama",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-004",
+      "en": "The bathroom is here",
+      "speaker": "me",
+      "text": "El baño está aquí",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-005",
+      "en": "Here is the call button",
+      "speaker": "me",
+      "text": "Aquí está el botón para llamar a la enfermera",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-006",
+      "en": "Here is the remote for the TV and bed",
+      "speaker": "me",
+      "text": "Aquí está el control de la tele y de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-007",
+      "en": "Please put on this gown",
+      "speaker": "me",
+      "formal": "Por favor, póngase esta bata",
+      "casual": "Por favor, ponte esta bata",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-008",
+      "en": "Put your clothes in this bag",
+      "speaker": "me",
+      "formal": "Ponga su ropa en esta bolsa",
+      "casual": "Pon tu ropa en esta bolsa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-009",
+      "en": "Do you have any valuables?",
+      "speaker": "me",
+      "formal": "¿Tiene objetos de valor?",
+      "casual": "¿Tienes objetos de valor?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-010",
+      "en": "Your family can keep your things",
+      "speaker": "me",
+      "formal": "Su familia puede guardar sus cosas",
+      "casual": "Tu familia puede guardar tus cosas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-011",
+      "en": "Why are you in the hospital?",
+      "speaker": "me",
+      "formal": "¿Por qué está en el hospital?",
+      "casual": "¿Por qué estás en el hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-012",
+      "en": "You will be here for a few days",
+      "speaker": "me",
+      "formal": "Va a estar aquí unos días",
+      "casual": "Vas a estar aquí unos días",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-013",
+      "en": "We need to watch you overnight",
+      "speaker": "me",
+      "formal": "Tenemos que observarlo esta noche",
+      "casual": "Tenemos que observarte esta noche",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-014",
+      "en": "You are being admitted",
+      "speaker": "me",
+      "formal": "Lo vamos a internar",
+      "casual": "Te vamos a internar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-015",
+      "en": "You are going to another floor",
+      "speaker": "me",
+      "formal": "Lo vamos a cambiar a otro piso",
+      "casual": "Te vamos a cambiar a otro piso",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-016",
+      "en": "You are going to the intensive care unit",
+      "speaker": "me",
+      "formal": "Lo vamos a pasar a terapia intensiva",
+      "casual": "Te vamos a pasar a terapia intensiva",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-017",
+      "en": "We are going to move you to a different room",
+      "speaker": "me",
+      "formal": "Lo vamos a cambiar de cuarto",
+      "casual": "Te vamos a cambiar de cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-018",
+      "en": "Someone will take you in a wheelchair",
+      "speaker": "me",
+      "formal": "Alguien lo va a llevar en silla de ruedas",
+      "casual": "Alguien te va a llevar en silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-019",
+      "en": "We are going to move you to the stretcher",
+      "speaker": "me",
+      "formal": "Lo vamos a pasar a la camilla",
+      "casual": "Te vamos a pasar a la camilla",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-020",
+      "en": "On the count of three",
+      "speaker": "me",
+      "text": "A la cuenta de tres",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-021",
+      "en": "One, two, three",
+      "speaker": "me",
+      "text": "Uno, dos, tres",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-022",
+      "en": "Stay still, please",
+      "speaker": "me",
+      "formal": "Quédese quieto, por favor",
+      "casual": "Quédate quieto, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-023",
+      "en": "Don't move",
+      "speaker": "me",
+      "formal": "No se mueva",
+      "casual": "No te muevas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-024",
+      "en": "You are going for an X-ray",
+      "speaker": "me",
+      "formal": "Lo llevan a sacarle una radiografía",
+      "casual": "Te llevan a sacarte una radiografía",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-025",
+      "en": "You are going for a scan",
+      "speaker": "me",
+      "formal": "Lo llevan a hacerle un estudio",
+      "casual": "Te llevan a hacerte un estudio",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-026",
+      "en": "The test takes about an hour",
+      "speaker": "me",
+      "text": "El examen dura como una hora",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-027",
+      "en": "You will hear loud noises",
+      "speaker": "me",
+      "formal": "Va a escuchar ruidos fuertes",
+      "casual": "Vas a escuchar ruidos fuertes",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-028",
+      "en": "Do you have metal in your body?",
+      "speaker": "me",
+      "formal": "¿Tiene metal en el cuerpo?",
+      "casual": "¿Tienes metal en el cuerpo?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-029",
+      "en": "Do you have a pacemaker?",
+      "speaker": "me",
+      "formal": "¿Tiene marcapasos?",
+      "casual": "¿Tienes marcapasos?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-030",
+      "en": "Remove your jewelry, please",
+      "speaker": "me",
+      "formal": "Quítese las joyas, por favor",
+      "casual": "Quítate las joyas, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-031",
+      "en": "Remove your glasses",
+      "speaker": "me",
+      "formal": "Quítese los lentes",
+      "casual": "Quítate los lentes",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-032",
+      "en": "Remove your dentures",
+      "speaker": "me",
+      "formal": "Quítese la dentadura",
+      "casual": "Quítate la dentadura",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-033",
+      "en": "You will get contrast dye",
+      "speaker": "me",
+      "formal": "Le van a poner un medio de contraste",
+      "casual": "Te van a poner un medio de contraste",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-034",
+      "en": "You may feel warm",
+      "speaker": "me",
+      "formal": "Puede sentir calor",
+      "casual": "Puedes sentir calor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-035",
+      "en": "You are having surgery tomorrow",
+      "speaker": "me",
+      "formal": "Lo van a operar mañana",
+      "casual": "Te van a operar mañana",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-036",
+      "en": "Your surgery is at eight in the morning",
+      "speaker": "me",
+      "formal": "Su operación es a las ocho de la mañana",
+      "casual": "Tu operación es a las ocho de la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-037",
+      "en": "Nothing to eat or drink after midnight",
+      "speaker": "me",
+      "text": "Nada de comer ni beber después de la medianoche",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-038",
+      "en": "Take a shower with this soap",
+      "speaker": "me",
+      "formal": "Báñese con este jabón",
+      "casual": "Báñate con este jabón",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-039",
+      "en": "The surgeon will talk with you",
+      "speaker": "me",
+      "formal": "El cirujano va a hablar con usted",
+      "casual": "El cirujano va a hablar contigo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-040",
+      "en": "The anesthesiologist will talk with you",
+      "speaker": "me",
+      "formal": "El anestesiólogo va a hablar con usted",
+      "casual": "El anestesiólogo va a hablar contigo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-041",
+      "en": "You will be asleep during the surgery",
+      "speaker": "me",
+      "formal": "Va a estar dormido durante la operación",
+      "casual": "Vas a estar dormido durante la operación",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-042",
+      "en": "You won't feel anything",
+      "speaker": "me",
+      "formal": "No va a sentir nada",
+      "casual": "No vas a sentir nada",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-043",
+      "en": "We are going to numb the area",
+      "speaker": "me",
+      "formal": "Le vamos a adormecer el área",
+      "casual": "Te vamos a adormecer el área",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-044",
+      "en": "Sign the consent form",
+      "speaker": "me",
+      "formal": "Firme el permiso",
+      "casual": "Firma el permiso",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-045",
+      "en": "Which side is the surgery on?",
+      "speaker": "me",
+      "text": "¿De qué lado es la operación?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-046",
+      "en": "We are going to mark the spot",
+      "speaker": "me",
+      "text": "Vamos a marcar el lugar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-047",
+      "en": "Your family can wait in the waiting room",
+      "speaker": "me",
+      "formal": "Su familia puede esperar en la sala de espera",
+      "casual": "Tu familia puede esperar en la sala de espera",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-048",
+      "en": "The surgery went well",
+      "speaker": "me",
+      "text": "La operación salió bien",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-049",
+      "en": "You are in the recovery room",
+      "speaker": "me",
+      "formal": "Está en la sala de recuperación",
+      "casual": "Estás en la sala de recuperación",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-050",
+      "en": "Wake up, the surgery is over",
+      "speaker": "me",
+      "formal": "Despierte, ya terminó la operación",
+      "casual": "Despierta, ya terminó la operación",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-051",
+      "en": "You have a tube in your throat",
+      "speaker": "me",
+      "formal": "Tiene un tubo en la garganta",
+      "casual": "Tienes un tubo en la garganta",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-052",
+      "en": "Don't try to talk",
+      "speaker": "me",
+      "formal": "No trate de hablar",
+      "casual": "No trates de hablar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-053",
+      "en": "Nod yes or no",
+      "speaker": "me",
+      "formal": "Diga sí o no con la cabeza",
+      "casual": "Di sí o no con la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-054",
+      "en": "Squeeze my hand if you understand",
+      "speaker": "me",
+      "formal": "Apriete mi mano si me entiende",
+      "casual": "Aprieta mi mano si me entiendes",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-055",
+      "en": "Your throat may be sore",
+      "speaker": "me",
+      "formal": "Le puede doler la garganta",
+      "casual": "Te puede doler la garganta",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-056",
+      "en": "You have a drain",
+      "speaker": "me",
+      "formal": "Tiene un drenaje",
+      "casual": "Tienes un drenaje",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-057",
+      "en": "You have stitches",
+      "speaker": "me",
+      "formal": "Tiene puntos",
+      "casual": "Tienes puntos",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-058",
+      "en": "You have staples",
+      "speaker": "me",
+      "formal": "Tiene grapas",
+      "casual": "Tienes grapas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-059",
+      "en": "Don't get the stitches wet",
+      "speaker": "me",
+      "formal": "No moje los puntos",
+      "casual": "No mojes los puntos",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-060",
+      "en": "Hold a pillow on your stomach when you cough",
+      "speaker": "me",
+      "formal": "Abrace una almohada contra el estómago cuando tosa",
+      "casual": "Abraza una almohada contra el estómago cuando tosas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-061",
+      "en": "You need to get up and walk today",
+      "speaker": "me",
+      "formal": "Tiene que levantarse y caminar hoy",
+      "casual": "Tienes que levantarte y caminar hoy",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-062",
+      "en": "Walking helps you heal faster",
+      "speaker": "me",
+      "formal": "Caminar le ayuda a sanar más rápido",
+      "casual": "Caminar te ayuda a sanar más rápido",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-063",
+      "en": "Physical therapy will see you today",
+      "speaker": "me",
+      "formal": "La terapia física lo va a ver hoy",
+      "casual": "La terapia física te va a ver hoy",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-064",
+      "en": "Occupational therapy will help with daily tasks",
+      "speaker": "me",
+      "formal": "La terapia ocupacional le va a ayudar con las actividades diarias",
+      "casual": "La terapia ocupacional te va a ayudar con las actividades diarias",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-065",
+      "en": "The doctor will see you in the morning",
+      "speaker": "me",
+      "formal": "El doctor lo va a ver en la mañana",
+      "casual": "El doctor te va a ver en la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-066",
+      "en": "The doctor makes rounds at nine",
+      "speaker": "me",
+      "text": "El doctor pasa visita a las nueve",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-067",
+      "en": "We are waiting for your test results",
+      "speaker": "me",
+      "formal": "Estamos esperando los resultados de sus exámenes",
+      "casual": "Estamos esperando los resultados de tus exámenes",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-068",
+      "en": "We need more blood work",
+      "speaker": "me",
+      "text": "Necesitamos más análisis de sangre",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-069",
+      "en": "I need to wake you for your vital signs",
+      "speaker": "me",
+      "formal": "Necesito despertarlo para tomarle los signos vitales",
+      "casual": "Necesito despertarte para tomarte los signos vitales",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-070",
+      "en": "Sorry to wake you",
+      "speaker": "me",
+      "formal": "Perdón por despertarlo",
+      "casual": "Perdón por despertarte",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-071",
+      "en": "Breakfast is at seven",
+      "speaker": "me",
+      "text": "El desayuno es a las siete",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-072",
+      "en": "Lunch is at noon",
+      "speaker": "me",
+      "text": "La comida es al mediodía",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-073",
+      "en": "Dinner is at five",
+      "speaker": "me",
+      "text": "La cena es a las cinco",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-074",
+      "en": "You can order food by phone",
+      "speaker": "me",
+      "formal": "Puede pedir comida por teléfono",
+      "casual": "Puedes pedir comida por teléfono",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-075",
+      "en": "You are on a clear liquid diet",
+      "speaker": "me",
+      "formal": "Está en dieta de líquidos claros",
+      "casual": "Estás en dieta de líquidos claros",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-076",
+      "en": "You can eat regular food now",
+      "speaker": "me",
+      "formal": "Ya puede comer normal",
+      "casual": "Ya puedes comer normal",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-077",
+      "en": "Visiting hours are from nine to eight",
+      "speaker": "me",
+      "text": "La hora de visita es de nueve a ocho",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-078",
+      "en": "Only two visitors at a time",
+      "speaker": "me",
+      "text": "Solo dos visitas a la vez",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-079",
+      "en": "Children under twelve can't visit",
+      "speaker": "me",
+      "text": "Los niños menores de doce años no pueden visitar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-080",
+      "en": "One person can stay the night",
+      "speaker": "me",
+      "text": "Una persona se puede quedar en la noche",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-081",
+      "en": "The cafeteria is on the first floor",
+      "speaker": "me",
+      "text": "La cafetería está en el primer piso",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-082",
+      "en": "The chapel is on the second floor",
+      "speaker": "me",
+      "text": "La capilla está en el segundo piso",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-083",
+      "en": "Parking is free",
+      "speaker": "me",
+      "text": "El estacionamiento es gratis",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-084",
+      "en": "The social worker will help you",
+      "speaker": "me",
+      "formal": "La trabajadora social le va a ayudar",
+      "casual": "La trabajadora social te va a ayudar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-085",
+      "en": "The case manager will plan your discharge",
+      "speaker": "me",
+      "formal": "La coordinadora va a planear su salida",
+      "casual": "La coordinadora va a planear tu salida",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-086",
+      "en": "Who will help you at home?",
+      "speaker": "me",
+      "formal": "¿Quién le va a ayudar en casa?",
+      "casual": "¿Quién te va a ayudar en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-087",
+      "en": "Do you have stairs at home?",
+      "speaker": "me",
+      "formal": "¿Tiene escaleras en su casa?",
+      "casual": "¿Tienes escaleras en tu casa?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-088",
+      "en": "Do you live alone?",
+      "speaker": "me",
+      "formal": "¿Vive solo?",
+      "casual": "¿Vives solo?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-089",
+      "en": "You need help at home",
+      "speaker": "me",
+      "formal": "Necesita ayuda en casa",
+      "casual": "Necesitas ayuda en casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-090",
+      "en": "A nurse will visit you at home",
+      "speaker": "me",
+      "formal": "Una enfermera lo va a visitar en casa",
+      "casual": "Una enfermera te va a visitar en casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-091",
+      "en": "A therapist will come to your home",
+      "speaker": "me",
+      "formal": "Un terapeuta va a ir a su casa",
+      "casual": "Un terapeuta va a ir a tu casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-092",
+      "en": "You will go to a rehab center",
+      "speaker": "me",
+      "formal": "Va a ir a un centro de rehabilitación",
+      "casual": "Vas a ir a un centro de rehabilitación",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-093",
+      "en": "You will go to a nursing home for a while",
+      "speaker": "me",
+      "formal": "Va a ir a un asilo por un tiempo",
+      "casual": "Vas a ir a un asilo por un tiempo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-094",
+      "en": "You need a walker at home",
+      "speaker": "me",
+      "formal": "Necesita andadera en casa",
+      "casual": "Necesitas andadera en casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-095",
+      "en": "You need a shower chair",
+      "speaker": "me",
+      "formal": "Necesita una silla para la regadera",
+      "casual": "Necesitas una silla para la regadera",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-096",
+      "en": "You need a hospital bed at home",
+      "speaker": "me",
+      "formal": "Necesita una cama de hospital en casa",
+      "casual": "Necesitas una cama de hospital en casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-097",
+      "en": "You need oxygen at home",
+      "speaker": "me",
+      "formal": "Necesita oxígeno en casa",
+      "casual": "Necesitas oxígeno en casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-098",
+      "en": "The equipment will be delivered",
+      "speaker": "me",
+      "formal": "Le van a llevar el equipo",
+      "casual": "Te van a llevar el equipo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-099",
+      "en": "You can go home today",
+      "speaker": "me",
+      "formal": "Hoy se puede ir a su casa",
+      "casual": "Hoy te puedes ir a tu casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-100",
+      "en": "You can go home tomorrow",
+      "speaker": "me",
+      "formal": "Mañana se puede ir a su casa",
+      "casual": "Mañana te puedes ir a tu casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-101",
+      "en": "You are not ready to go home yet",
+      "speaker": "me",
+      "formal": "Todavía no está listo para irse a casa",
+      "casual": "Todavía no estás listo para irte a casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-102",
+      "en": "Someone needs to drive you home",
+      "speaker": "me",
+      "formal": "Alguien lo tiene que llevar a casa",
+      "casual": "Alguien te tiene que llevar a casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-103",
+      "en": "Who is picking you up?",
+      "speaker": "me",
+      "formal": "¿Quién lo va a recoger?",
+      "casual": "¿Quién te va a recoger?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-104",
+      "en": "What time will your family come?",
+      "speaker": "me",
+      "formal": "¿A qué hora viene su familia?",
+      "casual": "¿A qué hora viene tu familia?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-105",
+      "en": "These are your discharge papers",
+      "speaker": "me",
+      "formal": "Estos son sus papeles de salida",
+      "casual": "Estos son tus papeles de salida",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-106",
+      "en": "Let's go over your instructions",
+      "speaker": "me",
+      "formal": "Vamos a repasar sus instrucciones",
+      "casual": "Vamos a repasar tus instrucciones",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-107",
+      "en": "These are your new medicines",
+      "speaker": "me",
+      "formal": "Estas son sus medicinas nuevas",
+      "casual": "Estas son tus medicinas nuevas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-108",
+      "en": "Stop taking these medicines",
+      "speaker": "me",
+      "formal": "Deje de tomar estas medicinas",
+      "casual": "Deja de tomar estas medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-109",
+      "en": "Keep taking these medicines",
+      "speaker": "me",
+      "formal": "Siga tomando estas medicinas",
+      "casual": "Sigue tomando estas medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-110",
+      "en": "Pick up your prescriptions today",
+      "speaker": "me",
+      "formal": "Recoja sus recetas hoy",
+      "casual": "Recoge tus recetas hoy",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-111",
+      "en": "Make an appointment with your doctor",
+      "speaker": "me",
+      "formal": "Haga una cita con su doctor",
+      "casual": "Haz una cita con tu doctor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-112",
+      "en": "Your follow-up appointment is next week",
+      "speaker": "me",
+      "formal": "Su cita de seguimiento es la próxima semana",
+      "casual": "Tu cita de seguimiento es la próxima semana",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-113",
+      "en": "See your doctor in one week",
+      "speaker": "me",
+      "formal": "Vea a su doctor en una semana",
+      "casual": "Ve a tu doctor en una semana",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-114",
+      "en": "Don't lift anything heavy",
+      "speaker": "me",
+      "formal": "No levante nada pesado",
+      "casual": "No levantes nada pesado",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-115",
+      "en": "Nothing heavier than ten pounds",
+      "speaker": "me",
+      "text": "Nada que pese más de diez libras",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-116",
+      "en": "Don't drive for two weeks",
+      "speaker": "me",
+      "formal": "No maneje por dos semanas",
+      "casual": "No manejes por dos semanas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-117",
+      "en": "You can shower in two days",
+      "speaker": "me",
+      "formal": "Se puede bañar en dos días",
+      "casual": "Te puedes bañar en dos días",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-118",
+      "en": "Don't take a bath or swim",
+      "speaker": "me",
+      "formal": "No se meta a la tina ni a nadar",
+      "casual": "No te metas a la tina ni a nadar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-119",
+      "en": "Keep the incision clean and dry",
+      "speaker": "me",
+      "formal": "Mantenga la herida limpia y seca",
+      "casual": "Mantén la herida limpia y seca",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-120",
+      "en": "Look at the incision every day",
+      "speaker": "me",
+      "formal": "Revise la herida todos los días",
+      "casual": "Revisa la herida todos los días",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-121",
+      "en": "Call if it gets red or swollen",
+      "speaker": "me",
+      "formal": "Llame si se pone roja o hinchada",
+      "casual": "Llama si se pone roja o hinchada",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-122",
+      "en": "Call if there is pus",
+      "speaker": "me",
+      "formal": "Llame si sale pus",
+      "casual": "Llama si sale pus",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-123",
+      "en": "Call if you have a fever over one hundred and one",
+      "speaker": "me",
+      "formal": "Llame si tiene fiebre de más de ciento uno",
+      "casual": "Llama si tienes fiebre de más de ciento uno",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-124",
+      "en": "Call if the pain gets worse",
+      "speaker": "me",
+      "formal": "Llame si el dolor empeora",
+      "casual": "Llama si el dolor empeora",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-125",
+      "en": "Call 911 if you have chest pain",
+      "speaker": "me",
+      "formal": "Llame al 911 si tiene dolor de pecho",
+      "casual": "Llama al 911 si tienes dolor de pecho",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-126",
+      "en": "Call 911 if you can't breathe",
+      "speaker": "me",
+      "formal": "Llame al 911 si no puede respirar",
+      "casual": "Llama al 911 si no puedes respirar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-127",
+      "en": "Here is the phone number to call",
+      "speaker": "me",
+      "text": "Aquí está el número para llamar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-128",
+      "en": "You can call anytime",
+      "speaker": "me",
+      "formal": "Puede llamar a cualquier hora",
+      "casual": "Puedes llamar a cualquier hora",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-129",
+      "en": "Walk a little more every day",
+      "speaker": "me",
+      "formal": "Camine un poco más cada día",
+      "casual": "Camina un poco más cada día",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-130",
+      "en": "Rest when you are tired",
+      "speaker": "me",
+      "formal": "Descanse cuando esté cansado",
+      "casual": "Descansa cuando estés cansado",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-131",
+      "en": "Do your breathing exercises",
+      "speaker": "me",
+      "formal": "Haga sus ejercicios de respiración",
+      "casual": "Haz tus ejercicios de respiración",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-132",
+      "en": "Weigh yourself every morning",
+      "speaker": "me",
+      "formal": "Pésese todas las mañanas",
+      "casual": "Pésate todas las mañanas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-133",
+      "en": "Call if you gain more than three pounds",
+      "speaker": "me",
+      "formal": "Llame si sube más de tres libras",
+      "casual": "Llama si subes más de tres libras",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-134",
+      "en": "Eat healthy food",
+      "speaker": "me",
+      "formal": "Coma comida saludable",
+      "casual": "Come comida saludable",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-135",
+      "en": "Drink enough water",
+      "speaker": "me",
+      "formal": "Tome suficiente agua",
+      "casual": "Toma suficiente agua",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-136",
+      "en": "Do you have any questions before you go?",
+      "speaker": "me",
+      "formal": "¿Tiene alguna pregunta antes de irse?",
+      "casual": "¿Tienes alguna pregunta antes de irte?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-137",
+      "en": "Do you have everything?",
+      "speaker": "me",
+      "formal": "¿Tiene todas sus cosas?",
+      "casual": "¿Tienes todas tus cosas?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-138",
+      "en": "Don't forget your medicines",
+      "speaker": "me",
+      "formal": "No se le olviden sus medicinas",
+      "casual": "No se te olviden tus medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-139",
+      "en": "Take care of yourself",
+      "speaker": "me",
+      "formal": "Cuídese mucho",
+      "casual": "Cuídate mucho",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-140",
+      "en": "We are going to transfer you to another hospital",
+      "speaker": "me",
+      "formal": "Lo vamos a trasladar a otro hospital",
+      "casual": "Te vamos a trasladar a otro hospital",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-141",
+      "en": "The ambulance will take you",
+      "speaker": "me",
+      "formal": "La ambulancia lo va a llevar",
+      "casual": "La ambulancia te va a llevar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-142",
+      "en": "You are in the emergency room",
+      "speaker": "me",
+      "formal": "Está en la sala de urgencias",
+      "casual": "Estás en la sala de urgencias",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-143",
+      "en": "Please wait to be called",
+      "speaker": "me",
+      "formal": "Por favor, espere a que lo llamen",
+      "casual": "Por favor, espera a que te llamen",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-144",
+      "en": "Fill out this form",
+      "speaker": "me",
+      "formal": "Llene este formulario",
+      "casual": "Llena este formulario",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-145",
+      "en": "Do you have an ID?",
+      "speaker": "me",
+      "formal": "¿Tiene identificación?",
+      "casual": "¿Tienes identificación?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-146",
+      "en": "Do you have your insurance card?",
+      "speaker": "me",
+      "formal": "¿Tiene su tarjeta del seguro?",
+      "casual": "¿Tienes tu tarjeta del seguro?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-147",
+      "en": "What is your address?",
+      "speaker": "me",
+      "formal": "¿Cuál es su dirección?",
+      "casual": "¿Cuál es tu dirección?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-148",
+      "en": "What is your phone number?",
+      "speaker": "me",
+      "formal": "¿Cuál es su número de teléfono?",
+      "casual": "¿Cuál es tu número de teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-149",
+      "en": "Who is your emergency contact?",
+      "speaker": "me",
+      "formal": "¿Quién es su contacto de emergencia?",
+      "casual": "¿Quién es tu contacto de emergencia?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-150",
+      "en": "Who is your regular doctor?",
+      "speaker": "me",
+      "formal": "¿Quién es su doctor de cabecera?",
+      "casual": "¿Quién es tu doctor de cabecera?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-151",
+      "en": "Which pharmacy do you use?",
+      "speaker": "me",
+      "formal": "¿Qué farmacia usa?",
+      "casual": "¿Qué farmacia usas?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-152",
+      "en": "Do you have advance directives?",
+      "speaker": "me",
+      "formal": "¿Tiene instrucciones anticipadas?",
+      "casual": "¿Tienes instrucciones anticipadas?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-153",
+      "en": "If your heart stops, do you want CPR?",
+      "speaker": "me",
+      "formal": "Si su corazón se detiene, ¿quiere que le demos reanimación?",
+      "casual": "Si tu corazón se detiene, ¿quieres que te demos reanimación?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-154",
+      "en": "Who makes decisions for you?",
+      "speaker": "me",
+      "formal": "¿Quién toma las decisiones por usted?",
+      "casual": "¿Quién toma las decisiones por ti?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-155",
+      "en": "Are you in pain right now?",
+      "speaker": "me",
+      "formal": "¿Tiene dolor ahorita?",
+      "casual": "¿Tienes dolor ahorita?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-156",
+      "en": "We will keep you comfortable",
+      "speaker": "me",
+      "formal": "Lo vamos a mantener cómodo",
+      "casual": "Te vamos a mantener cómodo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-157",
+      "en": "You are safe here",
+      "speaker": "me",
+      "formal": "Aquí está seguro",
+      "casual": "Aquí estás seguro",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-158",
+      "en": "Your family has been called",
+      "speaker": "me",
+      "formal": "Ya le avisamos a su familia",
+      "casual": "Ya le avisamos a tu familia",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-159",
+      "en": "Your family is on the way",
+      "speaker": "me",
+      "formal": "Su familia viene en camino",
+      "casual": "Tu familia viene en camino",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-160",
+      "en": "There is a phone in your room",
+      "speaker": "me",
+      "formal": "Hay un teléfono en su cuarto",
+      "casual": "Hay un teléfono en tu cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-161",
+      "en": "The Wi-Fi is free",
+      "speaker": "me",
+      "text": "El wifi es gratis",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-162",
+      "en": "Please keep your voice down",
+      "speaker": "me",
+      "formal": "Por favor, hable más bajo",
+      "casual": "Por favor, habla más bajo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-163",
+      "en": "Other patients are sleeping",
+      "speaker": "me",
+      "text": "Otros pacientes están durmiendo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-164",
+      "en": "You can't smoke in the hospital",
+      "speaker": "me",
+      "text": "No se puede fumar en el hospital",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-165",
+      "en": "You can walk in the hallway",
+      "speaker": "me",
+      "formal": "Puede caminar en el pasillo",
+      "casual": "Puedes caminar en el pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-166",
+      "en": "Please stay on this floor",
+      "speaker": "me",
+      "formal": "Por favor, quédese en este piso",
+      "casual": "Por favor, quédate en este piso",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-167",
+      "en": "Use the walker in the hallway",
+      "speaker": "me",
+      "formal": "Use la andadera en el pasillo",
+      "casual": "Usa la andadera en el pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-168",
+      "en": "Your nurse will be with you shortly",
+      "speaker": "me",
+      "formal": "Su enfermera viene en un momento",
+      "casual": "Tu enfermera viene en un momento",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-169",
+      "en": "We're getting your room ready",
+      "speaker": "me",
+      "formal": "Estamos preparando su cuarto",
+      "casual": "Estamos preparando tu cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-170",
+      "en": "Your bed is ready",
+      "speaker": "me",
+      "formal": "Su cama está lista",
+      "casual": "Tu cama está lista",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-171",
+      "en": "You have a roommate",
+      "speaker": "me",
+      "formal": "Comparte el cuarto con otro paciente",
+      "casual": "Compartes el cuarto con otro paciente",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-172",
+      "en": "This is a private room",
+      "speaker": "me",
+      "text": "Este es un cuarto privado",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-173",
+      "en": "The lab will come to draw blood",
+      "speaker": "me",
+      "formal": "El laboratorio va a venir a sacarle sangre",
+      "casual": "El laboratorio va a venir a sacarte sangre",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-174",
+      "en": "Respiratory therapy will give you a treatment",
+      "speaker": "me",
+      "formal": "Terapia respiratoria le va a dar un tratamiento",
+      "casual": "Terapia respiratoria te va a dar un tratamiento",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-175",
+      "en": "The dietitian will talk with you",
+      "speaker": "me",
+      "formal": "La nutrióloga va a hablar con usted",
+      "casual": "La nutrióloga va a hablar contigo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-176",
+      "en": "The pharmacist will review your medicines",
+      "speaker": "me",
+      "formal": "El farmacéutico va a revisar sus medicinas",
+      "casual": "El farmacéutico va a revisar tus medicinas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-177",
+      "en": "The chaplain can visit you",
+      "speaker": "me",
+      "formal": "El capellán lo puede visitar",
+      "casual": "El capellán te puede visitar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-178",
+      "en": "A volunteer can sit with you",
+      "speaker": "me",
+      "formal": "Un voluntario se puede quedar con usted",
+      "casual": "Un voluntario se puede quedar contigo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-179",
+      "en": "When can I go home?",
+      "speaker": "patient",
+      "text": "¿Cuándo me puedo ir a casa?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-180",
+      "en": "When is my surgery?",
+      "speaker": "patient",
+      "text": "¿Cuándo es mi operación?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-181",
+      "en": "How long will the surgery take?",
+      "speaker": "patient",
+      "text": "¿Cuánto tiempo va a durar la operación?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-182",
+      "en": "Will it hurt?",
+      "speaker": "patient",
+      "text": "¿Me va a doler?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-183",
+      "en": "Can my family stay with me?",
+      "speaker": "patient",
+      "text": "¿Mi familia se puede quedar conmigo?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-184",
+      "en": "I want to see my doctor",
+      "speaker": "patient",
+      "text": "Quiero ver a mi doctor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-185",
+      "en": "I need my medicine for pain",
+      "speaker": "patient",
+      "text": "Necesito mi medicina para el dolor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-186",
+      "en": "I'm scared",
+      "speaker": "patient",
+      "text": "Tengo miedo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-187",
+      "en": "I want to go home",
+      "speaker": "patient",
+      "text": "Quiero ir a mi casa",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-188",
+      "en": "Where are my clothes?",
+      "speaker": "patient",
+      "text": "¿Dónde está mi ropa?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-189",
+      "en": "Who is going to help me at home?",
+      "speaker": "patient",
+      "text": "¿Quién me va a ayudar en casa?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-190",
+      "en": "When can I drive?",
+      "speaker": "patient",
+      "text": "¿Cuándo puedo manejar?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-191",
+      "en": "When can I go back to work?",
+      "speaker": "patient",
+      "text": "¿Cuándo puedo regresar al trabajo?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-192",
+      "en": "Can I take a shower?",
+      "speaker": "patient",
+      "text": "¿Me puedo bañar?",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-193",
+      "en": "I'm going to take you for a walk",
+      "speaker": "me",
+      "formal": "Lo voy a llevar a caminar",
+      "casual": "Te voy a llevar a caminar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-194",
+      "en": "Sit in the chair for lunch",
+      "speaker": "me",
+      "formal": "Siéntese en la silla para comer",
+      "casual": "Siéntate en la silla para comer",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-195",
+      "en": "You need to sit up in the chair three times a day",
+      "speaker": "me",
+      "formal": "Tiene que sentarse en la silla tres veces al día",
+      "casual": "Tienes que sentarte en la silla tres veces al día",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-196",
+      "en": "Your discharge may take a few hours",
+      "speaker": "me",
+      "formal": "Su salida puede tardar unas horas",
+      "casual": "Tu salida puede tardar unas horas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-197",
+      "en": "We are waiting for the doctor's order",
+      "speaker": "me",
+      "text": "Estamos esperando la orden del doctor",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-198",
+      "en": "We are waiting for your ride",
+      "speaker": "me",
+      "formal": "Estamos esperando a quien lo va a llevar",
+      "casual": "Estamos esperando a quien te va a llevar",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-199",
+      "en": "The bill will come in the mail",
+      "speaker": "me",
+      "formal": "La cuenta le va a llegar por correo",
+      "casual": "La cuenta te va a llegar por correo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-200",
+      "en": "You can ask for financial help",
+      "speaker": "me",
+      "formal": "Puede pedir ayuda económica",
+      "casual": "Puedes pedir ayuda económica",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-201",
+      "en": "Please wear your bracelet at all times",
+      "speaker": "me",
+      "formal": "Por favor, use su pulsera todo el tiempo",
+      "casual": "Por favor, usa tu pulsera todo el tiempo",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-202",
+      "en": "The alarm will sound if you get up",
+      "speaker": "me",
+      "formal": "La alarma va a sonar si se levanta",
+      "casual": "La alarma va a sonar si te levantas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-203",
+      "en": "We need to check you every two hours",
+      "speaker": "me",
+      "formal": "Tenemos que revisarlo cada dos horas",
+      "casual": "Tenemos que revisarte cada dos horas",
+      "reviewed": false
+    },
+    {
+      "id": "hospital-204",
+      "en": "Your doctor ordered bed rest",
+      "speaker": "me",
+      "formal": "Su doctor ordenó reposo en cama",
+      "casual": "Tu doctor ordenó reposo en cama",
+      "reviewed": false
+    }
+  ]
+}

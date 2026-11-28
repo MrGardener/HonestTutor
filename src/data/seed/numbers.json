@@ -1,0 +1,1518 @@
+{
+  "id": "numbers",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "numbers-001",
+      "en": "zero (0)",
+      "speaker": "any",
+      "text": "cero",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-002",
+      "en": "one (1)",
+      "speaker": "any",
+      "text": "uno",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-003",
+      "en": "two (2)",
+      "speaker": "any",
+      "text": "dos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-004",
+      "en": "three (3)",
+      "speaker": "any",
+      "text": "tres",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-005",
+      "en": "four (4)",
+      "speaker": "any",
+      "text": "cuatro",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-006",
+      "en": "five (5)",
+      "speaker": "any",
+      "text": "cinco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-007",
+      "en": "six (6)",
+      "speaker": "any",
+      "text": "seis",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-008",
+      "en": "seven (7)",
+      "speaker": "any",
+      "text": "siete",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-009",
+      "en": "eight (8)",
+      "speaker": "any",
+      "text": "ocho",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-010",
+      "en": "nine (9)",
+      "speaker": "any",
+      "text": "nueve",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-011",
+      "en": "ten (10)",
+      "speaker": "any",
+      "text": "diez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-012",
+      "en": "eleven (11)",
+      "speaker": "any",
+      "text": "once",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-013",
+      "en": "twelve (12)",
+      "speaker": "any",
+      "text": "doce",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-014",
+      "en": "thirteen (13)",
+      "speaker": "any",
+      "text": "trece",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-015",
+      "en": "fourteen (14)",
+      "speaker": "any",
+      "text": "catorce",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-016",
+      "en": "fifteen (15)",
+      "speaker": "any",
+      "text": "quince",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-017",
+      "en": "sixteen (16)",
+      "speaker": "any",
+      "text": "dieciséis",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-018",
+      "en": "seventeen (17)",
+      "speaker": "any",
+      "text": "diecisiete",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-019",
+      "en": "eighteen (18)",
+      "speaker": "any",
+      "text": "dieciocho",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-020",
+      "en": "nineteen (19)",
+      "speaker": "any",
+      "text": "diecinueve",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-021",
+      "en": "twenty (20)",
+      "speaker": "any",
+      "text": "veinte",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-022",
+      "en": "twenty-one (21)",
+      "speaker": "any",
+      "text": "veintiuno",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-023",
+      "en": "twenty-two (22)",
+      "speaker": "any",
+      "text": "veintidós",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-024",
+      "en": "twenty-three (23)",
+      "speaker": "any",
+      "text": "veintitrés",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-025",
+      "en": "twenty-four (24)",
+      "speaker": "any",
+      "text": "veinticuatro",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-026",
+      "en": "twenty-five (25)",
+      "speaker": "any",
+      "text": "veinticinco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-027",
+      "en": "twenty-six (26)",
+      "speaker": "any",
+      "text": "veintiséis",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-028",
+      "en": "twenty-seven (27)",
+      "speaker": "any",
+      "text": "veintisiete",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-029",
+      "en": "twenty-eight (28)",
+      "speaker": "any",
+      "text": "veintiocho",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-030",
+      "en": "twenty-nine (29)",
+      "speaker": "any",
+      "text": "veintinueve",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-031",
+      "en": "thirty (30)",
+      "speaker": "any",
+      "text": "treinta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-032",
+      "en": "forty (40)",
+      "speaker": "any",
+      "text": "cuarenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-033",
+      "en": "fifty (50)",
+      "speaker": "any",
+      "text": "cincuenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-034",
+      "en": "sixty (60)",
+      "speaker": "any",
+      "text": "sesenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-035",
+      "en": "seventy (70)",
+      "speaker": "any",
+      "text": "setenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-036",
+      "en": "eighty (80)",
+      "speaker": "any",
+      "text": "ochenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-037",
+      "en": "ninety (90)",
+      "speaker": "any",
+      "text": "noventa",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-038",
+      "en": "one hundred (100)",
+      "speaker": "any",
+      "text": "cien",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-039",
+      "en": "one hundred and one (101)",
+      "speaker": "any",
+      "text": "ciento uno",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-040",
+      "en": "two hundred (200)",
+      "speaker": "any",
+      "text": "doscientos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-041",
+      "en": "three hundred (300)",
+      "speaker": "any",
+      "text": "trescientos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-042",
+      "en": "five hundred (500)",
+      "speaker": "any",
+      "text": "quinientos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-043",
+      "en": "one thousand (1000)",
+      "speaker": "any",
+      "text": "mil",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-044",
+      "en": "thirty-five (35)",
+      "speaker": "any",
+      "text": "treinta y cinco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-045",
+      "en": "forty-five (45)",
+      "speaker": "any",
+      "text": "cuarenta y cinco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-046",
+      "en": "ninety-eight point six (98.6)",
+      "speaker": "any",
+      "text": "noventa y ocho punto seis",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-047",
+      "en": "first",
+      "speaker": "any",
+      "text": "primero",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-048",
+      "en": "second",
+      "speaker": "any",
+      "text": "segundo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-049",
+      "en": "third",
+      "speaker": "any",
+      "text": "tercero",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-050",
+      "en": "half",
+      "speaker": "any",
+      "text": "la mitad",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-051",
+      "en": "a quarter",
+      "speaker": "any",
+      "text": "un cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-052",
+      "en": "a pair",
+      "speaker": "any",
+      "text": "un par",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-053",
+      "en": "How many?",
+      "speaker": "any",
+      "text": "¿Cuántos?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-054",
+      "en": "How much?",
+      "speaker": "any",
+      "text": "¿Cuánto?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-055",
+      "en": "More",
+      "speaker": "any",
+      "text": "Más",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-056",
+      "en": "Less",
+      "speaker": "any",
+      "text": "Menos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-057",
+      "en": "A little",
+      "speaker": "any",
+      "text": "Un poco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-058",
+      "en": "A lot",
+      "speaker": "any",
+      "text": "Mucho",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-059",
+      "en": "None",
+      "speaker": "any",
+      "text": "Nada",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-060",
+      "en": "Again",
+      "speaker": "any",
+      "text": "Otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-061",
+      "en": "On a scale of zero to ten",
+      "speaker": "any",
+      "text": "Del cero al diez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-062",
+      "en": "Zero is no pain",
+      "speaker": "any",
+      "text": "Cero es sin dolor",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-063",
+      "en": "Ten is the worst pain",
+      "speaker": "any",
+      "text": "Diez es el peor dolor",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-064",
+      "en": "Show me with your fingers",
+      "speaker": "any",
+      "formal": "Enséñeme con los dedos",
+      "casual": "Enséñame con los dedos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-065",
+      "en": "Monday",
+      "speaker": "any",
+      "text": "lunes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-066",
+      "en": "Tuesday",
+      "speaker": "any",
+      "text": "martes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-067",
+      "en": "Wednesday",
+      "speaker": "any",
+      "text": "miércoles",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-068",
+      "en": "Thursday",
+      "speaker": "any",
+      "text": "jueves",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-069",
+      "en": "Friday",
+      "speaker": "any",
+      "text": "viernes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-070",
+      "en": "Saturday",
+      "speaker": "any",
+      "text": "sábado",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-071",
+      "en": "Sunday",
+      "speaker": "any",
+      "text": "domingo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-072",
+      "en": "today",
+      "speaker": "any",
+      "text": "hoy",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-073",
+      "en": "tomorrow",
+      "speaker": "any",
+      "text": "mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-074",
+      "en": "yesterday",
+      "speaker": "any",
+      "text": "ayer",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-075",
+      "en": "the day after tomorrow",
+      "speaker": "any",
+      "text": "pasado mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-076",
+      "en": "the day before yesterday",
+      "speaker": "any",
+      "text": "anteayer",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-077",
+      "en": "this week",
+      "speaker": "any",
+      "text": "esta semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-078",
+      "en": "next week",
+      "speaker": "any",
+      "text": "la próxima semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-079",
+      "en": "last week",
+      "speaker": "any",
+      "text": "la semana pasada",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-080",
+      "en": "this month",
+      "speaker": "any",
+      "text": "este mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-081",
+      "en": "next month",
+      "speaker": "any",
+      "text": "el próximo mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-082",
+      "en": "last month",
+      "speaker": "any",
+      "text": "el mes pasado",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-083",
+      "en": "this year",
+      "speaker": "any",
+      "text": "este año",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-084",
+      "en": "every day",
+      "speaker": "any",
+      "text": "todos los días",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-085",
+      "en": "every week",
+      "speaker": "any",
+      "text": "cada semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-086",
+      "en": "every month",
+      "speaker": "any",
+      "text": "cada mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-087",
+      "en": "day",
+      "speaker": "any",
+      "text": "el día",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-088",
+      "en": "week",
+      "speaker": "any",
+      "text": "la semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-089",
+      "en": "month",
+      "speaker": "any",
+      "text": "el mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-090",
+      "en": "year",
+      "speaker": "any",
+      "text": "el año",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-091",
+      "en": "hour",
+      "speaker": "any",
+      "text": "la hora",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-092",
+      "en": "minute",
+      "speaker": "any",
+      "text": "el minuto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-093",
+      "en": "second (time)",
+      "speaker": "any",
+      "text": "el segundo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-094",
+      "en": "January",
+      "speaker": "any",
+      "text": "enero",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-095",
+      "en": "February",
+      "speaker": "any",
+      "text": "febrero",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-096",
+      "en": "March",
+      "speaker": "any",
+      "text": "marzo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-097",
+      "en": "April",
+      "speaker": "any",
+      "text": "abril",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-098",
+      "en": "May",
+      "speaker": "any",
+      "text": "mayo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-099",
+      "en": "June",
+      "speaker": "any",
+      "text": "junio",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-100",
+      "en": "July",
+      "speaker": "any",
+      "text": "julio",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-101",
+      "en": "August",
+      "speaker": "any",
+      "text": "agosto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-102",
+      "en": "September",
+      "speaker": "any",
+      "text": "septiembre",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-103",
+      "en": "October",
+      "speaker": "any",
+      "text": "octubre",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-104",
+      "en": "November",
+      "speaker": "any",
+      "text": "noviembre",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-105",
+      "en": "December",
+      "speaker": "any",
+      "text": "diciembre",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-106",
+      "en": "spring",
+      "speaker": "any",
+      "text": "la primavera",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-107",
+      "en": "summer",
+      "speaker": "any",
+      "text": "el verano",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-108",
+      "en": "fall",
+      "speaker": "any",
+      "text": "el otoño",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-109",
+      "en": "winter",
+      "speaker": "any",
+      "text": "el invierno",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-110",
+      "en": "What day is today?",
+      "speaker": "any",
+      "text": "¿Qué día es hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-111",
+      "en": "Today is Monday",
+      "speaker": "any",
+      "text": "Hoy es lunes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-112",
+      "en": "What is the date today?",
+      "speaker": "any",
+      "text": "¿Qué fecha es hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-113",
+      "en": "Today is March fifth",
+      "speaker": "any",
+      "text": "Hoy es cinco de marzo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-114",
+      "en": "What year is it?",
+      "speaker": "any",
+      "text": "¿En qué año estamos?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-115",
+      "en": "What time is it?",
+      "speaker": "any",
+      "text": "¿Qué hora es?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-116",
+      "en": "It's one o'clock",
+      "speaker": "any",
+      "text": "Es la una",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-117",
+      "en": "It's two o'clock",
+      "speaker": "any",
+      "text": "Son las dos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-118",
+      "en": "It's three thirty",
+      "speaker": "any",
+      "text": "Son las tres y media",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-119",
+      "en": "It's a quarter past four",
+      "speaker": "any",
+      "text": "Son las cuatro y cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-120",
+      "en": "It's a quarter to five",
+      "speaker": "any",
+      "text": "Son las cinco menos cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-121",
+      "en": "It's ten after six",
+      "speaker": "any",
+      "text": "Son las seis y diez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-122",
+      "en": "It's noon",
+      "speaker": "any",
+      "text": "Es mediodía",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-123",
+      "en": "It's midnight",
+      "speaker": "any",
+      "text": "Es medianoche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-124",
+      "en": "in the morning",
+      "speaker": "any",
+      "text": "de la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-125",
+      "en": "in the afternoon",
+      "speaker": "any",
+      "text": "de la tarde",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-126",
+      "en": "at night",
+      "speaker": "any",
+      "text": "de la noche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-127",
+      "en": "At what time?",
+      "speaker": "any",
+      "text": "¿A qué hora?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-128",
+      "en": "At eight in the morning",
+      "speaker": "any",
+      "text": "A las ocho de la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-129",
+      "en": "At nine thirty",
+      "speaker": "any",
+      "text": "A las nueve y media",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-130",
+      "en": "At two in the afternoon",
+      "speaker": "any",
+      "text": "A las dos de la tarde",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-131",
+      "en": "At seven at night",
+      "speaker": "any",
+      "text": "A las siete de la noche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-132",
+      "en": "Your appointment is on Tuesday",
+      "speaker": "any",
+      "formal": "Su cita es el martes",
+      "casual": "Tu cita es el martes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-133",
+      "en": "Your appointment is at ten",
+      "speaker": "any",
+      "formal": "Su cita es a las diez",
+      "casual": "Tu cita es a las diez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-134",
+      "en": "Come back on Friday",
+      "speaker": "any",
+      "formal": "Regrese el viernes",
+      "casual": "Regresa el viernes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-135",
+      "en": "I'll see you next week",
+      "speaker": "any",
+      "formal": "Lo veo la próxima semana",
+      "casual": "Te veo la próxima semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-136",
+      "en": "I'll see you on Monday",
+      "speaker": "any",
+      "formal": "Lo veo el lunes",
+      "casual": "Te veo el lunes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-137",
+      "en": "I come two days a week",
+      "speaker": "any",
+      "text": "Vengo dos días a la semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-138",
+      "en": "We will meet for six weeks",
+      "speaker": "any",
+      "text": "Nos vamos a ver por seis semanas",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-139",
+      "en": "in five minutes",
+      "speaker": "any",
+      "text": "en cinco minutos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-140",
+      "en": "in an hour",
+      "speaker": "any",
+      "text": "en una hora",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-141",
+      "en": "in two hours",
+      "speaker": "any",
+      "text": "en dos horas",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-142",
+      "en": "in a week",
+      "speaker": "any",
+      "text": "en una semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-143",
+      "en": "for a month",
+      "speaker": "any",
+      "text": "por un mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-144",
+      "en": "for three months",
+      "speaker": "any",
+      "text": "por tres meses",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-145",
+      "en": "an hour ago",
+      "speaker": "any",
+      "text": "hace una hora",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-146",
+      "en": "two days ago",
+      "speaker": "any",
+      "text": "hace dos días",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-147",
+      "en": "a week ago",
+      "speaker": "any",
+      "text": "hace una semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-148",
+      "en": "a month ago",
+      "speaker": "any",
+      "text": "hace un mes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-149",
+      "en": "a year ago",
+      "speaker": "any",
+      "text": "hace un año",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-150",
+      "en": "since yesterday",
+      "speaker": "any",
+      "text": "desde ayer",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-151",
+      "en": "since last week",
+      "speaker": "any",
+      "text": "desde la semana pasada",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-152",
+      "en": "since this morning",
+      "speaker": "any",
+      "text": "desde esta mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-153",
+      "en": "since last night",
+      "speaker": "any",
+      "text": "desde anoche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-154",
+      "en": "early",
+      "speaker": "any",
+      "text": "temprano",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-155",
+      "en": "late",
+      "speaker": "any",
+      "text": "tarde",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-156",
+      "en": "now",
+      "speaker": "any",
+      "text": "ahora",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-157",
+      "en": "right now",
+      "speaker": "any",
+      "text": "ahorita",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-158",
+      "en": "later",
+      "speaker": "any",
+      "text": "más tarde",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-159",
+      "en": "soon",
+      "speaker": "any",
+      "text": "pronto",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-160",
+      "en": "before",
+      "speaker": "any",
+      "text": "antes",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-161",
+      "en": "after",
+      "speaker": "any",
+      "text": "después",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-162",
+      "en": "always",
+      "speaker": "any",
+      "text": "siempre",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-163",
+      "en": "never",
+      "speaker": "any",
+      "text": "nunca",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-164",
+      "en": "sometimes",
+      "speaker": "any",
+      "text": "a veces",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-165",
+      "en": "often",
+      "speaker": "any",
+      "text": "seguido",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-166",
+      "en": "once",
+      "speaker": "any",
+      "text": "una vez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-167",
+      "en": "twice",
+      "speaker": "any",
+      "text": "dos veces",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-168",
+      "en": "three times",
+      "speaker": "any",
+      "text": "tres veces",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-169",
+      "en": "How old are you?",
+      "speaker": "any",
+      "formal": "¿Cuántos años tiene?",
+      "casual": "¿Cuántos años tienes?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-170",
+      "en": "I am seventy years old",
+      "speaker": "any",
+      "text": "Tengo setenta años",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-171",
+      "en": "When were you born?",
+      "speaker": "any",
+      "formal": "¿Cuándo nació?",
+      "casual": "¿Cuándo naciste?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-172",
+      "en": "What is your phone number?",
+      "speaker": "any",
+      "formal": "¿Cuál es su número de teléfono?",
+      "casual": "¿Cuál es tu número de teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-173",
+      "en": "Say the numbers slowly",
+      "speaker": "any",
+      "formal": "Diga los números despacio",
+      "casual": "Di los números despacio",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-174",
+      "en": "What is your room number?",
+      "speaker": "any",
+      "formal": "¿Cuál es el número de su cuarto?",
+      "casual": "¿Cuál es el número de tu cuarto?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-175",
+      "en": "Room two hundred and five",
+      "speaker": "any",
+      "text": "Cuarto doscientos cinco",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-176",
+      "en": "How many hours did you sleep?",
+      "speaker": "any",
+      "formal": "¿Cuántas horas durmió?",
+      "casual": "¿Cuántas horas dormiste?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-177",
+      "en": "How many times a day?",
+      "speaker": "any",
+      "text": "¿Cuántas veces al día?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-178",
+      "en": "How many days?",
+      "speaker": "any",
+      "text": "¿Cuántos días?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-179",
+      "en": "How many steps?",
+      "speaker": "any",
+      "text": "¿Cuántos escalones?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-180",
+      "en": "How many pills?",
+      "speaker": "any",
+      "text": "¿Cuántas pastillas?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-181",
+      "en": "How many pounds?",
+      "speaker": "any",
+      "text": "¿Cuántas libras?",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-182",
+      "en": "ten repetitions",
+      "speaker": "any",
+      "text": "diez repeticiones",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-183",
+      "en": "three sets of ten",
+      "speaker": "any",
+      "text": "tres series de diez",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-184",
+      "en": "hold for ten seconds",
+      "speaker": "any",
+      "formal": "sostenga diez segundos",
+      "casual": "sostén diez segundos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-185",
+      "en": "count with me",
+      "speaker": "any",
+      "formal": "cuente conmigo",
+      "casual": "cuenta conmigo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-186",
+      "en": "one more",
+      "speaker": "any",
+      "text": "una más",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-187",
+      "en": "two more",
+      "speaker": "any",
+      "text": "dos más",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-188",
+      "en": "the last one",
+      "speaker": "any",
+      "text": "la última",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-189",
+      "en": "halfway",
+      "speaker": "any",
+      "text": "a la mitad",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-190",
+      "en": "your blood pressure is one twenty over eighty",
+      "speaker": "any",
+      "formal": "su presión es ciento veinte sobre ochenta",
+      "casual": "tu presión es ciento veinte sobre ochenta",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-191",
+      "en": "your temperature is ninety-nine",
+      "speaker": "any",
+      "formal": "su temperatura es noventa y nueve",
+      "casual": "tu temperatura es noventa y nueve",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-192",
+      "en": "your pulse is seventy-two",
+      "speaker": "any",
+      "formal": "su pulso es setenta y dos",
+      "casual": "tu pulso es setenta y dos",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-193",
+      "en": "your oxygen is ninety-five percent",
+      "speaker": "any",
+      "formal": "su oxígeno está en noventa y cinco por ciento",
+      "casual": "tu oxígeno está en noventa y cinco por ciento",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-194",
+      "en": "your blood sugar is one hundred and twenty",
+      "speaker": "any",
+      "formal": "su azúcar está en ciento veinte",
+      "casual": "tu azúcar está en ciento veinte",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-195",
+      "en": "you weigh one hundred and fifty pounds",
+      "speaker": "any",
+      "formal": "pesa ciento cincuenta libras",
+      "casual": "pesas ciento cincuenta libras",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-196",
+      "en": "five feet six inches tall",
+      "speaker": "any",
+      "formal": "mide cinco pies seis pulgadas",
+      "casual": "mides cinco pies seis pulgadas",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-197",
+      "en": "one dollar",
+      "speaker": "any",
+      "text": "un dólar",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-198",
+      "en": "twenty dollars",
+      "speaker": "any",
+      "text": "veinte dólares",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-199",
+      "en": "It costs fifty dollars",
+      "speaker": "any",
+      "text": "Cuesta cincuenta dólares",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-200",
+      "en": "first floor",
+      "speaker": "any",
+      "text": "el primer piso",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-201",
+      "en": "second floor",
+      "speaker": "any",
+      "text": "el segundo piso",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-202",
+      "en": "third floor",
+      "speaker": "any",
+      "text": "el tercer piso",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-203",
+      "en": "the first door on the right",
+      "speaker": "any",
+      "text": "la primera puerta a la derecha",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-204",
+      "en": "the second door on the left",
+      "speaker": "any",
+      "text": "la segunda puerta a la izquierda",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-205",
+      "en": "at the end of the hall",
+      "speaker": "any",
+      "text": "al final del pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-206",
+      "en": "morning",
+      "speaker": "any",
+      "text": "la mañana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-207",
+      "en": "afternoon",
+      "speaker": "any",
+      "text": "la tarde",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-208",
+      "en": "evening",
+      "speaker": "any",
+      "text": "la noche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-209",
+      "en": "daytime",
+      "speaker": "any",
+      "text": "el día",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-210",
+      "en": "nighttime",
+      "speaker": "any",
+      "text": "la noche",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-211",
+      "en": "weekend",
+      "speaker": "any",
+      "text": "el fin de semana",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-212",
+      "en": "holiday",
+      "speaker": "any",
+      "text": "el día festivo",
+      "reviewed": false
+    },
+    {
+      "id": "numbers-213",
+      "en": "birthday",
+      "speaker": "any",
+      "text": "el cumpleaños",
+      "reviewed": false
+    }
+  ]
+}

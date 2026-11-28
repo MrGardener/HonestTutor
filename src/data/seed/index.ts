@@ -9,6 +9,11 @@ import body from './body.json';
 import home from './home.json';
 import smalltalk from './smalltalk.json';
 import worker from './worker.json';
+import nursing from './nursing.json';
+import doctor from './doctor.json';
+import meds from './meds.json';
+import hospital from './hospital.json';
+import numbers from './numbers.json';
 
 /** The Spanish key used for ready-made phrases. */
 export const SEED_LANG = 'es-419';
@@ -33,6 +38,11 @@ const FILES: Record<string, { id: string; phrases: SeedPhrase[] }> = {
   home,
   smalltalk,
   worker,
+  nursing,
+  doctor,
+  meds,
+  hospital,
+  numbers,
 };
 
 const CREATED = '2026-11-27T00:00:00.000Z';

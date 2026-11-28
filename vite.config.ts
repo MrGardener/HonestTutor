@@ -7,6 +7,8 @@ const base = process.env.BASE_PATH ?? '/HonestTutor/';
 
 export default defineConfig({
   base,
+  // Phrase data is large; JSON.parse loads it faster than a JS object literal.
+  json: { stringify: true },
   plugins: [
     preact(),
     VitePWA({

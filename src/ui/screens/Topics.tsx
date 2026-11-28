@@ -36,9 +36,14 @@ export function Topics() {
   return (
     <div class="screen">
       <TopBar title="Topics" />
-      <BigButton variant="primary" block icon="+" onClick={create}>
-        New topic
-      </BigButton>
+      <div class="stack">
+        <BigButton variant="primary" big block icon="🃏" onClick={() => go('/flashcards/all')}>
+          Flashcards: all topics
+        </BigButton>
+        <BigButton block icon="+" onClick={create}>
+          New topic
+        </BigButton>
+      </div>
       <h2>Ready-made</h2>
       <ul class="list">{builtIn.map(tile)}</ul>
       <h2>My topics</h2>

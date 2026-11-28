@@ -1,6 +1,6 @@
 {
   "id": "everyday",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "everyday-22",
@@ -390,6 +390,1118 @@
       "en": "Sorry I'm late",
       "speaker": "any",
       "text": "Perdón por llegar tarde",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-055",
+      "en": "How are you?",
+      "speaker": "any",
+      "formal": "¿Cómo está?",
+      "casual": "¿Cómo estás?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-056",
+      "en": "Very well, thank you",
+      "speaker": "any",
+      "text": "Muy bien, gracias",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-057",
+      "en": "More or less",
+      "speaker": "any",
+      "text": "Más o menos",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-058",
+      "en": "Not very well",
+      "speaker": "any",
+      "text": "No muy bien",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-059",
+      "en": "Good evening",
+      "speaker": "any",
+      "text": "Buenas noches",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-060",
+      "en": "Welcome",
+      "speaker": "any",
+      "text": "Bienvenidos",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-061",
+      "en": "Of course",
+      "speaker": "any",
+      "text": "Por supuesto",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-062",
+      "en": "Sure",
+      "speaker": "any",
+      "text": "Claro",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-063",
+      "en": "Maybe",
+      "speaker": "any",
+      "text": "Tal vez",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-064",
+      "en": "I think so",
+      "speaker": "any",
+      "text": "Creo que sí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-065",
+      "en": "I don't think so",
+      "speaker": "any",
+      "text": "Creo que no",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-066",
+      "en": "It depends",
+      "speaker": "any",
+      "text": "Depende",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-067",
+      "en": "That's fine",
+      "speaker": "any",
+      "text": "Está bien así",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-068",
+      "en": "It doesn't matter",
+      "speaker": "any",
+      "text": "No importa",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-069",
+      "en": "No, thank you",
+      "speaker": "any",
+      "text": "No, gracias",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-070",
+      "en": "Yes, please",
+      "speaker": "any",
+      "text": "Sí, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-071",
+      "en": "With pleasure",
+      "speaker": "any",
+      "text": "Con mucho gusto",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-072",
+      "en": "My pleasure",
+      "speaker": "any",
+      "text": "Es un placer",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-073",
+      "en": "Thank you for everything",
+      "speaker": "any",
+      "text": "Gracias por todo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-074",
+      "en": "Thank you for coming",
+      "speaker": "any",
+      "text": "Gracias por venir",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-075",
+      "en": "Sorry",
+      "speaker": "any",
+      "text": "Perdón",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-076",
+      "en": "Pardon?",
+      "speaker": "any",
+      "text": "¿Perdón?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-077",
+      "en": "What?",
+      "speaker": "any",
+      "text": "¿Qué?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-078",
+      "en": "Who?",
+      "speaker": "any",
+      "text": "¿Quién?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-079",
+      "en": "Where?",
+      "speaker": "any",
+      "text": "¿Dónde?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-080",
+      "en": "When?",
+      "speaker": "any",
+      "text": "¿Cuándo?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-081",
+      "en": "Why?",
+      "speaker": "any",
+      "text": "¿Por qué?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-082",
+      "en": "How?",
+      "speaker": "any",
+      "text": "¿Cómo?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-083",
+      "en": "Which one?",
+      "speaker": "any",
+      "text": "¿Cuál?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-084",
+      "en": "How much?",
+      "speaker": "any",
+      "text": "¿Cuánto?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-085",
+      "en": "How many?",
+      "speaker": "any",
+      "text": "¿Cuántos?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-086",
+      "en": "Because",
+      "speaker": "any",
+      "text": "Porque",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-087",
+      "en": "This one",
+      "speaker": "any",
+      "text": "Este",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-088",
+      "en": "That one",
+      "speaker": "any",
+      "text": "Ese",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-089",
+      "en": "Here",
+      "speaker": "any",
+      "text": "Aquí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-090",
+      "en": "There",
+      "speaker": "any",
+      "text": "Allí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-091",
+      "en": "Over there",
+      "speaker": "any",
+      "text": "Allá",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-092",
+      "en": "Come here, please",
+      "speaker": "any",
+      "formal": "Venga, por favor",
+      "casual": "Ven, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-093",
+      "en": "Wait here",
+      "speaker": "any",
+      "formal": "Espere aquí",
+      "casual": "Espera aquí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-094",
+      "en": "Follow me",
+      "speaker": "any",
+      "formal": "Sígame",
+      "casual": "Sígueme",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-095",
+      "en": "Go ahead",
+      "speaker": "any",
+      "text": "Adelante",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-096",
+      "en": "After you",
+      "speaker": "any",
+      "formal": "Usted primero",
+      "casual": "Tú primero",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-097",
+      "en": "Be careful",
+      "speaker": "any",
+      "formal": "Tenga cuidado",
+      "casual": "Ten cuidado",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-098",
+      "en": "Watch out!",
+      "speaker": "any",
+      "text": "¡Cuidado!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-099",
+      "en": "Help!",
+      "speaker": "any",
+      "text": "¡Ayuda!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-100",
+      "en": "Stop!",
+      "speaker": "any",
+      "text": "¡Alto!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-101",
+      "en": "Hurry up",
+      "speaker": "any",
+      "formal": "Apúrese",
+      "casual": "Apúrate",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-102",
+      "en": "Slow down",
+      "speaker": "any",
+      "text": "Más despacio",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-103",
+      "en": "Calm down",
+      "speaker": "any",
+      "formal": "Cálmese",
+      "casual": "Cálmate",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-104",
+      "en": "Don't worry",
+      "speaker": "any",
+      "formal": "No se preocupe",
+      "casual": "No te preocupes",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-105",
+      "en": "It's okay",
+      "speaker": "any",
+      "text": "Está bien",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-106",
+      "en": "I'm here",
+      "speaker": "any",
+      "text": "Aquí estoy",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-107",
+      "en": "I'm coming",
+      "speaker": "any",
+      "text": "Ya voy",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-108",
+      "en": "I'll be right back",
+      "speaker": "any",
+      "text": "Ahorita vuelvo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-109",
+      "en": "I'm leaving",
+      "speaker": "any",
+      "text": "Ya me voy",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-110",
+      "en": "See you soon",
+      "speaker": "any",
+      "text": "Nos vemos pronto",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-111",
+      "en": "See you next week",
+      "speaker": "any",
+      "text": "Nos vemos la próxima semana",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-112",
+      "en": "Have a good night",
+      "speaker": "any",
+      "formal": "Que pase buena noche",
+      "casual": "Que pases buena noche",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-113",
+      "en": "Sleep well",
+      "speaker": "any",
+      "formal": "Que descanse",
+      "casual": "Que descanses",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-114",
+      "en": "Good morning, did you sleep well?",
+      "speaker": "any",
+      "formal": "Buenos días, ¿durmió bien?",
+      "casual": "Buenos días, ¿dormiste bien?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-115",
+      "en": "What's new?",
+      "speaker": "any",
+      "text": "¿Qué hay de nuevo?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-116",
+      "en": "Nothing much",
+      "speaker": "any",
+      "text": "Nada nuevo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-117",
+      "en": "How is your family?",
+      "speaker": "any",
+      "formal": "¿Cómo está su familia?",
+      "casual": "¿Cómo está tu familia?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-118",
+      "en": "Say hello to your family",
+      "speaker": "any",
+      "formal": "Salude a su familia de mi parte",
+      "casual": "Saluda a tu familia de mi parte",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-119",
+      "en": "What is this?",
+      "speaker": "any",
+      "text": "¿Qué es esto?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-120",
+      "en": "What is that?",
+      "speaker": "any",
+      "text": "¿Qué es eso?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-121",
+      "en": "What do you need?",
+      "speaker": "any",
+      "formal": "¿Qué necesita?",
+      "casual": "¿Qué necesitas?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-122",
+      "en": "What do you want?",
+      "speaker": "any",
+      "formal": "¿Qué quiere?",
+      "casual": "¿Qué quieres?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-123",
+      "en": "Do you want this?",
+      "speaker": "any",
+      "formal": "¿Quiere esto?",
+      "casual": "¿Quieres esto?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-124",
+      "en": "Do you understand?",
+      "speaker": "any",
+      "formal": "¿Entiende?",
+      "casual": "¿Entiendes?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-125",
+      "en": "Do you need help?",
+      "speaker": "any",
+      "formal": "¿Necesita ayuda?",
+      "casual": "¿Necesitas ayuda?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-126",
+      "en": "Can I help you?",
+      "speaker": "any",
+      "formal": "¿Le puedo ayudar?",
+      "casual": "¿Te puedo ayudar?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-127",
+      "en": "How can I help you?",
+      "speaker": "any",
+      "formal": "¿Cómo le puedo ayudar?",
+      "casual": "¿Cómo te puedo ayudar?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-128",
+      "en": "Is everything okay?",
+      "speaker": "any",
+      "text": "¿Todo bien?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-129",
+      "en": "Are you okay?",
+      "speaker": "any",
+      "formal": "¿Está bien?",
+      "casual": "¿Estás bien?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-130",
+      "en": "Are you sure?",
+      "speaker": "any",
+      "formal": "¿Está seguro?",
+      "casual": "¿Estás seguro?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-131",
+      "en": "Are you ready?",
+      "speaker": "any",
+      "formal": "¿Está listo?",
+      "casual": "¿Estás listo?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-132",
+      "en": "I'm ready",
+      "speaker": "any",
+      "text": "Estoy listo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-133",
+      "en": "I'm busy",
+      "speaker": "any",
+      "text": "Estoy ocupado",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-134",
+      "en": "I'm tired",
+      "speaker": "any",
+      "text": "Estoy cansado",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-135",
+      "en": "I'm happy",
+      "speaker": "any",
+      "text": "Estoy contento",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-136",
+      "en": "I'm sorry, I don't understand",
+      "speaker": "any",
+      "text": "Perdón, no entiendo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-137",
+      "en": "I don't speak much Spanish",
+      "speaker": "any",
+      "text": "No hablo mucho español",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-138",
+      "en": "I'm learning",
+      "speaker": "any",
+      "text": "Estoy aprendiendo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-139",
+      "en": "Please be patient with me",
+      "speaker": "any",
+      "formal": "Por favor, tenga paciencia conmigo",
+      "casual": "Por favor, ten paciencia conmigo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-140",
+      "en": "Write it here, please",
+      "speaker": "any",
+      "formal": "Escríbalo aquí, por favor",
+      "casual": "Escríbelo aquí, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-141",
+      "en": "Spell it, please",
+      "speaker": "any",
+      "formal": "Deletréelo, por favor",
+      "casual": "Deletréalo, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-142",
+      "en": "Say it again",
+      "speaker": "any",
+      "formal": "Dígalo otra vez",
+      "casual": "Dilo otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-143",
+      "en": "Louder, please",
+      "speaker": "any",
+      "text": "Más fuerte, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-144",
+      "en": "I can't hear you",
+      "speaker": "any",
+      "formal": "No le escucho",
+      "casual": "No te escucho",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-145",
+      "en": "Listen",
+      "speaker": "any",
+      "formal": "Escuche",
+      "casual": "Escucha",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-146",
+      "en": "Look",
+      "speaker": "any",
+      "formal": "Mire",
+      "casual": "Mira",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-147",
+      "en": "Look at this",
+      "speaker": "any",
+      "formal": "Mire esto",
+      "casual": "Mira esto",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-148",
+      "en": "Open the door, please",
+      "speaker": "any",
+      "formal": "Abra la puerta, por favor",
+      "casual": "Abre la puerta, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-149",
+      "en": "Close the door, please",
+      "speaker": "any",
+      "formal": "Cierre la puerta, por favor",
+      "casual": "Cierra la puerta, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-150",
+      "en": "Turn on the light",
+      "speaker": "any",
+      "formal": "Prenda la luz",
+      "casual": "Prende la luz",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-151",
+      "en": "Turn off the light",
+      "speaker": "any",
+      "formal": "Apague la luz",
+      "casual": "Apaga la luz",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-152",
+      "en": "Sit here",
+      "speaker": "any",
+      "formal": "Siéntese aquí",
+      "casual": "Siéntate aquí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-153",
+      "en": "Stand up",
+      "speaker": "any",
+      "formal": "Levántese",
+      "casual": "Levántate",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-154",
+      "en": "Give me",
+      "speaker": "any",
+      "formal": "Deme",
+      "casual": "Dame",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-155",
+      "en": "Take this",
+      "speaker": "any",
+      "formal": "Tome esto",
+      "casual": "Toma esto",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-156",
+      "en": "Here you go",
+      "speaker": "any",
+      "formal": "Aquí tiene",
+      "casual": "Aquí tienes",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-157",
+      "en": "Let me see",
+      "speaker": "any",
+      "formal": "Déjeme ver",
+      "casual": "Déjame ver",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-158",
+      "en": "Let me help you",
+      "speaker": "any",
+      "formal": "Déjeme ayudarle",
+      "casual": "Déjame ayudarte",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-159",
+      "en": "Let me think",
+      "speaker": "any",
+      "formal": "Déjeme pensar",
+      "casual": "Déjame pensar",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-160",
+      "en": "I forgot",
+      "speaker": "any",
+      "text": "Se me olvidó",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-161",
+      "en": "I remember",
+      "speaker": "any",
+      "text": "Me acuerdo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-162",
+      "en": "I agree",
+      "speaker": "any",
+      "text": "Estoy de acuerdo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-163",
+      "en": "I like it",
+      "speaker": "any",
+      "text": "Me gusta",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-164",
+      "en": "I don't like it",
+      "speaker": "any",
+      "text": "No me gusta",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-165",
+      "en": "I love it",
+      "speaker": "any",
+      "text": "Me encanta",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-166",
+      "en": "It's good",
+      "speaker": "any",
+      "text": "Está bueno",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-167",
+      "en": "It's bad",
+      "speaker": "any",
+      "text": "Está malo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-168",
+      "en": "It's important",
+      "speaker": "any",
+      "text": "Es importante",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-169",
+      "en": "It's easy",
+      "speaker": "any",
+      "text": "Es fácil",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-170",
+      "en": "It's difficult",
+      "speaker": "any",
+      "text": "Es difícil",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-171",
+      "en": "It's ready",
+      "speaker": "any",
+      "text": "Ya está listo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-172",
+      "en": "It's finished",
+      "speaker": "any",
+      "text": "Ya terminó",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-173",
+      "en": "Not yet",
+      "speaker": "any",
+      "text": "Todavía no",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-174",
+      "en": "Already",
+      "speaker": "any",
+      "text": "Ya",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-175",
+      "en": "Right now",
+      "speaker": "any",
+      "text": "Ahorita",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-176",
+      "en": "Later",
+      "speaker": "any",
+      "text": "Más tarde",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-177",
+      "en": "Today",
+      "speaker": "any",
+      "text": "Hoy",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-178",
+      "en": "Tomorrow",
+      "speaker": "any",
+      "text": "Mañana",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-179",
+      "en": "Every day",
+      "speaker": "any",
+      "text": "Todos los días",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-180",
+      "en": "Where do you live?",
+      "speaker": "any",
+      "formal": "¿Dónde vive?",
+      "casual": "¿Dónde vives?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-181",
+      "en": "Where do you work?",
+      "speaker": "any",
+      "formal": "¿Dónde trabaja?",
+      "casual": "¿Dónde trabajas?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-182",
+      "en": "What is your phone number?",
+      "speaker": "any",
+      "formal": "¿Cuál es su número de teléfono?",
+      "casual": "¿Cuál es tu número de teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-183",
+      "en": "My phone number is...",
+      "speaker": "any",
+      "text": "Mi número de teléfono es...",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-184",
+      "en": "Can I call you?",
+      "speaker": "any",
+      "formal": "¿Le puedo llamar?",
+      "casual": "¿Te puedo llamar?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-185",
+      "en": "Call me",
+      "speaker": "any",
+      "formal": "Llámeme",
+      "casual": "Llámame",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-186",
+      "en": "Send me a message",
+      "speaker": "any",
+      "formal": "Mándeme un mensaje",
+      "casual": "Mándame un mensaje",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-187",
+      "en": "I'll call you later",
+      "speaker": "any",
+      "formal": "Le llamo más tarde",
+      "casual": "Te llamo más tarde",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-188",
+      "en": "I'm sorry for your loss",
+      "speaker": "any",
+      "formal": "Lo siento mucho por su pérdida",
+      "casual": "Lo siento mucho por tu pérdida",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-189",
+      "en": "Get well soon",
+      "speaker": "any",
+      "formal": "Que se mejore",
+      "casual": "Que te mejores",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-190",
+      "en": "Merry Christmas and Happy New Year",
+      "speaker": "any",
+      "text": "Feliz Navidad y próspero Año Nuevo",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-191",
+      "en": "Cheers!",
+      "speaker": "any",
+      "text": "¡Salud!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-192",
+      "en": "Thank God",
+      "speaker": "any",
+      "text": "Gracias a Dios",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-193",
+      "en": "God willing",
+      "speaker": "any",
+      "text": "Si Dios quiere",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-194",
+      "en": "What a shame",
+      "speaker": "any",
+      "text": "Qué lástima",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-195",
+      "en": "How nice!",
+      "speaker": "any",
+      "text": "¡Qué bien!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-196",
+      "en": "Wow!",
+      "speaker": "any",
+      "text": "¡Guau!",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-197",
+      "en": "How do you write it?",
+      "speaker": "any",
+      "text": "¿Cómo se escribe?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-198",
+      "en": "How do you pronounce it?",
+      "speaker": "any",
+      "text": "¿Cómo se pronuncia?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-199",
+      "en": "Is this correct?",
+      "speaker": "any",
+      "text": "¿Está bien dicho?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-200",
+      "en": "Can you correct me?",
+      "speaker": "any",
+      "formal": "¿Me puede corregir?",
+      "casual": "¿Me puedes corregir?",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-201",
+      "en": "I'm from the United States",
+      "speaker": "any",
+      "text": "Soy de Estados Unidos",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-202",
+      "en": "I work here",
+      "speaker": "any",
+      "text": "Trabajo aquí",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-203",
+      "en": "I'm a physical therapy assistant",
+      "speaker": "any",
+      "text": "Soy asistente de terapia física",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-204",
+      "en": "I'm a nurse",
+      "speaker": "any",
+      "text": "Soy enfermera",
+      "reviewed": false
+    },
+    {
+      "id": "everyday-205",
+      "en": "I'm here to help you",
+      "speaker": "any",
+      "formal": "Estoy aquí para ayudarle",
+      "casual": "Estoy aquí para ayudarte",
       "reviewed": false
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "worker",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "worker-04",
@@ -379,6 +379,1090 @@
       "speaker": "patient",
       "formal": "Es muy amable",
       "casual": "Eres muy amable",
+      "reviewed": false
+    },
+    {
+      "id": "worker-053",
+      "en": "Excuse me, nurse",
+      "speaker": "patient",
+      "text": "Disculpe, enfermera",
+      "reviewed": false
+    },
+    {
+      "id": "worker-054",
+      "en": "Can you help me?",
+      "speaker": "patient",
+      "formal": "¿Me puede ayudar?",
+      "casual": "¿Me puedes ayudar?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-055",
+      "en": "I don't speak English",
+      "speaker": "patient",
+      "text": "No hablo inglés",
+      "reviewed": false
+    },
+    {
+      "id": "worker-056",
+      "en": "I speak Spanish",
+      "speaker": "patient",
+      "text": "Hablo español",
+      "reviewed": false
+    },
+    {
+      "id": "worker-057",
+      "en": "Please repeat that",
+      "speaker": "patient",
+      "formal": "Por favor, repítalo",
+      "casual": "Por favor, repítelo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-058",
+      "en": "More slowly, please",
+      "speaker": "patient",
+      "text": "Más despacio, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-059",
+      "en": "I didn't understand",
+      "speaker": "patient",
+      "text": "No entendí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-060",
+      "en": "What did you say?",
+      "speaker": "patient",
+      "formal": "¿Qué dijo?",
+      "casual": "¿Qué dijiste?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-061",
+      "en": "Can you show me with your hands?",
+      "speaker": "patient",
+      "formal": "¿Me puede enseñar con las manos?",
+      "casual": "¿Me puedes enseñar con las manos?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-062",
+      "en": "Can my daughter translate?",
+      "speaker": "patient",
+      "text": "¿Mi hija puede traducir?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-063",
+      "en": "Can my son stay with me?",
+      "speaker": "patient",
+      "text": "¿Mi hijo se puede quedar conmigo?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-064",
+      "en": "I want to call my husband",
+      "speaker": "patient",
+      "text": "Quiero llamar a mi esposo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-065",
+      "en": "I want to call my wife",
+      "speaker": "patient",
+      "text": "Quiero llamar a mi esposa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-066",
+      "en": "Please call my daughter",
+      "speaker": "patient",
+      "formal": "Por favor, llame a mi hija",
+      "casual": "Por favor, llama a mi hija",
+      "reviewed": false
+    },
+    {
+      "id": "worker-067",
+      "en": "Here is her phone number",
+      "speaker": "patient",
+      "text": "Aquí está su número de teléfono",
+      "reviewed": false
+    },
+    {
+      "id": "worker-068",
+      "en": "I'm in a lot of pain",
+      "speaker": "patient",
+      "text": "Tengo mucho dolor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-069",
+      "en": "It hurts more now",
+      "speaker": "patient",
+      "text": "Ahora me duele más",
+      "reviewed": false
+    },
+    {
+      "id": "worker-070",
+      "en": "The medicine isn't working",
+      "speaker": "patient",
+      "text": "La medicina no me está haciendo efecto",
+      "reviewed": false
+    },
+    {
+      "id": "worker-071",
+      "en": "Can I have more pain medicine?",
+      "speaker": "patient",
+      "formal": "¿Me puede dar más medicina para el dolor?",
+      "casual": "¿Me puedes dar más medicina para el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-072",
+      "en": "When is my next medicine?",
+      "speaker": "patient",
+      "text": "¿Cuándo me toca la siguiente medicina?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-073",
+      "en": "I already had my pills",
+      "speaker": "patient",
+      "text": "Ya me tomé mis pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-074",
+      "en": "That is not my pill",
+      "speaker": "patient",
+      "text": "Esa no es mi pastilla",
+      "reviewed": false
+    },
+    {
+      "id": "worker-075",
+      "en": "I don't take that medicine",
+      "speaker": "patient",
+      "text": "Yo no tomo esa medicina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-076",
+      "en": "What is this for?",
+      "speaker": "patient",
+      "text": "¿Para qué es esto?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-077",
+      "en": "I'm allergic to that",
+      "speaker": "patient",
+      "text": "Soy alérgico a eso",
+      "reviewed": false
+    },
+    {
+      "id": "worker-078",
+      "en": "I feel sick to my stomach",
+      "speaker": "patient",
+      "text": "Tengo el estómago revuelto",
+      "reviewed": false
+    },
+    {
+      "id": "worker-079",
+      "en": "I'm going to vomit",
+      "speaker": "patient",
+      "text": "Voy a vomitar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-080",
+      "en": "I need a bag",
+      "speaker": "patient",
+      "text": "Necesito una bolsa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-081",
+      "en": "I'm dizzy",
+      "speaker": "patient",
+      "text": "Estoy mareado",
+      "reviewed": false
+    },
+    {
+      "id": "worker-082",
+      "en": "I can't breathe",
+      "speaker": "patient",
+      "text": "No puedo respirar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-083",
+      "en": "My chest hurts",
+      "speaker": "patient",
+      "text": "Me duele el pecho",
+      "reviewed": false
+    },
+    {
+      "id": "worker-084",
+      "en": "I feel my heart racing",
+      "speaker": "patient",
+      "text": "Siento el corazón muy acelerado",
+      "reviewed": false
+    },
+    {
+      "id": "worker-085",
+      "en": "I feel weak",
+      "speaker": "patient",
+      "text": "Me siento débil",
+      "reviewed": false
+    },
+    {
+      "id": "worker-086",
+      "en": "I'm shaking",
+      "speaker": "patient",
+      "text": "Estoy temblando",
+      "reviewed": false
+    },
+    {
+      "id": "worker-087",
+      "en": "I'm sweating",
+      "speaker": "patient",
+      "text": "Estoy sudando",
+      "reviewed": false
+    },
+    {
+      "id": "worker-088",
+      "en": "I have a headache",
+      "speaker": "patient",
+      "text": "Me duele la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "worker-089",
+      "en": "I'm thirsty",
+      "speaker": "patient",
+      "text": "Tengo sed",
+      "reviewed": false
+    },
+    {
+      "id": "worker-090",
+      "en": "I'm hungry",
+      "speaker": "patient",
+      "text": "Tengo hambre",
+      "reviewed": false
+    },
+    {
+      "id": "worker-091",
+      "en": "Can I eat now?",
+      "speaker": "patient",
+      "text": "¿Ya puedo comer?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-092",
+      "en": "Can I drink water?",
+      "speaker": "patient",
+      "text": "¿Puedo tomar agua?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-093",
+      "en": "I can't eat this",
+      "speaker": "patient",
+      "text": "No puedo comer esto",
+      "reviewed": false
+    },
+    {
+      "id": "worker-094",
+      "en": "I'm diabetic",
+      "speaker": "patient",
+      "text": "Soy diabético",
+      "reviewed": false
+    },
+    {
+      "id": "worker-095",
+      "en": "I don't eat pork",
+      "speaker": "patient",
+      "text": "No como puerco",
+      "reviewed": false
+    },
+    {
+      "id": "worker-096",
+      "en": "I need to go to the bathroom now",
+      "speaker": "patient",
+      "text": "Necesito ir al baño ahorita",
+      "reviewed": false
+    },
+    {
+      "id": "worker-097",
+      "en": "I need the bedpan",
+      "speaker": "patient",
+      "text": "Necesito el cómodo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-098",
+      "en": "I had an accident",
+      "speaker": "patient",
+      "text": "Tuve un accidente",
+      "reviewed": false
+    },
+    {
+      "id": "worker-099",
+      "en": "I wet the bed",
+      "speaker": "patient",
+      "text": "Mojé la cama",
+      "reviewed": false
+    },
+    {
+      "id": "worker-100",
+      "en": "Please change the sheets",
+      "speaker": "patient",
+      "formal": "Por favor, cambie las sábanas",
+      "casual": "Por favor, cambia las sábanas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-101",
+      "en": "I need a clean gown",
+      "speaker": "patient",
+      "text": "Necesito una bata limpia",
+      "reviewed": false
+    },
+    {
+      "id": "worker-102",
+      "en": "I want to take a shower",
+      "speaker": "patient",
+      "text": "Me quiero bañar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-103",
+      "en": "I want to brush my teeth",
+      "speaker": "patient",
+      "text": "Me quiero lavar los dientes",
+      "reviewed": false
+    },
+    {
+      "id": "worker-104",
+      "en": "I need my dentures",
+      "speaker": "patient",
+      "text": "Necesito mi dentadura",
+      "reviewed": false
+    },
+    {
+      "id": "worker-105",
+      "en": "I need my cane",
+      "speaker": "patient",
+      "text": "Necesito mi bastón",
+      "reviewed": false
+    },
+    {
+      "id": "worker-106",
+      "en": "I need my walker",
+      "speaker": "patient",
+      "text": "Necesito mi andadera",
+      "reviewed": false
+    },
+    {
+      "id": "worker-107",
+      "en": "I want to get up",
+      "speaker": "patient",
+      "text": "Me quiero levantar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-108",
+      "en": "I want to go back to bed",
+      "speaker": "patient",
+      "text": "Quiero regresar a la cama",
+      "reviewed": false
+    },
+    {
+      "id": "worker-109",
+      "en": "I want to sit in the chair",
+      "speaker": "patient",
+      "text": "Quiero sentarme en la silla",
+      "reviewed": false
+    },
+    {
+      "id": "worker-110",
+      "en": "Help me turn over",
+      "speaker": "patient",
+      "formal": "Ayúdeme a voltearme",
+      "casual": "Ayúdame a voltearme",
+      "reviewed": false
+    },
+    {
+      "id": "worker-111",
+      "en": "My back hurts from lying down",
+      "speaker": "patient",
+      "text": "Me duele la espalda de estar acostado",
+      "reviewed": false
+    },
+    {
+      "id": "worker-112",
+      "en": "I'm uncomfortable",
+      "speaker": "patient",
+      "text": "Estoy incómodo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-113",
+      "en": "Can you fix my pillow?",
+      "speaker": "patient",
+      "formal": "¿Me puede acomodar la almohada?",
+      "casual": "¿Me puedes acomodar la almohada?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-114",
+      "en": "Can you raise my head?",
+      "speaker": "patient",
+      "formal": "¿Me puede subir la cabecera?",
+      "casual": "¿Me puedes subir la cabecera?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-115",
+      "en": "The IV is beeping",
+      "speaker": "patient",
+      "text": "El suero está pitando",
+      "reviewed": false
+    },
+    {
+      "id": "worker-116",
+      "en": "My IV is leaking",
+      "speaker": "patient",
+      "text": "Mi suero está goteando",
+      "reviewed": false
+    },
+    {
+      "id": "worker-117",
+      "en": "My arm is swollen",
+      "speaker": "patient",
+      "text": "Tengo el brazo hinchado",
+      "reviewed": false
+    },
+    {
+      "id": "worker-118",
+      "en": "My bandage is wet",
+      "speaker": "patient",
+      "text": "Mi venda está mojada",
+      "reviewed": false
+    },
+    {
+      "id": "worker-119",
+      "en": "My bandage is bleeding",
+      "speaker": "patient",
+      "text": "Mi venda está sangrando",
+      "reviewed": false
+    },
+    {
+      "id": "worker-120",
+      "en": "The catheter hurts",
+      "speaker": "patient",
+      "text": "Me duele la sonda",
+      "reviewed": false
+    },
+    {
+      "id": "worker-121",
+      "en": "It's too cold in here",
+      "speaker": "patient",
+      "text": "Hace mucho frío aquí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-122",
+      "en": "It's too hot in here",
+      "speaker": "patient",
+      "text": "Hace mucho calor aquí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-123",
+      "en": "It's too loud",
+      "speaker": "patient",
+      "text": "Hay mucho ruido",
+      "reviewed": false
+    },
+    {
+      "id": "worker-124",
+      "en": "Please turn off the TV",
+      "speaker": "patient",
+      "formal": "Por favor, apague la tele",
+      "casual": "Por favor, apaga la tele",
+      "reviewed": false
+    },
+    {
+      "id": "worker-125",
+      "en": "Please turn on the light",
+      "speaker": "patient",
+      "formal": "Por favor, prenda la luz",
+      "casual": "Por favor, prende la luz",
+      "reviewed": false
+    },
+    {
+      "id": "worker-126",
+      "en": "Please open the curtain",
+      "speaker": "patient",
+      "formal": "Por favor, abra la cortina",
+      "casual": "Por favor, abre la cortina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-127",
+      "en": "Please close the curtain",
+      "speaker": "patient",
+      "formal": "Por favor, cierre la cortina",
+      "casual": "Por favor, cierra la cortina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-128",
+      "en": "I can't reach the button",
+      "speaker": "patient",
+      "text": "No alcanzo el botón",
+      "reviewed": false
+    },
+    {
+      "id": "worker-129",
+      "en": "I can't reach my water",
+      "speaker": "patient",
+      "text": "No alcanzo mi agua",
+      "reviewed": false
+    },
+    {
+      "id": "worker-130",
+      "en": "Can you hand me my phone?",
+      "speaker": "patient",
+      "formal": "¿Me pasa mi teléfono?",
+      "casual": "¿Me pasas mi teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-131",
+      "en": "Can you hand me my glasses?",
+      "speaker": "patient",
+      "formal": "¿Me pasa mis lentes?",
+      "casual": "¿Me pasas mis lentes?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-132",
+      "en": "I want to see the doctor",
+      "speaker": "patient",
+      "text": "Quiero ver al doctor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-133",
+      "en": "When will the doctor come? (today)",
+      "speaker": "patient",
+      "text": "¿A qué hora viene el doctor hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-134",
+      "en": "I have a question for the doctor",
+      "speaker": "patient",
+      "text": "Tengo una pregunta para el doctor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-135",
+      "en": "What is wrong with me?",
+      "speaker": "patient",
+      "text": "¿Qué tengo?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-136",
+      "en": "Is it serious?",
+      "speaker": "patient",
+      "text": "¿Es grave?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-137",
+      "en": "Am I going to be okay?",
+      "speaker": "patient",
+      "text": "¿Voy a estar bien?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-138",
+      "en": "How long will I be here?",
+      "speaker": "patient",
+      "text": "¿Cuánto tiempo voy a estar aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-139",
+      "en": "Why do I need this test?",
+      "speaker": "patient",
+      "text": "¿Por qué necesito este examen?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-140",
+      "en": "Will it hurt?",
+      "speaker": "patient",
+      "text": "¿Me va a doler?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-141",
+      "en": "What are you going to do?",
+      "speaker": "patient",
+      "formal": "¿Qué me va a hacer?",
+      "casual": "¿Qué me vas a hacer?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-142",
+      "en": "Please tell me first",
+      "speaker": "patient",
+      "formal": "Por favor, dígame primero",
+      "casual": "Por favor, dime primero",
+      "reviewed": false
+    },
+    {
+      "id": "worker-143",
+      "en": "I don't want that",
+      "speaker": "patient",
+      "text": "No quiero eso",
+      "reviewed": false
+    },
+    {
+      "id": "worker-144",
+      "en": "I need time to think",
+      "speaker": "patient",
+      "text": "Necesito tiempo para pensarlo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-145",
+      "en": "I want to talk to my family first",
+      "speaker": "patient",
+      "text": "Quiero hablar con mi familia primero",
+      "reviewed": false
+    },
+    {
+      "id": "worker-146",
+      "en": "I want a second opinion",
+      "speaker": "patient",
+      "text": "Quiero otra opinión",
+      "reviewed": false
+    },
+    {
+      "id": "worker-147",
+      "en": "I want to see a priest",
+      "speaker": "patient",
+      "text": "Quiero ver a un sacerdote",
+      "reviewed": false
+    },
+    {
+      "id": "worker-148",
+      "en": "I want to pray",
+      "speaker": "patient",
+      "text": "Quiero rezar",
+      "reviewed": false
+    },
+    {
+      "id": "worker-149",
+      "en": "I'm afraid",
+      "speaker": "patient",
+      "text": "Tengo miedo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-150",
+      "en": "I'm worried",
+      "speaker": "patient",
+      "text": "Estoy preocupado",
+      "reviewed": false
+    },
+    {
+      "id": "worker-151",
+      "en": "I'm sad",
+      "speaker": "patient",
+      "text": "Estoy triste",
+      "reviewed": false
+    },
+    {
+      "id": "worker-152",
+      "en": "I feel alone",
+      "speaker": "patient",
+      "text": "Me siento solo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-153",
+      "en": "Please stay with me",
+      "speaker": "patient",
+      "formal": "Por favor, quédese conmigo",
+      "casual": "Por favor, quédate conmigo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-154",
+      "en": "Thank you very much",
+      "speaker": "patient",
+      "text": "Muchas gracias",
+      "reviewed": false
+    },
+    {
+      "id": "worker-155",
+      "en": "You are very good to me",
+      "speaker": "patient",
+      "formal": "Es muy bueno conmigo",
+      "casual": "Eres muy bueno conmigo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-156",
+      "en": "God bless you",
+      "speaker": "patient",
+      "formal": "Que Dios lo bendiga",
+      "casual": "Que Dios te bendiga",
+      "reviewed": false
+    },
+    {
+      "id": "worker-157",
+      "en": "I feel better today",
+      "speaker": "patient",
+      "text": "Hoy me siento mejor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-158",
+      "en": "I slept well",
+      "speaker": "patient",
+      "text": "Dormí bien",
+      "reviewed": false
+    },
+    {
+      "id": "worker-159",
+      "en": "I couldn't sleep",
+      "speaker": "patient",
+      "text": "No pude dormir",
+      "reviewed": false
+    },
+    {
+      "id": "worker-160",
+      "en": "I had a bad dream",
+      "speaker": "patient",
+      "text": "Tuve una pesadilla",
+      "reviewed": false
+    },
+    {
+      "id": "worker-161",
+      "en": "I'm confused",
+      "speaker": "patient",
+      "text": "Estoy confundido",
+      "reviewed": false
+    },
+    {
+      "id": "worker-162",
+      "en": "Where am I?",
+      "speaker": "patient",
+      "text": "¿Dónde estoy?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-163",
+      "en": "What day is it?",
+      "speaker": "patient",
+      "text": "¿Qué día es?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-164",
+      "en": "What time is it?",
+      "speaker": "patient",
+      "text": "¿Qué hora es?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-165",
+      "en": "I live alone",
+      "speaker": "patient",
+      "text": "Vivo solo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-166",
+      "en": "My family helps me",
+      "speaker": "patient",
+      "text": "Mi familia me ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "worker-167",
+      "en": "I have stairs at home",
+      "speaker": "patient",
+      "text": "Tengo escaleras en mi casa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-168",
+      "en": "I have a dog at home",
+      "speaker": "patient",
+      "text": "Tengo un perro en mi casa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-169",
+      "en": "Who will feed my dog?",
+      "speaker": "patient",
+      "text": "¿Quién le va a dar de comer a mi perro?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-170",
+      "en": "I need to call work",
+      "speaker": "patient",
+      "text": "Necesito llamar al trabajo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-171",
+      "en": "I don't have a ride home",
+      "speaker": "patient",
+      "text": "No tengo quién me lleve a casa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-172",
+      "en": "I don't have money",
+      "speaker": "patient",
+      "text": "No tengo dinero",
+      "reviewed": false
+    },
+    {
+      "id": "worker-173",
+      "en": "I don't have papers",
+      "speaker": "patient",
+      "text": "No tengo papeles",
+      "reviewed": false
+    },
+    {
+      "id": "worker-174",
+      "en": "Will this cost a lot?",
+      "speaker": "patient",
+      "text": "¿Esto va a costar mucho?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-175",
+      "en": "Can someone help with the forms?",
+      "speaker": "patient",
+      "text": "¿Alguien me puede ayudar con los formularios?",
+      "reviewed": false
+    },
+    {
+      "id": "worker-176",
+      "en": "I can't read well",
+      "speaker": "patient",
+      "text": "No sé leer bien",
+      "reviewed": false
+    },
+    {
+      "id": "worker-177",
+      "en": "I can't see the words",
+      "speaker": "patient",
+      "text": "No puedo ver las letras",
+      "reviewed": false
+    },
+    {
+      "id": "worker-178",
+      "en": "Please read it to me",
+      "speaker": "patient",
+      "formal": "Por favor, léamelo",
+      "casual": "Por favor, léemelo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-179",
+      "en": "Please write it in Spanish",
+      "speaker": "patient",
+      "formal": "Por favor, escríbalo en español",
+      "casual": "Por favor, escríbelo en español",
+      "reviewed": false
+    },
+    {
+      "id": "worker-180",
+      "en": "I need my reading glasses",
+      "speaker": "patient",
+      "text": "Necesito mis lentes para leer",
+      "reviewed": false
+    },
+    {
+      "id": "worker-181",
+      "en": "I have a pacemaker",
+      "speaker": "patient",
+      "text": "Tengo marcapasos",
+      "reviewed": false
+    },
+    {
+      "id": "worker-182",
+      "en": "I had surgery before",
+      "speaker": "patient",
+      "text": "Ya me han operado antes",
+      "reviewed": false
+    },
+    {
+      "id": "worker-183",
+      "en": "I had a bad reaction to anesthesia",
+      "speaker": "patient",
+      "text": "Tuve una mala reacción a la anestesia",
+      "reviewed": false
+    },
+    {
+      "id": "worker-184",
+      "en": "I'm pregnant",
+      "speaker": "patient",
+      "text": "Estoy embarazada",
+      "reviewed": false
+    },
+    {
+      "id": "worker-185",
+      "en": "I might be pregnant",
+      "speaker": "patient",
+      "text": "Puedo estar embarazada",
+      "reviewed": false
+    },
+    {
+      "id": "worker-186",
+      "en": "My last period was two weeks ago",
+      "speaker": "patient",
+      "text": "Mi última regla fue hace dos semanas",
+      "reviewed": false
+    },
+    {
+      "id": "worker-187",
+      "en": "I take insulin",
+      "speaker": "patient",
+      "text": "Me pongo insulina",
+      "reviewed": false
+    },
+    {
+      "id": "worker-188",
+      "en": "My sugar is low",
+      "speaker": "patient",
+      "text": "Tengo el azúcar baja",
+      "reviewed": false
+    },
+    {
+      "id": "worker-189",
+      "en": "I need something sweet",
+      "speaker": "patient",
+      "text": "Necesito algo dulce",
+      "reviewed": false
+    },
+    {
+      "id": "worker-190",
+      "en": "I use oxygen at home",
+      "speaker": "patient",
+      "text": "Uso oxígeno en casa",
+      "reviewed": false
+    },
+    {
+      "id": "worker-191",
+      "en": "I use a CPAP at night",
+      "speaker": "patient",
+      "text": "Uso una máquina para dormir",
+      "reviewed": false
+    },
+    {
+      "id": "worker-192",
+      "en": "I wear a hearing aid",
+      "speaker": "patient",
+      "text": "Uso aparato para oír",
+      "reviewed": false
+    },
+    {
+      "id": "worker-193",
+      "en": "I can't hear you",
+      "speaker": "patient",
+      "formal": "No le oigo",
+      "casual": "No te oigo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-194",
+      "en": "Please speak louder",
+      "speaker": "patient",
+      "formal": "Por favor, hable más fuerte",
+      "casual": "Por favor, habla más fuerte",
+      "reviewed": false
+    },
+    {
+      "id": "worker-195",
+      "en": "Please don't touch me there",
+      "speaker": "patient",
+      "formal": "Por favor, no me toque ahí",
+      "casual": "Por favor, no me toques ahí",
+      "reviewed": false
+    },
+    {
+      "id": "worker-196",
+      "en": "I prefer a female nurse",
+      "speaker": "patient",
+      "text": "Prefiero una enfermera mujer",
+      "reviewed": false
+    },
+    {
+      "id": "worker-197",
+      "en": "I need a moment",
+      "speaker": "patient",
+      "text": "Necesito un momento",
+      "reviewed": false
+    },
+    {
+      "id": "worker-198",
+      "en": "Stop, please",
+      "speaker": "patient",
+      "formal": "Pare, por favor",
+      "casual": "Para, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-199",
+      "en": "That hurts",
+      "speaker": "patient",
+      "text": "Eso me duele",
+      "reviewed": false
+    },
+    {
+      "id": "worker-200",
+      "en": "That's better",
+      "speaker": "patient",
+      "text": "Así está mejor",
+      "reviewed": false
+    },
+    {
+      "id": "worker-201",
+      "en": "I'm ready",
+      "speaker": "patient",
+      "text": "Estoy listo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-202",
+      "en": "I'm not ready",
+      "speaker": "patient",
+      "text": "No estoy listo",
+      "reviewed": false
+    },
+    {
+      "id": "worker-203",
+      "en": "I understand now",
+      "speaker": "patient",
+      "text": "Ya entendí",
       "reviewed": false
     }
   ]

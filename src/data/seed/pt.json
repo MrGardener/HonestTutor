@@ -1,6 +1,6 @@
 {
   "id": "pt",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "pt-01",
@@ -462,6 +462,1195 @@
       "en": "See you next time",
       "speaker": "me",
       "text": "Nos vemos la próxima vez",
+      "reviewed": false
+    },
+    {
+      "id": "pt-062",
+      "en": "I'm your physical therapy assistant",
+      "speaker": "me",
+      "formal": "Soy su asistente de terapia física",
+      "casual": "Soy tu asistente de terapia física",
+      "reviewed": false
+    },
+    {
+      "id": "pt-063",
+      "en": "I'm here for your therapy",
+      "speaker": "me",
+      "formal": "Vengo para su terapia",
+      "casual": "Vengo para tu terapia",
+      "reviewed": false
+    },
+    {
+      "id": "pt-064",
+      "en": "Are you ready for therapy?",
+      "speaker": "me",
+      "formal": "¿Está listo para la terapia?",
+      "casual": "¿Estás listo para la terapia?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-065",
+      "en": "Today we are going to walk",
+      "speaker": "me",
+      "text": "Hoy vamos a caminar",
+      "reviewed": false
+    },
+    {
+      "id": "pt-066",
+      "en": "Today we are going to work on your balance",
+      "speaker": "me",
+      "formal": "Hoy vamos a trabajar en su equilibrio",
+      "casual": "Hoy vamos a trabajar en tu equilibrio",
+      "reviewed": false
+    },
+    {
+      "id": "pt-067",
+      "en": "Today we are going to work on your strength",
+      "speaker": "me",
+      "formal": "Hoy vamos a trabajar en su fuerza",
+      "casual": "Hoy vamos a trabajar en tu fuerza",
+      "reviewed": false
+    },
+    {
+      "id": "pt-068",
+      "en": "Let's start with some warm-up exercises",
+      "speaker": "me",
+      "text": "Vamos a empezar con unos ejercicios de calentamiento",
+      "reviewed": false
+    },
+    {
+      "id": "pt-069",
+      "en": "How did you feel after the last session?",
+      "speaker": "me",
+      "formal": "¿Cómo se sintió después de la última sesión?",
+      "casual": "¿Cómo te sentiste después de la última sesión?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-070",
+      "en": "Were you sore after therapy?",
+      "speaker": "me",
+      "formal": "¿Le dolió después de la terapia?",
+      "casual": "¿Te dolió después de la terapia?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-071",
+      "en": "Did you take your pain medicine?",
+      "speaker": "me",
+      "formal": "¿Tomó su medicina para el dolor?",
+      "casual": "¿Tomaste tu medicina para el dolor?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-072",
+      "en": "Did you fall since the last visit?",
+      "speaker": "me",
+      "formal": "¿Se ha caído desde la última visita?",
+      "casual": "¿Te has caído desde la última visita?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-073",
+      "en": "What is your goal?",
+      "speaker": "me",
+      "formal": "¿Cuál es su meta?",
+      "casual": "¿Cuál es tu meta?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-074",
+      "en": "What would you like to be able to do?",
+      "speaker": "me",
+      "formal": "¿Qué le gustaría poder hacer?",
+      "casual": "¿Qué te gustaría poder hacer?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-075",
+      "en": "I'm going to check your strength",
+      "speaker": "me",
+      "formal": "Voy a revisar su fuerza",
+      "casual": "Voy a revisar tu fuerza",
+      "reviewed": false
+    },
+    {
+      "id": "pt-076",
+      "en": "I'm going to check your range of motion",
+      "speaker": "me",
+      "formal": "Voy a revisar su movimiento",
+      "casual": "Voy a revisar tu movimiento",
+      "reviewed": false
+    },
+    {
+      "id": "pt-077",
+      "en": "I'm going to measure your knee",
+      "speaker": "me",
+      "formal": "Voy a medir su rodilla",
+      "casual": "Voy a medir tu rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-078",
+      "en": "I'm going to move your leg",
+      "speaker": "me",
+      "formal": "Le voy a mover la pierna",
+      "casual": "Te voy a mover la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-079",
+      "en": "Let me move it for you",
+      "speaker": "me",
+      "formal": "Déjeme moverlo yo",
+      "casual": "Déjame moverlo yo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-080",
+      "en": "Now you try",
+      "speaker": "me",
+      "formal": "Ahora inténtelo usted",
+      "casual": "Ahora inténtalo tú",
+      "reviewed": false
+    },
+    {
+      "id": "pt-081",
+      "en": "Do it by yourself",
+      "speaker": "me",
+      "formal": "Hágalo solo",
+      "casual": "Hazlo solo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-082",
+      "en": "Do it with me",
+      "speaker": "me",
+      "formal": "Hágalo conmigo",
+      "casual": "Hazlo conmigo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-083",
+      "en": "Watch me first",
+      "speaker": "me",
+      "formal": "Míreme primero",
+      "casual": "Mírame primero",
+      "reviewed": false
+    },
+    {
+      "id": "pt-084",
+      "en": "Like this",
+      "speaker": "me",
+      "text": "Así",
+      "reviewed": false
+    },
+    {
+      "id": "pt-085",
+      "en": "Not like that",
+      "speaker": "me",
+      "text": "Así no",
+      "reviewed": false
+    },
+    {
+      "id": "pt-086",
+      "en": "Good, keep going",
+      "speaker": "me",
+      "formal": "Bien, siga",
+      "casual": "Bien, sigue",
+      "reviewed": false
+    },
+    {
+      "id": "pt-087",
+      "en": "Keep going, you can do it",
+      "speaker": "me",
+      "formal": "Siga, usted puede",
+      "casual": "Sigue, tú puedes",
+      "reviewed": false
+    },
+    {
+      "id": "pt-088",
+      "en": "Faster",
+      "speaker": "me",
+      "text": "Más rápido",
+      "reviewed": false
+    },
+    {
+      "id": "pt-089",
+      "en": "A little higher",
+      "speaker": "me",
+      "text": "Un poco más alto",
+      "reviewed": false
+    },
+    {
+      "id": "pt-090",
+      "en": "A little lower",
+      "speaker": "me",
+      "text": "Un poco más bajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-091",
+      "en": "Higher",
+      "speaker": "me",
+      "text": "Más alto",
+      "reviewed": false
+    },
+    {
+      "id": "pt-092",
+      "en": "Lower",
+      "speaker": "me",
+      "text": "Más bajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-093",
+      "en": "Bigger steps",
+      "speaker": "me",
+      "text": "Pasos más grandes",
+      "reviewed": false
+    },
+    {
+      "id": "pt-094",
+      "en": "Lift your feet",
+      "speaker": "me",
+      "formal": "Levante los pies",
+      "casual": "Levanta los pies",
+      "reviewed": false
+    },
+    {
+      "id": "pt-095",
+      "en": "Don't drag your feet",
+      "speaker": "me",
+      "formal": "No arrastre los pies",
+      "casual": "No arrastres los pies",
+      "reviewed": false
+    },
+    {
+      "id": "pt-096",
+      "en": "Heel first",
+      "speaker": "me",
+      "text": "Primero el talón",
+      "reviewed": false
+    },
+    {
+      "id": "pt-097",
+      "en": "Look ahead, not down",
+      "speaker": "me",
+      "formal": "Mire hacia adelante, no hacia abajo",
+      "casual": "Mira hacia adelante, no hacia abajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-098",
+      "en": "Keep your back straight",
+      "speaker": "me",
+      "formal": "Mantenga la espalda derecha",
+      "casual": "Mantén la espalda derecha",
+      "reviewed": false
+    },
+    {
+      "id": "pt-099",
+      "en": "Tighten your stomach",
+      "speaker": "me",
+      "formal": "Apriete el estómago",
+      "casual": "Aprieta el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "pt-100",
+      "en": "Squeeze your buttocks",
+      "speaker": "me",
+      "formal": "Apriete los glúteos",
+      "casual": "Aprieta los glúteos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-101",
+      "en": "Push down with your arms",
+      "speaker": "me",
+      "formal": "Empuje con los brazos",
+      "casual": "Empuja con los brazos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-102",
+      "en": "Scoot to the edge of the bed",
+      "speaker": "me",
+      "formal": "Arrímese a la orilla de la cama",
+      "casual": "Arrímate a la orilla de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "pt-103",
+      "en": "Scoot forward in the chair",
+      "speaker": "me",
+      "formal": "Arrímese hacia adelante en la silla",
+      "casual": "Arrímate hacia adelante en la silla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-104",
+      "en": "Put your feet flat on the floor",
+      "speaker": "me",
+      "formal": "Ponga los pies planos en el piso",
+      "casual": "Pon los pies planos en el piso",
+      "reviewed": false
+    },
+    {
+      "id": "pt-105",
+      "en": "Lean forward",
+      "speaker": "me",
+      "formal": "Inclínese hacia adelante",
+      "casual": "Inclínate hacia adelante",
+      "reviewed": false
+    },
+    {
+      "id": "pt-106",
+      "en": "Nose over toes",
+      "speaker": "me",
+      "text": "La nariz sobre los dedos de los pies",
+      "reviewed": false
+    },
+    {
+      "id": "pt-107",
+      "en": "Push up from the chair",
+      "speaker": "me",
+      "formal": "Empújese de la silla para pararse",
+      "casual": "Empújate de la silla para pararte",
+      "reviewed": false
+    },
+    {
+      "id": "pt-108",
+      "en": "Don't pull on the walker to stand",
+      "speaker": "me",
+      "formal": "No se jale de la andadera para pararse",
+      "casual": "No te jales de la andadera para pararte",
+      "reviewed": false
+    },
+    {
+      "id": "pt-109",
+      "en": "Reach back for the chair",
+      "speaker": "me",
+      "formal": "Busque la silla con las manos",
+      "casual": "Busca la silla con las manos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-110",
+      "en": "Sit down slowly",
+      "speaker": "me",
+      "formal": "Siéntese despacio",
+      "casual": "Siéntate despacio",
+      "reviewed": false
+    },
+    {
+      "id": "pt-111",
+      "en": "Feel the chair behind your legs",
+      "speaker": "me",
+      "formal": "Sienta la silla detrás de las piernas",
+      "casual": "Siente la silla detrás de las piernas",
+      "reviewed": false
+    },
+    {
+      "id": "pt-112",
+      "en": "Turn your body toward the chair",
+      "speaker": "me",
+      "formal": "Gire el cuerpo hacia la silla",
+      "casual": "Gira el cuerpo hacia la silla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-113",
+      "en": "Move the walker first",
+      "speaker": "me",
+      "formal": "Mueva la andadera primero",
+      "casual": "Mueve la andadera primero",
+      "reviewed": false
+    },
+    {
+      "id": "pt-114",
+      "en": "Then step with the bad leg",
+      "speaker": "me",
+      "formal": "Luego dé el paso con la pierna mala",
+      "casual": "Luego da el paso con la pierna mala",
+      "reviewed": false
+    },
+    {
+      "id": "pt-115",
+      "en": "Then the good leg",
+      "speaker": "me",
+      "text": "Luego la pierna buena",
+      "reviewed": false
+    },
+    {
+      "id": "pt-116",
+      "en": "Stay inside the walker",
+      "speaker": "me",
+      "formal": "Quédese dentro de la andadera",
+      "casual": "Quédate dentro de la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "pt-117",
+      "en": "Keep all four legs of the walker on the floor",
+      "speaker": "me",
+      "formal": "Mantenga las cuatro patas de la andadera en el piso",
+      "casual": "Mantén las cuatro patas de la andadera en el piso",
+      "reviewed": false
+    },
+    {
+      "id": "pt-118",
+      "en": "Hold the cane in the other hand",
+      "speaker": "me",
+      "formal": "Agarre el bastón con la otra mano",
+      "casual": "Agarra el bastón con la otra mano",
+      "reviewed": false
+    },
+    {
+      "id": "pt-119",
+      "en": "Move the cane and the bad leg together",
+      "speaker": "me",
+      "formal": "Mueva el bastón y la pierna mala juntos",
+      "casual": "Mueve el bastón y la pierna mala juntos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-120",
+      "en": "Up with the good leg",
+      "speaker": "me",
+      "text": "Para subir, primero la pierna buena",
+      "reviewed": false
+    },
+    {
+      "id": "pt-121",
+      "en": "Down with the bad leg",
+      "speaker": "me",
+      "text": "Para bajar, primero la pierna mala",
+      "reviewed": false
+    },
+    {
+      "id": "pt-122",
+      "en": "One step at a time",
+      "speaker": "me",
+      "text": "Un escalón a la vez",
+      "reviewed": false
+    },
+    {
+      "id": "pt-123",
+      "en": "Hold the rail with both hands",
+      "speaker": "me",
+      "formal": "Agárrese del barandal con las dos manos",
+      "casual": "Agárrate del barandal con las dos manos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-124",
+      "en": "I'm holding you",
+      "speaker": "me",
+      "formal": "Lo tengo agarrado",
+      "casual": "Te tengo agarrado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-125",
+      "en": "I'm right behind you",
+      "speaker": "me",
+      "formal": "Estoy justo detrás de usted",
+      "casual": "Estoy justo detrás de ti",
+      "reviewed": false
+    },
+    {
+      "id": "pt-126",
+      "en": "I won't let you fall",
+      "speaker": "me",
+      "formal": "No lo voy a dejar caer",
+      "casual": "No te voy a dejar caer",
+      "reviewed": false
+    },
+    {
+      "id": "pt-127",
+      "en": "I'm going to put a belt around your waist",
+      "speaker": "me",
+      "formal": "Le voy a poner un cinturón en la cintura",
+      "casual": "Te voy a poner un cinturón en la cintura",
+      "reviewed": false
+    },
+    {
+      "id": "pt-128",
+      "en": "This belt helps me hold you",
+      "speaker": "me",
+      "formal": "Este cinturón me ayuda a sostenerlo",
+      "casual": "Este cinturón me ayuda a sostenerte",
+      "reviewed": false
+    },
+    {
+      "id": "pt-129",
+      "en": "How much weight can you put on your leg?",
+      "speaker": "me",
+      "formal": "¿Cuánto peso puede poner en la pierna?",
+      "casual": "¿Cuánto peso puedes poner en la pierna?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-130",
+      "en": "Don't put weight on this leg",
+      "speaker": "me",
+      "formal": "No ponga peso en esta pierna",
+      "casual": "No pongas peso en esta pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-131",
+      "en": "Only touch the toes to the floor",
+      "speaker": "me",
+      "formal": "Solo toque el piso con los dedos del pie",
+      "casual": "Solo toca el piso con los dedos del pie",
+      "reviewed": false
+    },
+    {
+      "id": "pt-132",
+      "en": "You can put full weight on it",
+      "speaker": "me",
+      "formal": "Puede poner todo el peso",
+      "casual": "Puedes poner todo el peso",
+      "reviewed": false
+    },
+    {
+      "id": "pt-133",
+      "en": "Roll onto your side first",
+      "speaker": "me",
+      "formal": "Primero voltéese de lado",
+      "casual": "Primero voltéate de lado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-134",
+      "en": "Drop your legs off the bed",
+      "speaker": "me",
+      "formal": "Baje las piernas de la cama",
+      "casual": "Baja las piernas de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "pt-135",
+      "en": "Push up with your arm",
+      "speaker": "me",
+      "formal": "Empújese con el brazo",
+      "casual": "Empújate con el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-136",
+      "en": "Sit at the edge of the bed for a minute",
+      "speaker": "me",
+      "formal": "Siéntese en la orilla de la cama un minuto",
+      "casual": "Siéntate en la orilla de la cama un minuto",
+      "reviewed": false
+    },
+    {
+      "id": "pt-137",
+      "en": "Do you feel lightheaded?",
+      "speaker": "me",
+      "formal": "¿Se siente mareado?",
+      "casual": "¿Te sientes mareado?",
+      "reviewed": false
+    },
+    {
+      "id": "pt-138",
+      "en": "Let's wait until the dizziness passes",
+      "speaker": "me",
+      "formal": "Vamos a esperar a que se le pase el mareo",
+      "casual": "Vamos a esperar a que se te pase el mareo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-139",
+      "en": "Ankle pumps",
+      "speaker": "me",
+      "formal": "Mueva los tobillos para arriba y para abajo",
+      "casual": "Mueve los tobillos para arriba y para abajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-140",
+      "en": "Point and flex your foot",
+      "speaker": "me",
+      "formal": "Estire y doble el pie",
+      "casual": "Estira y dobla el pie",
+      "reviewed": false
+    },
+    {
+      "id": "pt-141",
+      "en": "Tighten your thigh muscle",
+      "speaker": "me",
+      "formal": "Apriete el músculo del muslo",
+      "casual": "Aprieta el músculo del muslo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-142",
+      "en": "Press the back of your knee into the bed",
+      "speaker": "me",
+      "formal": "Empuje la parte de atrás de la rodilla contra la cama",
+      "casual": "Empuja la parte de atrás de la rodilla contra la cama",
+      "reviewed": false
+    },
+    {
+      "id": "pt-143",
+      "en": "Slide your heel toward you",
+      "speaker": "me",
+      "formal": "Deslice el talón hacia usted",
+      "casual": "Desliza el talón hacia ti",
+      "reviewed": false
+    },
+    {
+      "id": "pt-144",
+      "en": "Slide your leg out to the side",
+      "speaker": "me",
+      "formal": "Deslice la pierna hacia un lado",
+      "casual": "Desliza la pierna hacia un lado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-145",
+      "en": "Bring it back to the middle",
+      "speaker": "me",
+      "formal": "Regrésela al centro",
+      "casual": "Regrésala al centro",
+      "reviewed": false
+    },
+    {
+      "id": "pt-146",
+      "en": "Lift your leg straight up",
+      "speaker": "me",
+      "formal": "Levante la pierna derecha",
+      "casual": "Levanta la pierna derecha",
+      "reviewed": false
+    },
+    {
+      "id": "pt-147",
+      "en": "Keep your knee straight",
+      "speaker": "me",
+      "formal": "Mantenga la rodilla derecha",
+      "casual": "Mantén la rodilla derecha",
+      "reviewed": false
+    },
+    {
+      "id": "pt-148",
+      "en": "Kick your leg out",
+      "speaker": "me",
+      "formal": "Estire la pierna hacia adelante",
+      "casual": "Estira la pierna hacia adelante",
+      "reviewed": false
+    },
+    {
+      "id": "pt-149",
+      "en": "March in place",
+      "speaker": "me",
+      "formal": "Marche en su lugar",
+      "casual": "Marcha en tu lugar",
+      "reviewed": false
+    },
+    {
+      "id": "pt-150",
+      "en": "Stand on one leg",
+      "speaker": "me",
+      "formal": "Párese en una pierna",
+      "casual": "Párate en una pierna",
+      "reviewed": false
+    },
+    {
+      "id": "pt-151",
+      "en": "Stand with your feet together",
+      "speaker": "me",
+      "formal": "Párese con los pies juntos",
+      "casual": "Párate con los pies juntos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-152",
+      "en": "Rise up on your toes",
+      "speaker": "me",
+      "formal": "Párese de puntitas",
+      "casual": "Párate de puntitas",
+      "reviewed": false
+    },
+    {
+      "id": "pt-153",
+      "en": "Rock back on your heels",
+      "speaker": "me",
+      "formal": "Párese sobre los talones",
+      "casual": "Párate sobre los talones",
+      "reviewed": false
+    },
+    {
+      "id": "pt-154",
+      "en": "Squeeze the ball between your knees",
+      "speaker": "me",
+      "formal": "Apriete la pelota entre las rodillas",
+      "casual": "Aprieta la pelota entre las rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "pt-155",
+      "en": "Pull the band",
+      "speaker": "me",
+      "formal": "Jale la liga",
+      "casual": "Jala la liga",
+      "reviewed": false
+    },
+    {
+      "id": "pt-156",
+      "en": "Raise your arms over your head",
+      "speaker": "me",
+      "formal": "Levante los brazos sobre la cabeza",
+      "casual": "Levanta los brazos sobre la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "pt-157",
+      "en": "Reach across your body",
+      "speaker": "me",
+      "formal": "Estire el brazo hacia el otro lado",
+      "casual": "Estira el brazo hacia el otro lado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-158",
+      "en": "Shrug your shoulders up and down",
+      "speaker": "me",
+      "formal": "Suba y baje los hombros",
+      "casual": "Sube y baja los hombros",
+      "reviewed": false
+    },
+    {
+      "id": "pt-159",
+      "en": "Squeeze your shoulder blades together",
+      "speaker": "me",
+      "formal": "Junte los omóplatos",
+      "casual": "Junta los omóplatos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-160",
+      "en": "Bend your elbow",
+      "speaker": "me",
+      "formal": "Doble el codo",
+      "casual": "Dobla el codo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-161",
+      "en": "Straighten your elbow",
+      "speaker": "me",
+      "formal": "Estire el codo",
+      "casual": "Estira el codo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-162",
+      "en": "Turn your palm up",
+      "speaker": "me",
+      "formal": "Voltee la palma hacia arriba",
+      "casual": "Voltea la palma hacia arriba",
+      "reviewed": false
+    },
+    {
+      "id": "pt-163",
+      "en": "Turn your palm down",
+      "speaker": "me",
+      "formal": "Voltee la palma hacia abajo",
+      "casual": "Voltea la palma hacia abajo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-164",
+      "en": "Bend your wrist",
+      "speaker": "me",
+      "formal": "Doble la muñeca",
+      "casual": "Dobla la muñeca",
+      "reviewed": false
+    },
+    {
+      "id": "pt-165",
+      "en": "Touch your thumb to each finger",
+      "speaker": "me",
+      "formal": "Toque cada dedo con el pulgar",
+      "casual": "Toca cada dedo con el pulgar",
+      "reviewed": false
+    },
+    {
+      "id": "pt-166",
+      "en": "Turn your head to the right",
+      "speaker": "me",
+      "formal": "Gire la cabeza a la derecha",
+      "casual": "Gira la cabeza a la derecha",
+      "reviewed": false
+    },
+    {
+      "id": "pt-167",
+      "en": "Tuck your chin",
+      "speaker": "me",
+      "formal": "Meta la barbilla",
+      "casual": "Mete la barbilla",
+      "reviewed": false
+    },
+    {
+      "id": "pt-168",
+      "en": "Do ten of each",
+      "speaker": "me",
+      "formal": "Haga diez de cada uno",
+      "casual": "Haz diez de cada uno",
+      "reviewed": false
+    },
+    {
+      "id": "pt-169",
+      "en": "Do three sets",
+      "speaker": "me",
+      "formal": "Haga tres series",
+      "casual": "Haz tres series",
+      "reviewed": false
+    },
+    {
+      "id": "pt-170",
+      "en": "Rest for thirty seconds",
+      "speaker": "me",
+      "formal": "Descanse treinta segundos",
+      "casual": "Descansa treinta segundos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-171",
+      "en": "Count out loud",
+      "speaker": "me",
+      "formal": "Cuente en voz alta",
+      "casual": "Cuenta en voz alta",
+      "reviewed": false
+    },
+    {
+      "id": "pt-172",
+      "en": "Breathe while you do it",
+      "speaker": "me",
+      "formal": "Respire mientras lo hace",
+      "casual": "Respira mientras lo haces",
+      "reviewed": false
+    },
+    {
+      "id": "pt-173",
+      "en": "Stop if it hurts",
+      "speaker": "me",
+      "formal": "Pare si le duele",
+      "casual": "Para si te duele",
+      "reviewed": false
+    },
+    {
+      "id": "pt-174",
+      "en": "A little discomfort is normal",
+      "speaker": "me",
+      "text": "Un poco de molestia es normal",
+      "reviewed": false
+    },
+    {
+      "id": "pt-175",
+      "en": "Sharp pain is not normal",
+      "speaker": "me",
+      "text": "Un dolor fuerte no es normal",
+      "reviewed": false
+    },
+    {
+      "id": "pt-176",
+      "en": "I'm going to put ice on it",
+      "speaker": "me",
+      "formal": "Le voy a poner hielo",
+      "casual": "Te voy a poner hielo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-177",
+      "en": "I'm going to put heat on it",
+      "speaker": "me",
+      "formal": "Le voy a poner calor",
+      "casual": "Te voy a poner calor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-178",
+      "en": "Tell me if it's too hot",
+      "speaker": "me",
+      "formal": "Dígame si está muy caliente",
+      "casual": "Dime si está muy caliente",
+      "reviewed": false
+    },
+    {
+      "id": "pt-179",
+      "en": "I'm going to massage it",
+      "speaker": "me",
+      "formal": "Le voy a dar un masaje",
+      "casual": "Te voy a dar un masaje",
+      "reviewed": false
+    },
+    {
+      "id": "pt-180",
+      "en": "This is electrical stimulation",
+      "speaker": "me",
+      "text": "Esto es estimulación eléctrica",
+      "reviewed": false
+    },
+    {
+      "id": "pt-181",
+      "en": "You will feel tingling",
+      "speaker": "me",
+      "formal": "Va a sentir un hormigueo",
+      "casual": "Vas a sentir un hormigueo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-182",
+      "en": "You walked farther today",
+      "speaker": "me",
+      "formal": "Hoy caminó más lejos",
+      "casual": "Hoy caminaste más lejos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-183",
+      "en": "You are getting stronger",
+      "speaker": "me",
+      "formal": "Se está poniendo más fuerte",
+      "casual": "Te estás poniendo más fuerte",
+      "reviewed": false
+    },
+    {
+      "id": "pt-184",
+      "en": "Your balance is better",
+      "speaker": "me",
+      "formal": "Su equilibrio está mejor",
+      "casual": "Tu equilibrio está mejor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-185",
+      "en": "I'm proud of you",
+      "speaker": "me",
+      "formal": "Estoy orgulloso de usted",
+      "casual": "Estoy orgulloso de ti",
+      "reviewed": false
+    },
+    {
+      "id": "pt-186",
+      "en": "That's enough for today",
+      "speaker": "me",
+      "text": "Es suficiente por hoy",
+      "reviewed": false
+    },
+    {
+      "id": "pt-187",
+      "en": "Here are your home exercises",
+      "speaker": "me",
+      "formal": "Aquí están sus ejercicios para la casa",
+      "casual": "Aquí están tus ejercicios para la casa",
+      "reviewed": false
+    },
+    {
+      "id": "pt-188",
+      "en": "Do them every day",
+      "speaker": "me",
+      "formal": "Hágalos todos los días",
+      "casual": "Hazlos todos los días",
+      "reviewed": false
+    },
+    {
+      "id": "pt-189",
+      "en": "Wear good shoes",
+      "speaker": "me",
+      "formal": "Use zapatos buenos",
+      "casual": "Usa zapatos buenos",
+      "reviewed": false
+    },
+    {
+      "id": "pt-190",
+      "en": "Don't walk in socks",
+      "speaker": "me",
+      "formal": "No camine en calcetines",
+      "casual": "No camines en calcetines",
+      "reviewed": false
+    },
+    {
+      "id": "pt-191",
+      "en": "Remove rugs at home",
+      "speaker": "me",
+      "formal": "Quite los tapetes de su casa",
+      "casual": "Quita los tapetes de tu casa",
+      "reviewed": false
+    },
+    {
+      "id": "pt-192",
+      "en": "Use a night light",
+      "speaker": "me",
+      "formal": "Use una luz de noche",
+      "casual": "Usa una luz de noche",
+      "reviewed": false
+    },
+    {
+      "id": "pt-193",
+      "en": "Keep the walker close to you",
+      "speaker": "me",
+      "formal": "Tenga la andadera cerca",
+      "casual": "Ten la andadera cerca",
+      "reviewed": false
+    },
+    {
+      "id": "pt-194",
+      "en": "Don't bend your hip past ninety degrees",
+      "speaker": "me",
+      "formal": "No doble la cadera más de noventa grados",
+      "casual": "No dobles la cadera más de noventa grados",
+      "reviewed": false
+    },
+    {
+      "id": "pt-195",
+      "en": "Don't cross your legs",
+      "speaker": "me",
+      "formal": "No cruce las piernas",
+      "casual": "No cruces las piernas",
+      "reviewed": false
+    },
+    {
+      "id": "pt-196",
+      "en": "Don't twist your body",
+      "speaker": "me",
+      "formal": "No gire el cuerpo",
+      "casual": "No gires el cuerpo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-197",
+      "en": "Keep the pillow between your knees",
+      "speaker": "me",
+      "formal": "Mantenga la almohada entre las rodillas",
+      "casual": "Mantén la almohada entre las rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "pt-198",
+      "en": "I'll see you tomorrow",
+      "speaker": "me",
+      "formal": "Lo veo mañana",
+      "casual": "Te veo mañana",
+      "reviewed": false
+    },
+    {
+      "id": "pt-199",
+      "en": "I'll see you on Thursday",
+      "speaker": "me",
+      "formal": "Lo veo el jueves",
+      "casual": "Te veo el jueves",
+      "reviewed": false
+    },
+    {
+      "id": "pt-200",
+      "en": "It feels tight",
+      "speaker": "patient",
+      "text": "Lo siento apretado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-201",
+      "en": "It's stiff",
+      "speaker": "patient",
+      "text": "Está tieso",
+      "reviewed": false
+    },
+    {
+      "id": "pt-202",
+      "en": "It's swollen",
+      "speaker": "patient",
+      "text": "Está hinchado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-203",
+      "en": "It hurts when I bend it",
+      "speaker": "patient",
+      "text": "Me duele cuando lo doblo",
+      "reviewed": false
+    },
+    {
+      "id": "pt-204",
+      "en": "It hurts when I stand up",
+      "speaker": "patient",
+      "text": "Me duele cuando me paro",
+      "reviewed": false
+    },
+    {
+      "id": "pt-205",
+      "en": "I can't lift it",
+      "speaker": "patient",
+      "text": "No lo puedo levantar",
+      "reviewed": false
+    },
+    {
+      "id": "pt-206",
+      "en": "I'm tired",
+      "speaker": "patient",
+      "text": "Estoy cansado",
+      "reviewed": false
+    },
+    {
+      "id": "pt-207",
+      "en": "I'm out of breath",
+      "speaker": "patient",
+      "text": "Me falta el aire",
+      "reviewed": false
+    },
+    {
+      "id": "pt-208",
+      "en": "I'm scared I'll fall",
+      "speaker": "patient",
+      "text": "Tengo miedo de caerme",
+      "reviewed": false
+    },
+    {
+      "id": "pt-209",
+      "en": "I did my exercises",
+      "speaker": "patient",
+      "text": "Hice mis ejercicios",
+      "reviewed": false
+    },
+    {
+      "id": "pt-210",
+      "en": "I didn't do my exercises",
+      "speaker": "patient",
+      "text": "No hice mis ejercicios",
+      "reviewed": false
+    },
+    {
+      "id": "pt-211",
+      "en": "The exercises hurt",
+      "speaker": "patient",
+      "text": "Los ejercicios me duelen",
+      "reviewed": false
+    },
+    {
+      "id": "pt-212",
+      "en": "I slept badly because of the pain",
+      "speaker": "patient",
+      "text": "Dormí mal por el dolor",
+      "reviewed": false
+    },
+    {
+      "id": "pt-213",
+      "en": "I want to walk without the walker",
+      "speaker": "patient",
+      "text": "Quiero caminar sin la andadera",
+      "reviewed": false
+    },
+    {
+      "id": "pt-214",
+      "en": "When can I drive again?",
+      "speaker": "patient",
+      "text": "¿Cuándo puedo volver a manejar?",
       "reviewed": false
     }
   ]

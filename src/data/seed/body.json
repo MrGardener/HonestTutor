@@ -1,6 +1,6 @@
 {
   "id": "body",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "body-10",
@@ -415,6 +415,1172 @@
       "speaker": "me",
       "formal": "sus articulaciones",
       "casual": "tus articulaciones",
+      "reviewed": false
+    },
+    {
+      "id": "body-055",
+      "en": "the head",
+      "speaker": "any",
+      "text": "la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "body-056",
+      "en": "the face",
+      "speaker": "any",
+      "text": "la cara",
+      "reviewed": false
+    },
+    {
+      "id": "body-057",
+      "en": "the forehead",
+      "speaker": "any",
+      "text": "la frente",
+      "reviewed": false
+    },
+    {
+      "id": "body-058",
+      "en": "the eye",
+      "speaker": "any",
+      "text": "el ojo",
+      "reviewed": false
+    },
+    {
+      "id": "body-059",
+      "en": "the eyes",
+      "speaker": "any",
+      "text": "los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "body-060",
+      "en": "the eyebrow",
+      "speaker": "any",
+      "text": "la ceja",
+      "reviewed": false
+    },
+    {
+      "id": "body-061",
+      "en": "the eyelid",
+      "speaker": "any",
+      "text": "el párpado",
+      "reviewed": false
+    },
+    {
+      "id": "body-062",
+      "en": "the ear",
+      "speaker": "any",
+      "text": "la oreja",
+      "reviewed": false
+    },
+    {
+      "id": "body-063",
+      "en": "the inner ear",
+      "speaker": "any",
+      "text": "el oído",
+      "reviewed": false
+    },
+    {
+      "id": "body-064",
+      "en": "the nose",
+      "speaker": "any",
+      "text": "la nariz",
+      "reviewed": false
+    },
+    {
+      "id": "body-065",
+      "en": "the mouth",
+      "speaker": "any",
+      "text": "la boca",
+      "reviewed": false
+    },
+    {
+      "id": "body-066",
+      "en": "the lips",
+      "speaker": "any",
+      "text": "los labios",
+      "reviewed": false
+    },
+    {
+      "id": "body-067",
+      "en": "the tongue",
+      "speaker": "any",
+      "text": "la lengua",
+      "reviewed": false
+    },
+    {
+      "id": "body-068",
+      "en": "the teeth",
+      "speaker": "any",
+      "text": "los dientes",
+      "reviewed": false
+    },
+    {
+      "id": "body-069",
+      "en": "the tooth",
+      "speaker": "any",
+      "text": "el diente",
+      "reviewed": false
+    },
+    {
+      "id": "body-070",
+      "en": "the gums",
+      "speaker": "any",
+      "text": "las encías",
+      "reviewed": false
+    },
+    {
+      "id": "body-071",
+      "en": "the jaw",
+      "speaker": "any",
+      "text": "la mandíbula",
+      "reviewed": false
+    },
+    {
+      "id": "body-072",
+      "en": "the chin",
+      "speaker": "any",
+      "text": "la barbilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-073",
+      "en": "the cheek",
+      "speaker": "any",
+      "text": "la mejilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-074",
+      "en": "the throat",
+      "speaker": "any",
+      "text": "la garganta",
+      "reviewed": false
+    },
+    {
+      "id": "body-075",
+      "en": "the neck",
+      "speaker": "any",
+      "text": "el cuello",
+      "reviewed": false
+    },
+    {
+      "id": "body-076",
+      "en": "the shoulder",
+      "speaker": "any",
+      "text": "el hombro",
+      "reviewed": false
+    },
+    {
+      "id": "body-077",
+      "en": "the shoulders",
+      "speaker": "any",
+      "text": "los hombros",
+      "reviewed": false
+    },
+    {
+      "id": "body-078",
+      "en": "the arm",
+      "speaker": "any",
+      "text": "el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-079",
+      "en": "the arms",
+      "speaker": "any",
+      "text": "los brazos",
+      "reviewed": false
+    },
+    {
+      "id": "body-080",
+      "en": "the upper arm",
+      "speaker": "any",
+      "text": "la parte de arriba del brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-081",
+      "en": "the elbow",
+      "speaker": "any",
+      "text": "el codo",
+      "reviewed": false
+    },
+    {
+      "id": "body-082",
+      "en": "the forearm",
+      "speaker": "any",
+      "text": "el antebrazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-083",
+      "en": "the wrist",
+      "speaker": "any",
+      "text": "la muñeca",
+      "reviewed": false
+    },
+    {
+      "id": "body-084",
+      "en": "the hand",
+      "speaker": "any",
+      "text": "la mano",
+      "reviewed": false
+    },
+    {
+      "id": "body-085",
+      "en": "the hands",
+      "speaker": "any",
+      "text": "las manos",
+      "reviewed": false
+    },
+    {
+      "id": "body-086",
+      "en": "the palm",
+      "speaker": "any",
+      "text": "la palma",
+      "reviewed": false
+    },
+    {
+      "id": "body-087",
+      "en": "the finger",
+      "speaker": "any",
+      "text": "el dedo",
+      "reviewed": false
+    },
+    {
+      "id": "body-088",
+      "en": "the fingers",
+      "speaker": "any",
+      "text": "los dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-089",
+      "en": "the thumb",
+      "speaker": "any",
+      "text": "el pulgar",
+      "reviewed": false
+    },
+    {
+      "id": "body-090",
+      "en": "the index finger",
+      "speaker": "any",
+      "text": "el dedo índice",
+      "reviewed": false
+    },
+    {
+      "id": "body-091",
+      "en": "the fingernail",
+      "speaker": "any",
+      "text": "la uña",
+      "reviewed": false
+    },
+    {
+      "id": "body-092",
+      "en": "the knuckles",
+      "speaker": "any",
+      "text": "los nudillos",
+      "reviewed": false
+    },
+    {
+      "id": "body-093",
+      "en": "the chest",
+      "speaker": "any",
+      "text": "el pecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-094",
+      "en": "the breast",
+      "speaker": "any",
+      "text": "el seno",
+      "reviewed": false
+    },
+    {
+      "id": "body-095",
+      "en": "the ribs",
+      "speaker": "any",
+      "text": "las costillas",
+      "reviewed": false
+    },
+    {
+      "id": "body-096",
+      "en": "the back",
+      "speaker": "any",
+      "text": "la espalda",
+      "reviewed": false
+    },
+    {
+      "id": "body-097",
+      "en": "the upper back",
+      "speaker": "any",
+      "text": "la parte de arriba de la espalda",
+      "reviewed": false
+    },
+    {
+      "id": "body-098",
+      "en": "the lower back",
+      "speaker": "any",
+      "text": "la espalda baja",
+      "reviewed": false
+    },
+    {
+      "id": "body-099",
+      "en": "the spine",
+      "speaker": "any",
+      "text": "la columna",
+      "reviewed": false
+    },
+    {
+      "id": "body-100",
+      "en": "the waist",
+      "speaker": "any",
+      "text": "la cintura",
+      "reviewed": false
+    },
+    {
+      "id": "body-101",
+      "en": "the stomach",
+      "speaker": "any",
+      "text": "el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "body-102",
+      "en": "the belly",
+      "speaker": "any",
+      "text": "la panza",
+      "reviewed": false
+    },
+    {
+      "id": "body-103",
+      "en": "the belly button",
+      "speaker": "any",
+      "text": "el ombligo",
+      "reviewed": false
+    },
+    {
+      "id": "body-104",
+      "en": "the side",
+      "speaker": "any",
+      "text": "el costado",
+      "reviewed": false
+    },
+    {
+      "id": "body-105",
+      "en": "the hip",
+      "speaker": "any",
+      "text": "la cadera",
+      "reviewed": false
+    },
+    {
+      "id": "body-106",
+      "en": "the hips",
+      "speaker": "any",
+      "text": "las caderas",
+      "reviewed": false
+    },
+    {
+      "id": "body-107",
+      "en": "the groin",
+      "speaker": "any",
+      "text": "la ingle",
+      "reviewed": false
+    },
+    {
+      "id": "body-108",
+      "en": "the buttocks",
+      "speaker": "any",
+      "text": "las nalgas",
+      "reviewed": false
+    },
+    {
+      "id": "body-109",
+      "en": "the tailbone",
+      "speaker": "any",
+      "text": "el coxis",
+      "reviewed": false
+    },
+    {
+      "id": "body-110",
+      "en": "the leg",
+      "speaker": "any",
+      "text": "la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "body-111",
+      "en": "the legs",
+      "speaker": "any",
+      "text": "las piernas",
+      "reviewed": false
+    },
+    {
+      "id": "body-112",
+      "en": "the thigh",
+      "speaker": "any",
+      "text": "el muslo",
+      "reviewed": false
+    },
+    {
+      "id": "body-113",
+      "en": "the knee",
+      "speaker": "any",
+      "text": "la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-114",
+      "en": "the knees",
+      "speaker": "any",
+      "text": "las rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "body-115",
+      "en": "the kneecap",
+      "speaker": "any",
+      "text": "la rótula",
+      "reviewed": false
+    },
+    {
+      "id": "body-116",
+      "en": "the shin",
+      "speaker": "any",
+      "text": "la espinilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-117",
+      "en": "the calf",
+      "speaker": "any",
+      "text": "la pantorrilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-118",
+      "en": "the ankle",
+      "speaker": "any",
+      "text": "el tobillo",
+      "reviewed": false
+    },
+    {
+      "id": "body-119",
+      "en": "the foot",
+      "speaker": "any",
+      "text": "el pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-120",
+      "en": "the feet",
+      "speaker": "any",
+      "text": "los pies",
+      "reviewed": false
+    },
+    {
+      "id": "body-121",
+      "en": "the heel",
+      "speaker": "any",
+      "text": "el talón",
+      "reviewed": false
+    },
+    {
+      "id": "body-122",
+      "en": "the sole of the foot",
+      "speaker": "any",
+      "text": "la planta del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-123",
+      "en": "the toe",
+      "speaker": "any",
+      "text": "el dedo del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-124",
+      "en": "the toes",
+      "speaker": "any",
+      "text": "los dedos del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-125",
+      "en": "the big toe",
+      "speaker": "any",
+      "text": "el dedo gordo del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-126",
+      "en": "the toenail",
+      "speaker": "any",
+      "text": "la uña del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-127",
+      "en": "the skin",
+      "speaker": "any",
+      "text": "la piel",
+      "reviewed": false
+    },
+    {
+      "id": "body-128",
+      "en": "the bone",
+      "speaker": "any",
+      "text": "el hueso",
+      "reviewed": false
+    },
+    {
+      "id": "body-129",
+      "en": "the bones",
+      "speaker": "any",
+      "text": "los huesos",
+      "reviewed": false
+    },
+    {
+      "id": "body-130",
+      "en": "the muscle",
+      "speaker": "any",
+      "text": "el músculo",
+      "reviewed": false
+    },
+    {
+      "id": "body-131",
+      "en": "the joint",
+      "speaker": "any",
+      "text": "la articulación",
+      "reviewed": false
+    },
+    {
+      "id": "body-132",
+      "en": "the tendon",
+      "speaker": "any",
+      "text": "el tendón",
+      "reviewed": false
+    },
+    {
+      "id": "body-133",
+      "en": "the nerve",
+      "speaker": "any",
+      "text": "el nervio",
+      "reviewed": false
+    },
+    {
+      "id": "body-134",
+      "en": "the blood",
+      "speaker": "any",
+      "text": "la sangre",
+      "reviewed": false
+    },
+    {
+      "id": "body-135",
+      "en": "the vein",
+      "speaker": "any",
+      "text": "la vena",
+      "reviewed": false
+    },
+    {
+      "id": "body-136",
+      "en": "the heart",
+      "speaker": "any",
+      "text": "el corazón",
+      "reviewed": false
+    },
+    {
+      "id": "body-137",
+      "en": "the lungs",
+      "speaker": "any",
+      "text": "los pulmones",
+      "reviewed": false
+    },
+    {
+      "id": "body-138",
+      "en": "the brain",
+      "speaker": "any",
+      "text": "el cerebro",
+      "reviewed": false
+    },
+    {
+      "id": "body-139",
+      "en": "the kidneys",
+      "speaker": "any",
+      "text": "los riñones",
+      "reviewed": false
+    },
+    {
+      "id": "body-140",
+      "en": "the liver",
+      "speaker": "any",
+      "text": "el hígado",
+      "reviewed": false
+    },
+    {
+      "id": "body-141",
+      "en": "the bladder",
+      "speaker": "any",
+      "text": "la vejiga",
+      "reviewed": false
+    },
+    {
+      "id": "body-142",
+      "en": "the intestines",
+      "speaker": "any",
+      "text": "los intestinos",
+      "reviewed": false
+    },
+    {
+      "id": "body-143",
+      "en": "right",
+      "speaker": "any",
+      "text": "derecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-144",
+      "en": "left",
+      "speaker": "any",
+      "text": "izquierdo",
+      "reviewed": false
+    },
+    {
+      "id": "body-145",
+      "en": "the right side",
+      "speaker": "any",
+      "text": "el lado derecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-146",
+      "en": "the left side",
+      "speaker": "any",
+      "text": "el lado izquierdo",
+      "reviewed": false
+    },
+    {
+      "id": "body-147",
+      "en": "front",
+      "speaker": "any",
+      "text": "adelante",
+      "reviewed": false
+    },
+    {
+      "id": "body-148",
+      "en": "back (behind)",
+      "speaker": "any",
+      "text": "atrás",
+      "reviewed": false
+    },
+    {
+      "id": "body-149",
+      "en": "up",
+      "speaker": "any",
+      "text": "arriba",
+      "reviewed": false
+    },
+    {
+      "id": "body-150",
+      "en": "down",
+      "speaker": "any",
+      "text": "abajo",
+      "reviewed": false
+    },
+    {
+      "id": "body-151",
+      "en": "inside",
+      "speaker": "any",
+      "text": "adentro",
+      "reviewed": false
+    },
+    {
+      "id": "body-152",
+      "en": "outside",
+      "speaker": "any",
+      "text": "afuera",
+      "reviewed": false
+    },
+    {
+      "id": "body-153",
+      "en": "both sides",
+      "speaker": "any",
+      "text": "los dos lados",
+      "reviewed": false
+    },
+    {
+      "id": "body-154",
+      "en": "Which side?",
+      "speaker": "me",
+      "text": "¿De qué lado?",
+      "reviewed": false
+    },
+    {
+      "id": "body-155",
+      "en": "Right or left?",
+      "speaker": "me",
+      "text": "¿Derecho o izquierdo?",
+      "reviewed": false
+    },
+    {
+      "id": "body-156",
+      "en": "Show me where",
+      "speaker": "me",
+      "formal": "Enséñeme dónde",
+      "casual": "Enséñame dónde",
+      "reviewed": false
+    },
+    {
+      "id": "body-157",
+      "en": "Point to the spot",
+      "speaker": "me",
+      "formal": "Señale el lugar",
+      "casual": "Señala el lugar",
+      "reviewed": false
+    },
+    {
+      "id": "body-158",
+      "en": "Touch where it hurts",
+      "speaker": "me",
+      "formal": "Toque donde le duele",
+      "casual": "Toca donde te duele",
+      "reviewed": false
+    },
+    {
+      "id": "body-159",
+      "en": "Is it here?",
+      "speaker": "me",
+      "text": "¿Es aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "body-160",
+      "en": "Higher or lower?",
+      "speaker": "me",
+      "text": "¿Más arriba o más abajo?",
+      "reviewed": false
+    },
+    {
+      "id": "body-161",
+      "en": "Does it go down your leg?",
+      "speaker": "me",
+      "formal": "¿Le baja por la pierna?",
+      "casual": "¿Te baja por la pierna?",
+      "reviewed": false
+    },
+    {
+      "id": "body-162",
+      "en": "Does it go down your arm?",
+      "speaker": "me",
+      "formal": "¿Le baja por el brazo?",
+      "casual": "¿Te baja por el brazo?",
+      "reviewed": false
+    },
+    {
+      "id": "body-163",
+      "en": "Does your back hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele la espalda?",
+      "casual": "¿Te duele la espalda?",
+      "reviewed": false
+    },
+    {
+      "id": "body-164",
+      "en": "Does your knee hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele la rodilla?",
+      "casual": "¿Te duele la rodilla?",
+      "reviewed": false
+    },
+    {
+      "id": "body-165",
+      "en": "Does your shoulder hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele el hombro?",
+      "casual": "¿Te duele el hombro?",
+      "reviewed": false
+    },
+    {
+      "id": "body-166",
+      "en": "Does your hip hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele la cadera?",
+      "casual": "¿Te duele la cadera?",
+      "reviewed": false
+    },
+    {
+      "id": "body-167",
+      "en": "Does your neck hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele el cuello?",
+      "casual": "¿Te duele el cuello?",
+      "reviewed": false
+    },
+    {
+      "id": "body-168",
+      "en": "Does your foot hurt?",
+      "speaker": "me",
+      "formal": "¿Le duele el pie?",
+      "casual": "¿Te duele el pie?",
+      "reviewed": false
+    },
+    {
+      "id": "body-169",
+      "en": "Lift your arm",
+      "speaker": "me",
+      "formal": "Levante el brazo",
+      "casual": "Levanta el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-170",
+      "en": "Lower your arm",
+      "speaker": "me",
+      "formal": "Baje el brazo",
+      "casual": "Baja el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-171",
+      "en": "Bend your elbow",
+      "speaker": "me",
+      "formal": "Doble el codo",
+      "casual": "Dobla el codo",
+      "reviewed": false
+    },
+    {
+      "id": "body-172",
+      "en": "Bend your knees",
+      "speaker": "me",
+      "formal": "Doble las rodillas",
+      "casual": "Dobla las rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "body-173",
+      "en": "Straighten your knee",
+      "speaker": "me",
+      "formal": "Estire la rodilla",
+      "casual": "Estira la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-174",
+      "en": "Raise your leg",
+      "speaker": "me",
+      "formal": "Suba la pierna",
+      "casual": "Sube la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "body-175",
+      "en": "Turn your foot in",
+      "speaker": "me",
+      "formal": "Gire el pie hacia adentro",
+      "casual": "Gira el pie hacia adentro",
+      "reviewed": false
+    },
+    {
+      "id": "body-176",
+      "en": "Turn your foot out",
+      "speaker": "me",
+      "formal": "Gire el pie hacia afuera",
+      "casual": "Gira el pie hacia afuera",
+      "reviewed": false
+    },
+    {
+      "id": "body-177",
+      "en": "Bend forward",
+      "speaker": "me",
+      "formal": "Agáchese hacia adelante",
+      "casual": "Agáchate hacia adelante",
+      "reviewed": false
+    },
+    {
+      "id": "body-178",
+      "en": "Lean back",
+      "speaker": "me",
+      "formal": "Échese hacia atrás",
+      "casual": "Échate hacia atrás",
+      "reviewed": false
+    },
+    {
+      "id": "body-179",
+      "en": "Bend to the side",
+      "speaker": "me",
+      "formal": "Inclínese hacia un lado",
+      "casual": "Inclínate hacia un lado",
+      "reviewed": false
+    },
+    {
+      "id": "body-180",
+      "en": "Look up at the ceiling",
+      "speaker": "me",
+      "formal": "Mire al techo",
+      "casual": "Mira al techo",
+      "reviewed": false
+    },
+    {
+      "id": "body-181",
+      "en": "Look down at the floor",
+      "speaker": "me",
+      "formal": "Mire al piso",
+      "casual": "Mira al piso",
+      "reviewed": false
+    },
+    {
+      "id": "body-182",
+      "en": "Open your mouth",
+      "speaker": "me",
+      "formal": "Abra la boca",
+      "casual": "Abre la boca",
+      "reviewed": false
+    },
+    {
+      "id": "body-183",
+      "en": "Close your eyes",
+      "speaker": "me",
+      "formal": "Cierre los ojos",
+      "casual": "Cierra los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "body-184",
+      "en": "Spread your fingers",
+      "speaker": "me",
+      "formal": "Abra los dedos",
+      "casual": "Abre los dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-185",
+      "en": "Grip my fingers",
+      "speaker": "me",
+      "formal": "Apriete mis dedos",
+      "casual": "Aprieta mis dedos",
+      "reviewed": false
+    },
+    {
+      "id": "body-186",
+      "en": "Relax your shoulders",
+      "speaker": "me",
+      "formal": "Relaje los hombros",
+      "casual": "Relaja los hombros",
+      "reviewed": false
+    },
+    {
+      "id": "body-187",
+      "en": "Relax your neck",
+      "speaker": "me",
+      "formal": "Relaje el cuello",
+      "casual": "Relaja el cuello",
+      "reviewed": false
+    },
+    {
+      "id": "body-188",
+      "en": "Relax your leg",
+      "speaker": "me",
+      "formal": "Relaje la pierna",
+      "casual": "Relaja la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "body-189",
+      "en": "Let your arm hang",
+      "speaker": "me",
+      "formal": "Deje colgar el brazo",
+      "casual": "Deja colgar el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-190",
+      "en": "My neck is stiff",
+      "speaker": "patient",
+      "text": "Tengo el cuello tieso",
+      "reviewed": false
+    },
+    {
+      "id": "body-191",
+      "en": "My shoulder is stiff",
+      "speaker": "patient",
+      "text": "Tengo el hombro tieso",
+      "reviewed": false
+    },
+    {
+      "id": "body-192",
+      "en": "My knee is swollen",
+      "speaker": "patient",
+      "text": "Tengo la rodilla hinchada",
+      "reviewed": false
+    },
+    {
+      "id": "body-193",
+      "en": "My ankle is swollen",
+      "speaker": "patient",
+      "text": "Tengo el tobillo hinchado",
+      "reviewed": false
+    },
+    {
+      "id": "body-194",
+      "en": "My hands are swollen",
+      "speaker": "patient",
+      "text": "Tengo las manos hinchadas",
+      "reviewed": false
+    },
+    {
+      "id": "body-195",
+      "en": "My fingers are numb",
+      "speaker": "patient",
+      "text": "Tengo los dedos dormidos",
+      "reviewed": false
+    },
+    {
+      "id": "body-196",
+      "en": "My feet are numb",
+      "speaker": "patient",
+      "text": "Tengo los pies dormidos",
+      "reviewed": false
+    },
+    {
+      "id": "body-197",
+      "en": "My legs are weak",
+      "speaker": "patient",
+      "text": "Tengo las piernas débiles",
+      "reviewed": false
+    },
+    {
+      "id": "body-198",
+      "en": "My arm is weak",
+      "speaker": "patient",
+      "text": "Tengo el brazo débil",
+      "reviewed": false
+    },
+    {
+      "id": "body-199",
+      "en": "My eyes hurt",
+      "speaker": "patient",
+      "text": "Me duelen los ojos",
+      "reviewed": false
+    },
+    {
+      "id": "body-200",
+      "en": "My ear hurts",
+      "speaker": "patient",
+      "text": "Me duele el oído",
+      "reviewed": false
+    },
+    {
+      "id": "body-201",
+      "en": "My teeth hurt",
+      "speaker": "patient",
+      "text": "Me duelen los dientes",
+      "reviewed": false
+    },
+    {
+      "id": "body-202",
+      "en": "My chest hurts",
+      "speaker": "patient",
+      "text": "Me duele el pecho",
+      "reviewed": false
+    },
+    {
+      "id": "body-203",
+      "en": "My stomach hurts",
+      "speaker": "patient",
+      "text": "Me duele el estómago",
+      "reviewed": false
+    },
+    {
+      "id": "body-204",
+      "en": "My ribs hurt",
+      "speaker": "patient",
+      "text": "Me duelen las costillas",
+      "reviewed": false
+    },
+    {
+      "id": "body-205",
+      "en": "My heel hurts",
+      "speaker": "patient",
+      "text": "Me duele el talón",
+      "reviewed": false
+    },
+    {
+      "id": "body-206",
+      "en": "My toes hurt",
+      "speaker": "patient",
+      "text": "Me duelen los dedos del pie",
+      "reviewed": false
+    },
+    {
+      "id": "body-207",
+      "en": "My thigh hurts",
+      "speaker": "patient",
+      "text": "Me duele el muslo",
+      "reviewed": false
+    },
+    {
+      "id": "body-208",
+      "en": "My calf hurts",
+      "speaker": "patient",
+      "text": "Me duele la pantorrilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-209",
+      "en": "My whole body hurts",
+      "speaker": "patient",
+      "text": "Me duele todo el cuerpo",
+      "reviewed": false
+    },
+    {
+      "id": "body-210",
+      "en": "I can't bend my knee",
+      "speaker": "patient",
+      "text": "No puedo doblar la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-211",
+      "en": "I can't lift my arm",
+      "speaker": "patient",
+      "text": "No puedo levantar el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "body-212",
+      "en": "I can't turn my neck",
+      "speaker": "patient",
+      "text": "No puedo voltear el cuello",
+      "reviewed": false
+    },
+    {
+      "id": "body-213",
+      "en": "I can't close my hand",
+      "speaker": "patient",
+      "text": "No puedo cerrar la mano",
+      "reviewed": false
+    },
+    {
+      "id": "body-214",
+      "en": "I broke my hip",
+      "speaker": "patient",
+      "text": "Me fracturé la cadera",
+      "reviewed": false
+    },
+    {
+      "id": "body-215",
+      "en": "I had knee surgery",
+      "speaker": "patient",
+      "text": "Me operaron la rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "body-216",
+      "en": "I have a new hip",
+      "speaker": "patient",
+      "text": "Tengo una cadera nueva",
       "reviewed": false
     }
   ]

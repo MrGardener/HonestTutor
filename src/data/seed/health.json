@@ -1,6 +1,6 @@
 {
   "id": "health",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "health-01",
@@ -369,6 +369,1079 @@
       "en": "I have a toothache",
       "speaker": "any",
       "text": "Me duele una muela",
+      "reviewed": false
+    },
+    {
+      "id": "health-053",
+      "en": "I need help",
+      "speaker": "any",
+      "text": "Necesito ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "health-054",
+      "en": "Please help me",
+      "speaker": "any",
+      "formal": "Ayúdeme, por favor",
+      "casual": "Ayúdame, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "health-055",
+      "en": "I'm having trouble breathing",
+      "speaker": "any",
+      "text": "Me cuesta respirar",
+      "reviewed": false
+    },
+    {
+      "id": "health-056",
+      "en": "I think I'm having a heart attack",
+      "speaker": "any",
+      "text": "Creo que me está dando un infarto",
+      "reviewed": false
+    },
+    {
+      "id": "health-057",
+      "en": "I think it's a stroke",
+      "speaker": "any",
+      "text": "Creo que es un derrame cerebral",
+      "reviewed": false
+    },
+    {
+      "id": "health-058",
+      "en": "My face feels numb",
+      "speaker": "any",
+      "text": "Siento la cara dormida",
+      "reviewed": false
+    },
+    {
+      "id": "health-059",
+      "en": "I can't move my arm",
+      "speaker": "any",
+      "text": "No puedo mover el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "health-060",
+      "en": "I can't feel my leg",
+      "speaker": "any",
+      "text": "No siento la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "health-061",
+      "en": "I fainted",
+      "speaker": "any",
+      "text": "Me desmayé",
+      "reviewed": false
+    },
+    {
+      "id": "health-062",
+      "en": "I'm going to faint",
+      "speaker": "any",
+      "text": "Me voy a desmayar",
+      "reviewed": false
+    },
+    {
+      "id": "health-063",
+      "en": "I hit my head",
+      "speaker": "any",
+      "text": "Me pegué en la cabeza",
+      "reviewed": false
+    },
+    {
+      "id": "health-064",
+      "en": "I broke my arm",
+      "speaker": "any",
+      "text": "Me rompí el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "health-065",
+      "en": "I sprained my ankle",
+      "speaker": "any",
+      "text": "Me torcí el tobillo",
+      "reviewed": false
+    },
+    {
+      "id": "health-066",
+      "en": "I burned myself",
+      "speaker": "any",
+      "text": "Me quemé",
+      "reviewed": false
+    },
+    {
+      "id": "health-067",
+      "en": "I was bitten by a dog",
+      "speaker": "any",
+      "text": "Me mordió un perro",
+      "reviewed": false
+    },
+    {
+      "id": "health-068",
+      "en": "I was stung by a bee",
+      "speaker": "any",
+      "text": "Me picó una abeja",
+      "reviewed": false
+    },
+    {
+      "id": "health-069",
+      "en": "I have a high fever",
+      "speaker": "any",
+      "text": "Tengo fiebre alta",
+      "reviewed": false
+    },
+    {
+      "id": "health-070",
+      "en": "I have chills",
+      "speaker": "any",
+      "text": "Tengo escalofríos",
+      "reviewed": false
+    },
+    {
+      "id": "health-071",
+      "en": "I'm sweating a lot",
+      "speaker": "any",
+      "text": "Estoy sudando mucho",
+      "reviewed": false
+    },
+    {
+      "id": "health-072",
+      "en": "I'm very tired",
+      "speaker": "any",
+      "text": "Estoy muy cansado",
+      "reviewed": false
+    },
+    {
+      "id": "health-073",
+      "en": "I have no energy",
+      "speaker": "any",
+      "text": "No tengo energía",
+      "reviewed": false
+    },
+    {
+      "id": "health-074",
+      "en": "I'm dizzy",
+      "speaker": "any",
+      "text": "Estoy mareado",
+      "reviewed": false
+    },
+    {
+      "id": "health-075",
+      "en": "The room is spinning",
+      "speaker": "any",
+      "text": "Todo me da vueltas",
+      "reviewed": false
+    },
+    {
+      "id": "health-076",
+      "en": "I have a migraine",
+      "speaker": "any",
+      "text": "Tengo migraña",
+      "reviewed": false
+    },
+    {
+      "id": "health-077",
+      "en": "My vision is blurry",
+      "speaker": "any",
+      "text": "Veo borroso",
+      "reviewed": false
+    },
+    {
+      "id": "health-078",
+      "en": "I see double",
+      "speaker": "any",
+      "text": "Veo doble",
+      "reviewed": false
+    },
+    {
+      "id": "health-079",
+      "en": "My eye hurts",
+      "speaker": "any",
+      "text": "Me duele el ojo",
+      "reviewed": false
+    },
+    {
+      "id": "health-080",
+      "en": "My ear hurts",
+      "speaker": "any",
+      "text": "Me duele el oído",
+      "reviewed": false
+    },
+    {
+      "id": "health-081",
+      "en": "I can't hear well",
+      "speaker": "any",
+      "text": "No oigo bien",
+      "reviewed": false
+    },
+    {
+      "id": "health-082",
+      "en": "My nose is bleeding",
+      "speaker": "any",
+      "text": "Me sangra la nariz",
+      "reviewed": false
+    },
+    {
+      "id": "health-083",
+      "en": "I have a stuffy nose",
+      "speaker": "any",
+      "text": "Tengo la nariz tapada",
+      "reviewed": false
+    },
+    {
+      "id": "health-084",
+      "en": "I have a runny nose",
+      "speaker": "any",
+      "text": "Me escurre la nariz",
+      "reviewed": false
+    },
+    {
+      "id": "health-085",
+      "en": "I'm sneezing a lot",
+      "speaker": "any",
+      "text": "Estornudo mucho",
+      "reviewed": false
+    },
+    {
+      "id": "health-086",
+      "en": "I have a sore throat",
+      "speaker": "any",
+      "text": "Tengo dolor de garganta",
+      "reviewed": false
+    },
+    {
+      "id": "health-087",
+      "en": "It hurts to swallow",
+      "speaker": "any",
+      "text": "Me duele al tragar",
+      "reviewed": false
+    },
+    {
+      "id": "health-088",
+      "en": "I'm coughing up phlegm",
+      "speaker": "any",
+      "text": "Tengo flemas",
+      "reviewed": false
+    },
+    {
+      "id": "health-089",
+      "en": "I'm coughing up blood",
+      "speaker": "any",
+      "text": "Estoy tosiendo sangre",
+      "reviewed": false
+    },
+    {
+      "id": "health-090",
+      "en": "My chest feels tight",
+      "speaker": "any",
+      "text": "Siento el pecho apretado",
+      "reviewed": false
+    },
+    {
+      "id": "health-091",
+      "en": "My heart is racing",
+      "speaker": "any",
+      "text": "El corazón me late muy rápido",
+      "reviewed": false
+    },
+    {
+      "id": "health-092",
+      "en": "I have heartburn",
+      "speaker": "any",
+      "text": "Tengo agruras",
+      "reviewed": false
+    },
+    {
+      "id": "health-093",
+      "en": "I have indigestion",
+      "speaker": "any",
+      "text": "Tengo indigestión",
+      "reviewed": false
+    },
+    {
+      "id": "health-094",
+      "en": "I feel bloated",
+      "speaker": "any",
+      "text": "Me siento inflamado",
+      "reviewed": false
+    },
+    {
+      "id": "health-095",
+      "en": "I have gas",
+      "speaker": "any",
+      "text": "Tengo gases",
+      "reviewed": false
+    },
+    {
+      "id": "health-096",
+      "en": "I'm constipated",
+      "speaker": "any",
+      "text": "Estoy estreñido",
+      "reviewed": false
+    },
+    {
+      "id": "health-097",
+      "en": "I have cramps",
+      "speaker": "any",
+      "text": "Tengo cólicos",
+      "reviewed": false
+    },
+    {
+      "id": "health-098",
+      "en": "I'm nauseous",
+      "speaker": "any",
+      "text": "Tengo náuseas",
+      "reviewed": false
+    },
+    {
+      "id": "health-099",
+      "en": "I can't keep food down",
+      "speaker": "any",
+      "text": "Vomito todo lo que como",
+      "reviewed": false
+    },
+    {
+      "id": "health-100",
+      "en": "There is blood in my urine",
+      "speaker": "any",
+      "text": "Tengo sangre en la orina",
+      "reviewed": false
+    },
+    {
+      "id": "health-101",
+      "en": "It burns when I urinate",
+      "speaker": "any",
+      "text": "Me arde al orinar",
+      "reviewed": false
+    },
+    {
+      "id": "health-102",
+      "en": "I urinate a lot",
+      "speaker": "any",
+      "text": "Orino mucho",
+      "reviewed": false
+    },
+    {
+      "id": "health-103",
+      "en": "I can't urinate",
+      "speaker": "any",
+      "text": "No puedo orinar",
+      "reviewed": false
+    },
+    {
+      "id": "health-104",
+      "en": "My feet are swollen",
+      "speaker": "any",
+      "text": "Tengo los pies hinchados",
+      "reviewed": false
+    },
+    {
+      "id": "health-105",
+      "en": "My legs are swollen",
+      "speaker": "any",
+      "text": "Tengo las piernas hinchadas",
+      "reviewed": false
+    },
+    {
+      "id": "health-106",
+      "en": "My joints hurt",
+      "speaker": "any",
+      "text": "Me duelen las coyunturas",
+      "reviewed": false
+    },
+    {
+      "id": "health-107",
+      "en": "I have arthritis",
+      "speaker": "any",
+      "text": "Tengo artritis",
+      "reviewed": false
+    },
+    {
+      "id": "health-108",
+      "en": "My muscles hurt",
+      "speaker": "any",
+      "text": "Me duelen los músculos",
+      "reviewed": false
+    },
+    {
+      "id": "health-109",
+      "en": "I have a cramp in my leg",
+      "speaker": "any",
+      "text": "Tengo un calambre en la pierna",
+      "reviewed": false
+    },
+    {
+      "id": "health-110",
+      "en": "My hands are numb",
+      "speaker": "any",
+      "text": "Tengo las manos dormidas",
+      "reviewed": false
+    },
+    {
+      "id": "health-111",
+      "en": "I have tingling in my feet",
+      "speaker": "any",
+      "text": "Siento hormigueo en los pies",
+      "reviewed": false
+    },
+    {
+      "id": "health-112",
+      "en": "My skin itches",
+      "speaker": "any",
+      "text": "Me pica la piel",
+      "reviewed": false
+    },
+    {
+      "id": "health-113",
+      "en": "I have a bump here",
+      "speaker": "any",
+      "text": "Tengo una bolita aquí",
+      "reviewed": false
+    },
+    {
+      "id": "health-114",
+      "en": "I have a cut",
+      "speaker": "any",
+      "text": "Tengo una cortada",
+      "reviewed": false
+    },
+    {
+      "id": "health-115",
+      "en": "The wound is infected",
+      "speaker": "any",
+      "text": "La herida está infectada",
+      "reviewed": false
+    },
+    {
+      "id": "health-116",
+      "en": "It's red and swollen",
+      "speaker": "any",
+      "text": "Está rojo e hinchado",
+      "reviewed": false
+    },
+    {
+      "id": "health-117",
+      "en": "I'm bleeding a lot",
+      "speaker": "any",
+      "text": "Estoy sangrando mucho",
+      "reviewed": false
+    },
+    {
+      "id": "health-118",
+      "en": "I'm anxious",
+      "speaker": "any",
+      "text": "Tengo ansiedad",
+      "reviewed": false
+    },
+    {
+      "id": "health-119",
+      "en": "I'm depressed",
+      "speaker": "any",
+      "text": "Estoy deprimido",
+      "reviewed": false
+    },
+    {
+      "id": "health-120",
+      "en": "I can't stop worrying",
+      "speaker": "any",
+      "text": "No puedo dejar de preocuparme",
+      "reviewed": false
+    },
+    {
+      "id": "health-121",
+      "en": "I'm under a lot of stress",
+      "speaker": "any",
+      "text": "Tengo mucho estrés",
+      "reviewed": false
+    },
+    {
+      "id": "health-122",
+      "en": "I'm not eating well",
+      "speaker": "any",
+      "text": "No estoy comiendo bien",
+      "reviewed": false
+    },
+    {
+      "id": "health-123",
+      "en": "I lost weight",
+      "speaker": "any",
+      "text": "Bajé de peso",
+      "reviewed": false
+    },
+    {
+      "id": "health-124",
+      "en": "I gained weight",
+      "speaker": "any",
+      "text": "Subí de peso",
+      "reviewed": false
+    },
+    {
+      "id": "health-125",
+      "en": "I have kidney problems",
+      "speaker": "any",
+      "text": "Tengo problemas de los riñones",
+      "reviewed": false
+    },
+    {
+      "id": "health-126",
+      "en": "I have thyroid problems",
+      "speaker": "any",
+      "text": "Tengo problemas de la tiroides",
+      "reviewed": false
+    },
+    {
+      "id": "health-127",
+      "en": "I have cancer",
+      "speaker": "any",
+      "text": "Tengo cáncer",
+      "reviewed": false
+    },
+    {
+      "id": "health-128",
+      "en": "I had a stroke",
+      "speaker": "any",
+      "text": "Tuve un derrame cerebral",
+      "reviewed": false
+    },
+    {
+      "id": "health-129",
+      "en": "I had a heart attack",
+      "speaker": "any",
+      "text": "Tuve un infarto",
+      "reviewed": false
+    },
+    {
+      "id": "health-130",
+      "en": "I have a pacemaker",
+      "speaker": "any",
+      "text": "Tengo marcapasos",
+      "reviewed": false
+    },
+    {
+      "id": "health-131",
+      "en": "I'm on dialysis",
+      "speaker": "any",
+      "text": "Estoy en diálisis",
+      "reviewed": false
+    },
+    {
+      "id": "health-132",
+      "en": "I use oxygen",
+      "speaker": "any",
+      "text": "Uso oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "health-133",
+      "en": "I had surgery last month",
+      "speaker": "any",
+      "text": "Me operaron el mes pasado",
+      "reviewed": false
+    },
+    {
+      "id": "health-134",
+      "en": "I'm taking blood thinners",
+      "speaker": "any",
+      "text": "Tomo medicina para adelgazar la sangre",
+      "reviewed": false
+    },
+    {
+      "id": "health-135",
+      "en": "I'm allergic to latex",
+      "speaker": "any",
+      "text": "Soy alérgico al látex",
+      "reviewed": false
+    },
+    {
+      "id": "health-136",
+      "en": "I'm allergic to peanuts",
+      "speaker": "any",
+      "text": "Soy alérgico a los cacahuates",
+      "reviewed": false
+    },
+    {
+      "id": "health-137",
+      "en": "I'm allergic to bees",
+      "speaker": "any",
+      "text": "Soy alérgico a las abejas",
+      "reviewed": false
+    },
+    {
+      "id": "health-138",
+      "en": "I don't have any allergies",
+      "speaker": "any",
+      "text": "No tengo alergias",
+      "reviewed": false
+    },
+    {
+      "id": "health-139",
+      "en": "I need to see a doctor today",
+      "speaker": "any",
+      "text": "Necesito ver a un doctor hoy",
+      "reviewed": false
+    },
+    {
+      "id": "health-140",
+      "en": "I want to make an appointment",
+      "speaker": "any",
+      "text": "Quiero hacer una cita",
+      "reviewed": false
+    },
+    {
+      "id": "health-141",
+      "en": "I need to cancel my appointment",
+      "speaker": "any",
+      "text": "Necesito cancelar mi cita",
+      "reviewed": false
+    },
+    {
+      "id": "health-142",
+      "en": "I'm here for my appointment",
+      "speaker": "any",
+      "text": "Vengo a mi cita",
+      "reviewed": false
+    },
+    {
+      "id": "health-143",
+      "en": "What time is my appointment?",
+      "speaker": "any",
+      "text": "¿A qué hora es mi cita?",
+      "reviewed": false
+    },
+    {
+      "id": "health-144",
+      "en": "How long do I have to wait?",
+      "speaker": "any",
+      "text": "¿Cuánto tiempo tengo que esperar?",
+      "reviewed": false
+    },
+    {
+      "id": "health-145",
+      "en": "Is there a doctor who speaks Spanish?",
+      "speaker": "any",
+      "text": "¿Hay un doctor que hable español?",
+      "reviewed": false
+    },
+    {
+      "id": "health-146",
+      "en": "I need an interpreter",
+      "speaker": "any",
+      "text": "Necesito un intérprete",
+      "reviewed": false
+    },
+    {
+      "id": "health-147",
+      "en": "I don't understand the doctor",
+      "speaker": "any",
+      "text": "No le entiendo al doctor",
+      "reviewed": false
+    },
+    {
+      "id": "health-148",
+      "en": "What is the diagnosis?",
+      "speaker": "any",
+      "text": "¿Cuál es el diagnóstico?",
+      "reviewed": false
+    },
+    {
+      "id": "health-149",
+      "en": "What do I need to do?",
+      "speaker": "any",
+      "text": "¿Qué tengo que hacer?",
+      "reviewed": false
+    },
+    {
+      "id": "health-150",
+      "en": "Do I need tests?",
+      "speaker": "any",
+      "text": "¿Necesito exámenes?",
+      "reviewed": false
+    },
+    {
+      "id": "health-151",
+      "en": "When will I have the results?",
+      "speaker": "any",
+      "text": "¿Cuándo voy a tener los resultados?",
+      "reviewed": false
+    },
+    {
+      "id": "health-152",
+      "en": "Is it contagious?",
+      "speaker": "any",
+      "text": "¿Es contagioso?",
+      "reviewed": false
+    },
+    {
+      "id": "health-153",
+      "en": "How long will it last?",
+      "speaker": "any",
+      "text": "¿Cuánto tiempo va a durar?",
+      "reviewed": false
+    },
+    {
+      "id": "health-154",
+      "en": "Can I go to work?",
+      "speaker": "any",
+      "text": "¿Puedo ir a trabajar?",
+      "reviewed": false
+    },
+    {
+      "id": "health-155",
+      "en": "I need a note for work",
+      "speaker": "any",
+      "text": "Necesito una constancia para el trabajo",
+      "reviewed": false
+    },
+    {
+      "id": "health-156",
+      "en": "Do I need surgery?",
+      "speaker": "any",
+      "text": "¿Necesito operación?",
+      "reviewed": false
+    },
+    {
+      "id": "health-157",
+      "en": "What are the side effects?",
+      "speaker": "any",
+      "text": "¿Cuáles son los efectos secundarios?",
+      "reviewed": false
+    },
+    {
+      "id": "health-158",
+      "en": "Can I take it with my other medicines?",
+      "speaker": "any",
+      "text": "¿Lo puedo tomar con mis otras medicinas?",
+      "reviewed": false
+    },
+    {
+      "id": "health-159",
+      "en": "How should I take this?",
+      "speaker": "any",
+      "text": "¿Cómo debo tomar esto?",
+      "reviewed": false
+    },
+    {
+      "id": "health-160",
+      "en": "Where is the emergency room?",
+      "speaker": "any",
+      "text": "¿Dónde está la sala de urgencias?",
+      "reviewed": false
+    },
+    {
+      "id": "health-161",
+      "en": "Where is the clinic?",
+      "speaker": "any",
+      "text": "¿Dónde está la clínica?",
+      "reviewed": false
+    },
+    {
+      "id": "health-162",
+      "en": "Where is the laboratory?",
+      "speaker": "any",
+      "text": "¿Dónde está el laboratorio?",
+      "reviewed": false
+    },
+    {
+      "id": "health-163",
+      "en": "Where is X-ray?",
+      "speaker": "any",
+      "text": "¿Dónde sacan las radiografías?",
+      "reviewed": false
+    },
+    {
+      "id": "health-164",
+      "en": "I need my test results",
+      "speaker": "any",
+      "text": "Necesito los resultados de mis exámenes",
+      "reviewed": false
+    },
+    {
+      "id": "health-165",
+      "en": "I need a copy of my records",
+      "speaker": "any",
+      "text": "Necesito una copia de mi expediente",
+      "reviewed": false
+    },
+    {
+      "id": "health-166",
+      "en": "I need a refill",
+      "speaker": "any",
+      "text": "Necesito surtir mi receta otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "health-167",
+      "en": "Is there a cheaper medicine?",
+      "speaker": "any",
+      "text": "¿Hay una medicina más barata?",
+      "reviewed": false
+    },
+    {
+      "id": "health-168",
+      "en": "I don't have insurance",
+      "speaker": "any",
+      "text": "No tengo seguro",
+      "reviewed": false
+    },
+    {
+      "id": "health-169",
+      "en": "How much will it cost?",
+      "speaker": "any",
+      "text": "¿Cuánto me va a costar?",
+      "reviewed": false
+    },
+    {
+      "id": "health-170",
+      "en": "Can I pay later?",
+      "speaker": "any",
+      "text": "¿Puedo pagar después?",
+      "reviewed": false
+    },
+    {
+      "id": "health-171",
+      "en": "Where is the restroom?",
+      "speaker": "any",
+      "text": "¿Dónde está el sanitario?",
+      "reviewed": false
+    },
+    {
+      "id": "health-172",
+      "en": "I need to sit down",
+      "speaker": "any",
+      "text": "Necesito sentarme",
+      "reviewed": false
+    },
+    {
+      "id": "health-173",
+      "en": "I need to lie down",
+      "speaker": "any",
+      "text": "Necesito acostarme",
+      "reviewed": false
+    },
+    {
+      "id": "health-174",
+      "en": "Can I have some water?",
+      "speaker": "any",
+      "formal": "¿Me da un poco de agua?",
+      "casual": "¿Me das un poco de agua?",
+      "reviewed": false
+    },
+    {
+      "id": "health-175",
+      "en": "I'm diabetic and I need to eat",
+      "speaker": "any",
+      "text": "Soy diabético y necesito comer",
+      "reviewed": false
+    },
+    {
+      "id": "health-176",
+      "en": "My sugar is high",
+      "speaker": "any",
+      "text": "Tengo el azúcar alta",
+      "reviewed": false
+    },
+    {
+      "id": "health-177",
+      "en": "My blood pressure is high",
+      "speaker": "any",
+      "text": "Tengo la presión alta",
+      "reviewed": false
+    },
+    {
+      "id": "health-178",
+      "en": "My blood pressure is low",
+      "speaker": "any",
+      "text": "Tengo la presión baja",
+      "reviewed": false
+    },
+    {
+      "id": "health-179",
+      "en": "I'm pregnant, is it safe?",
+      "speaker": "any",
+      "text": "Estoy embarazada, ¿es seguro?",
+      "reviewed": false
+    },
+    {
+      "id": "health-180",
+      "en": "I'm breastfeeding",
+      "speaker": "any",
+      "text": "Estoy dando pecho",
+      "reviewed": false
+    },
+    {
+      "id": "health-181",
+      "en": "My child is sick",
+      "speaker": "any",
+      "text": "Mi hijo está enfermo",
+      "reviewed": false
+    },
+    {
+      "id": "health-182",
+      "en": "My child has a fever",
+      "speaker": "any",
+      "text": "Mi hijo tiene fiebre",
+      "reviewed": false
+    },
+    {
+      "id": "health-183",
+      "en": "My mother fell",
+      "speaker": "any",
+      "text": "Mi mamá se cayó",
+      "reviewed": false
+    },
+    {
+      "id": "health-184",
+      "en": "My father can't breathe",
+      "speaker": "any",
+      "text": "Mi papá no puede respirar",
+      "reviewed": false
+    },
+    {
+      "id": "health-185",
+      "en": "He is unconscious",
+      "speaker": "any",
+      "text": "Está inconsciente",
+      "reviewed": false
+    },
+    {
+      "id": "health-186",
+      "en": "She is having a seizure",
+      "speaker": "any",
+      "text": "Le está dando una convulsión",
+      "reviewed": false
+    },
+    {
+      "id": "health-187",
+      "en": "He's not breathing",
+      "speaker": "any",
+      "text": "No está respirando",
+      "reviewed": false
+    },
+    {
+      "id": "health-188",
+      "en": "Call 911",
+      "speaker": "any",
+      "formal": "Llame al 911",
+      "casual": "Llama al 911",
+      "reviewed": false
+    },
+    {
+      "id": "health-189",
+      "en": "Get help",
+      "speaker": "any",
+      "formal": "Busque ayuda",
+      "casual": "Busca ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "health-190",
+      "en": "Wash your hands",
+      "speaker": "any",
+      "formal": "Lávese las manos",
+      "casual": "Lávate las manos",
+      "reviewed": false
+    },
+    {
+      "id": "health-191",
+      "en": "Cover your cough",
+      "speaker": "any",
+      "formal": "Tápese al toser",
+      "casual": "Tápate al toser",
+      "reviewed": false
+    },
+    {
+      "id": "health-192",
+      "en": "Get some rest",
+      "speaker": "any",
+      "formal": "Descanse",
+      "casual": "Descansa",
+      "reviewed": false
+    },
+    {
+      "id": "health-193",
+      "en": "Drink fluids",
+      "speaker": "any",
+      "formal": "Tome líquidos",
+      "casual": "Toma líquidos",
+      "reviewed": false
+    },
+    {
+      "id": "health-194",
+      "en": "Get well soon",
+      "speaker": "any",
+      "formal": "Que se mejore pronto",
+      "casual": "Que te mejores pronto",
+      "reviewed": false
+    },
+    {
+      "id": "health-195",
+      "en": "I feel better",
+      "speaker": "any",
+      "text": "Me siento mejor",
+      "reviewed": false
+    },
+    {
+      "id": "health-196",
+      "en": "I feel worse",
+      "speaker": "any",
+      "text": "Me siento peor",
+      "reviewed": false
+    },
+    {
+      "id": "health-197",
+      "en": "I need a wheelchair",
+      "speaker": "any",
+      "text": "Necesito una silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "health-198",
+      "en": "I can't walk",
+      "speaker": "any",
+      "text": "No puedo caminar",
+      "reviewed": false
+    },
+    {
+      "id": "health-199",
+      "en": "I need my glasses",
+      "speaker": "any",
+      "text": "Necesito mis lentes",
+      "reviewed": false
+    },
+    {
+      "id": "health-200",
+      "en": "I need my hearing aid",
+      "speaker": "any",
+      "text": "Necesito mi aparato para oír",
+      "reviewed": false
+    },
+    {
+      "id": "health-201",
+      "en": "I'm hungry",
+      "speaker": "any",
+      "text": "Tengo hambre",
+      "reviewed": false
+    },
+    {
+      "id": "health-202",
+      "en": "I'm cold",
+      "speaker": "any",
+      "text": "Tengo frío",
+      "reviewed": false
+    },
+    {
+      "id": "health-203",
+      "en": "Where is my family?",
+      "speaker": "any",
+      "text": "¿Dónde está mi familia?",
+      "reviewed": false
+    },
+    {
+      "id": "health-204",
+      "en": "Can someone stay with me?",
+      "speaker": "any",
+      "text": "¿Alguien se puede quedar conmigo?",
       "reviewed": false
     }
   ]

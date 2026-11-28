@@ -1,6 +1,6 @@
 {
   "id": "travel",
-  "seedVersion": 2,
+  "seedVersion": 3,
   "phrases": [
     {
       "id": "travel-01",
@@ -375,6 +375,1087 @@
       "en": "I'd like to rent a car",
       "speaker": "any",
       "text": "Quisiera rentar un carro",
+      "reviewed": false
+    },
+    {
+      "id": "travel-053",
+      "en": "Where is it?",
+      "speaker": "any",
+      "text": "¿Dónde está?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-054",
+      "en": "How do I get to the hospital?",
+      "speaker": "any",
+      "text": "¿Cómo llego al hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-055",
+      "en": "How do I get to the clinic?",
+      "speaker": "any",
+      "text": "¿Cómo llego a la clínica?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-056",
+      "en": "Is this the right way?",
+      "speaker": "any",
+      "text": "¿Voy bien por aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-057",
+      "en": "I'm lost",
+      "speaker": "any",
+      "text": "Estoy perdido",
+      "reviewed": false
+    },
+    {
+      "id": "travel-058",
+      "en": "Can you write the address?",
+      "speaker": "any",
+      "formal": "¿Me puede escribir la dirección?",
+      "casual": "¿Me puedes escribir la dirección?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-059",
+      "en": "What is the address?",
+      "speaker": "any",
+      "text": "¿Cuál es la dirección?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-060",
+      "en": "Which street is this?",
+      "speaker": "any",
+      "text": "¿Qué calle es esta?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-061",
+      "en": "What is this place called?",
+      "speaker": "any",
+      "text": "¿Cómo se llama este lugar?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-062",
+      "en": "Is it on foot or by car?",
+      "speaker": "any",
+      "text": "¿Es a pie o en carro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-063",
+      "en": "It's two blocks from here",
+      "speaker": "any",
+      "text": "Está a dos cuadras de aquí",
+      "reviewed": false
+    },
+    {
+      "id": "travel-064",
+      "en": "Go two blocks",
+      "speaker": "any",
+      "formal": "Camine dos cuadras",
+      "casual": "Camina dos cuadras",
+      "reviewed": false
+    },
+    {
+      "id": "travel-065",
+      "en": "Cross the street",
+      "speaker": "any",
+      "formal": "Cruce la calle",
+      "casual": "Cruza la calle",
+      "reviewed": false
+    },
+    {
+      "id": "travel-066",
+      "en": "At the traffic light",
+      "speaker": "any",
+      "text": "En el semáforo",
+      "reviewed": false
+    },
+    {
+      "id": "travel-067",
+      "en": "Turn at the corner",
+      "speaker": "any",
+      "formal": "Dé vuelta en la esquina",
+      "casual": "Da vuelta en la esquina",
+      "reviewed": false
+    },
+    {
+      "id": "travel-068",
+      "en": "It's on the right",
+      "speaker": "any",
+      "text": "Está a la derecha",
+      "reviewed": false
+    },
+    {
+      "id": "travel-069",
+      "en": "It's on the left",
+      "speaker": "any",
+      "text": "Está a la izquierda",
+      "reviewed": false
+    },
+    {
+      "id": "travel-070",
+      "en": "It's across the street",
+      "speaker": "any",
+      "text": "Está enfrente",
+      "reviewed": false
+    },
+    {
+      "id": "travel-071",
+      "en": "It's behind the building",
+      "speaker": "any",
+      "text": "Está detrás del edificio",
+      "reviewed": false
+    },
+    {
+      "id": "travel-072",
+      "en": "It's upstairs",
+      "speaker": "any",
+      "text": "Está arriba",
+      "reviewed": false
+    },
+    {
+      "id": "travel-073",
+      "en": "It's downstairs",
+      "speaker": "any",
+      "text": "Está abajo",
+      "reviewed": false
+    },
+    {
+      "id": "travel-074",
+      "en": "Take the elevator",
+      "speaker": "any",
+      "formal": "Tome el elevador",
+      "casual": "Toma el elevador",
+      "reviewed": false
+    },
+    {
+      "id": "travel-075",
+      "en": "Where is the elevator?",
+      "speaker": "any",
+      "text": "¿Dónde está el elevador?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-076",
+      "en": "Where are the stairs?",
+      "speaker": "any",
+      "text": "¿Dónde están las escaleras?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-077",
+      "en": "Where is the parking lot?",
+      "speaker": "any",
+      "text": "¿Dónde está el estacionamiento?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-078",
+      "en": "Can I park here?",
+      "speaker": "any",
+      "text": "¿Me puedo estacionar aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-079",
+      "en": "How much is parking?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta el estacionamiento?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-080",
+      "en": "I need a ride",
+      "speaker": "any",
+      "text": "Necesito que me lleven",
+      "reviewed": false
+    },
+    {
+      "id": "travel-081",
+      "en": "Can you give me a ride?",
+      "speaker": "any",
+      "formal": "¿Me puede llevar?",
+      "casual": "¿Me puedes llevar?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-082",
+      "en": "Can you pick me up?",
+      "speaker": "any",
+      "formal": "¿Me puede recoger?",
+      "casual": "¿Me puedes recoger?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-083",
+      "en": "Pick me up at three",
+      "speaker": "any",
+      "formal": "Recójame a las tres",
+      "casual": "Recógeme a las tres",
+      "reviewed": false
+    },
+    {
+      "id": "travel-084",
+      "en": "I'll wait for you here",
+      "speaker": "any",
+      "formal": "Lo espero aquí",
+      "casual": "Te espero aquí",
+      "reviewed": false
+    },
+    {
+      "id": "travel-085",
+      "en": "I'm on my way",
+      "speaker": "any",
+      "text": "Voy en camino",
+      "reviewed": false
+    },
+    {
+      "id": "travel-086",
+      "en": "I'll be there in ten minutes",
+      "speaker": "any",
+      "text": "Llego en diez minutos",
+      "reviewed": false
+    },
+    {
+      "id": "travel-087",
+      "en": "I'm running late",
+      "speaker": "any",
+      "text": "Voy tarde",
+      "reviewed": false
+    },
+    {
+      "id": "travel-088",
+      "en": "I missed the bus",
+      "speaker": "any",
+      "text": "Se me fue el autobús",
+      "reviewed": false
+    },
+    {
+      "id": "travel-089",
+      "en": "When is the next bus?",
+      "speaker": "any",
+      "text": "¿Cuándo pasa el siguiente autobús?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-090",
+      "en": "Does this bus go to the hospital?",
+      "speaker": "any",
+      "text": "¿Este autobús va al hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-091",
+      "en": "Where do I get off?",
+      "speaker": "any",
+      "text": "¿Dónde me bajo?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-092",
+      "en": "Tell me when to get off",
+      "speaker": "any",
+      "formal": "Avíseme cuándo bajarme",
+      "casual": "Avísame cuándo bajarme",
+      "reviewed": false
+    },
+    {
+      "id": "travel-093",
+      "en": "I want to get off here",
+      "speaker": "any",
+      "text": "Me quiero bajar aquí",
+      "reviewed": false
+    },
+    {
+      "id": "travel-094",
+      "en": "Next stop, please",
+      "speaker": "any",
+      "text": "En la siguiente parada, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-095",
+      "en": "How much is the fare?",
+      "speaker": "any",
+      "text": "¿Cuánto es el pasaje?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-096",
+      "en": "Do you have change?",
+      "speaker": "any",
+      "formal": "¿Tiene cambio?",
+      "casual": "¿Tienes cambio?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-097",
+      "en": "Call a taxi, please",
+      "speaker": "any",
+      "formal": "Llame un taxi, por favor",
+      "casual": "Llama un taxi, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-098",
+      "en": "How much to the airport?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta al aeropuerto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-099",
+      "en": "Please turn on the meter",
+      "speaker": "any",
+      "formal": "Por favor, prenda el taxímetro",
+      "casual": "Por favor, prende el taxímetro",
+      "reviewed": false
+    },
+    {
+      "id": "travel-100",
+      "en": "Please slow down",
+      "speaker": "any",
+      "text": "Por favor, más despacio",
+      "reviewed": false
+    },
+    {
+      "id": "travel-101",
+      "en": "I'm in a hurry",
+      "speaker": "any",
+      "text": "Tengo prisa",
+      "reviewed": false
+    },
+    {
+      "id": "travel-102",
+      "en": "Take the highway",
+      "speaker": "any",
+      "formal": "Tome la carretera",
+      "casual": "Toma la carretera",
+      "reviewed": false
+    },
+    {
+      "id": "travel-103",
+      "en": "Here is fine",
+      "speaker": "any",
+      "text": "Aquí está bien",
+      "reviewed": false
+    },
+    {
+      "id": "travel-104",
+      "en": "Can you help me with my bags?",
+      "speaker": "any",
+      "formal": "¿Me ayuda con mis maletas?",
+      "casual": "¿Me ayudas con mis maletas?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-105",
+      "en": "Can you help me get in the car?",
+      "speaker": "any",
+      "formal": "¿Me ayuda a subirme al carro?",
+      "casual": "¿Me ayudas a subirme al carro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-106",
+      "en": "Can you help me get out of the car?",
+      "speaker": "any",
+      "formal": "¿Me ayuda a bajarme del carro?",
+      "casual": "¿Me ayudas a bajarme del carro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-107",
+      "en": "I need a wheelchair at the airport",
+      "speaker": "any",
+      "text": "Necesito una silla de ruedas en el aeropuerto",
+      "reviewed": false
+    },
+    {
+      "id": "travel-108",
+      "en": "Do you have wheelchair access?",
+      "speaker": "any",
+      "text": "¿Tienen acceso para silla de ruedas?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-109",
+      "en": "Is there a ramp?",
+      "speaker": "any",
+      "text": "¿Hay rampa?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-110",
+      "en": "Is there an elevator?",
+      "speaker": "any",
+      "text": "¿Hay elevador?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-111",
+      "en": "Where is the accessible entrance?",
+      "speaker": "any",
+      "text": "¿Dónde está la entrada para discapacitados?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-112",
+      "en": "Disabled parking",
+      "speaker": "any",
+      "text": "Estacionamiento para discapacitados",
+      "reviewed": false
+    },
+    {
+      "id": "travel-113",
+      "en": "My flight is at noon",
+      "speaker": "any",
+      "text": "Mi vuelo es al mediodía",
+      "reviewed": false
+    },
+    {
+      "id": "travel-114",
+      "en": "Where do I check in?",
+      "speaker": "any",
+      "text": "¿Dónde me registro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-115",
+      "en": "Here is my passport",
+      "speaker": "any",
+      "text": "Aquí está mi pasaporte",
+      "reviewed": false
+    },
+    {
+      "id": "travel-116",
+      "en": "Here is my ticket",
+      "speaker": "any",
+      "text": "Aquí está mi boleto",
+      "reviewed": false
+    },
+    {
+      "id": "travel-117",
+      "en": "Window or aisle?",
+      "speaker": "any",
+      "text": "¿Ventana o pasillo?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-118",
+      "en": "Aisle, please",
+      "speaker": "any",
+      "text": "Pasillo, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-119",
+      "en": "Window, please",
+      "speaker": "any",
+      "text": "Ventana, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-120",
+      "en": "What gate?",
+      "speaker": "any",
+      "text": "¿Qué sala?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-121",
+      "en": "Is the flight on time?",
+      "speaker": "any",
+      "text": "¿El vuelo va a tiempo?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-122",
+      "en": "The flight is delayed",
+      "speaker": "any",
+      "text": "El vuelo está retrasado",
+      "reviewed": false
+    },
+    {
+      "id": "travel-123",
+      "en": "The flight was cancelled",
+      "speaker": "any",
+      "text": "Cancelaron el vuelo",
+      "reviewed": false
+    },
+    {
+      "id": "travel-124",
+      "en": "Where is baggage claim?",
+      "speaker": "any",
+      "text": "¿Dónde se recoge el equipaje?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-125",
+      "en": "I have one suitcase",
+      "speaker": "any",
+      "text": "Tengo una maleta",
+      "reviewed": false
+    },
+    {
+      "id": "travel-126",
+      "en": "This is my carry-on",
+      "speaker": "any",
+      "text": "Esta es mi maleta de mano",
+      "reviewed": false
+    },
+    {
+      "id": "travel-127",
+      "en": "I have medicine in my bag",
+      "speaker": "any",
+      "text": "Traigo medicina en mi bolsa",
+      "reviewed": false
+    },
+    {
+      "id": "travel-128",
+      "en": "Where is customs?",
+      "speaker": "any",
+      "text": "¿Dónde está la aduana?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-129",
+      "en": "I have nothing to declare",
+      "speaker": "any",
+      "text": "No tengo nada que declarar",
+      "reviewed": false
+    },
+    {
+      "id": "travel-130",
+      "en": "I'm here on vacation",
+      "speaker": "any",
+      "text": "Estoy de vacaciones",
+      "reviewed": false
+    },
+    {
+      "id": "travel-131",
+      "en": "I'm visiting family",
+      "speaker": "any",
+      "text": "Vengo a visitar a mi familia",
+      "reviewed": false
+    },
+    {
+      "id": "travel-132",
+      "en": "I'm here for work",
+      "speaker": "any",
+      "text": "Vengo por trabajo",
+      "reviewed": false
+    },
+    {
+      "id": "travel-133",
+      "en": "How long are you staying?",
+      "speaker": "any",
+      "formal": "¿Cuánto tiempo se va a quedar?",
+      "casual": "¿Cuánto tiempo te vas a quedar?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-134",
+      "en": "One week",
+      "speaker": "any",
+      "text": "Una semana",
+      "reviewed": false
+    },
+    {
+      "id": "travel-135",
+      "en": "I'm staying at this hotel",
+      "speaker": "any",
+      "text": "Me estoy quedando en este hotel",
+      "reviewed": false
+    },
+    {
+      "id": "travel-136",
+      "en": "I'd like a room",
+      "speaker": "any",
+      "text": "Quisiera un cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "travel-137",
+      "en": "A room with two beds",
+      "speaker": "any",
+      "text": "Un cuarto con dos camas",
+      "reviewed": false
+    },
+    {
+      "id": "travel-138",
+      "en": "On the first floor, please",
+      "speaker": "any",
+      "text": "En el primer piso, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-139",
+      "en": "Can I see the room?",
+      "speaker": "any",
+      "text": "¿Puedo ver el cuarto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-140",
+      "en": "The key doesn't work",
+      "speaker": "any",
+      "text": "La llave no funciona",
+      "reviewed": false
+    },
+    {
+      "id": "travel-141",
+      "en": "There is no hot water",
+      "speaker": "any",
+      "text": "No hay agua caliente",
+      "reviewed": false
+    },
+    {
+      "id": "travel-142",
+      "en": "The air conditioning doesn't work",
+      "speaker": "any",
+      "text": "El aire acondicionado no funciona",
+      "reviewed": false
+    },
+    {
+      "id": "travel-143",
+      "en": "I need more towels",
+      "speaker": "any",
+      "text": "Necesito más toallas",
+      "reviewed": false
+    },
+    {
+      "id": "travel-144",
+      "en": "Can you clean the room?",
+      "speaker": "any",
+      "text": "¿Pueden limpiar el cuarto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-145",
+      "en": "I'd like to check out",
+      "speaker": "any",
+      "text": "Quisiera entregar el cuarto",
+      "reviewed": false
+    },
+    {
+      "id": "travel-146",
+      "en": "Can I leave my bags here?",
+      "speaker": "any",
+      "text": "¿Puedo dejar mis maletas aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-147",
+      "en": "Can you call me a taxi?",
+      "speaker": "any",
+      "formal": "¿Me puede pedir un taxi?",
+      "casual": "¿Me puedes pedir un taxi?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-148",
+      "en": "Where is a good restaurant?",
+      "speaker": "any",
+      "text": "¿Dónde hay un buen restaurante?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-149",
+      "en": "Where is the grocery store?",
+      "speaker": "any",
+      "text": "¿Dónde hay una tienda?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-150",
+      "en": "Where is the post office?",
+      "speaker": "any",
+      "text": "¿Dónde está el correo?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-151",
+      "en": "Where is the police station?",
+      "speaker": "any",
+      "text": "¿Dónde está la policía?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-152",
+      "en": "Where is the embassy?",
+      "speaker": "any",
+      "text": "¿Dónde está la embajada?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-153",
+      "en": "Where is the church?",
+      "speaker": "any",
+      "text": "¿Dónde está la iglesia?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-154",
+      "en": "Where is the park?",
+      "speaker": "any",
+      "text": "¿Dónde está el parque?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-155",
+      "en": "Where is the beach?",
+      "speaker": "any",
+      "text": "¿Dónde está la playa?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-156",
+      "en": "Where is the downtown?",
+      "speaker": "any",
+      "text": "¿Dónde está el centro?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-157",
+      "en": "What time does it open?",
+      "speaker": "any",
+      "text": "¿A qué hora abre?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-158",
+      "en": "What time does it close?",
+      "speaker": "any",
+      "text": "¿A qué hora cierra?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-159",
+      "en": "Is it open today?",
+      "speaker": "any",
+      "text": "¿Está abierto hoy?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-160",
+      "en": "It's closed",
+      "speaker": "any",
+      "text": "Está cerrado",
+      "reviewed": false
+    },
+    {
+      "id": "travel-161",
+      "en": "Can I take a photo?",
+      "speaker": "any",
+      "text": "¿Puedo tomar una foto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-162",
+      "en": "Can you take a photo of us?",
+      "speaker": "any",
+      "formal": "¿Nos puede tomar una foto?",
+      "casual": "¿Nos puedes tomar una foto?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-163",
+      "en": "How much is the entrance?",
+      "speaker": "any",
+      "text": "¿Cuánto cuesta la entrada?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-164",
+      "en": "I want to change money",
+      "speaker": "any",
+      "text": "Quiero cambiar dinero",
+      "reviewed": false
+    },
+    {
+      "id": "travel-165",
+      "en": "What is the exchange rate?",
+      "speaker": "any",
+      "text": "¿A cómo está el cambio?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-166",
+      "en": "Do you take dollars?",
+      "speaker": "any",
+      "text": "¿Aceptan dólares?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-167",
+      "en": "I need a receipt",
+      "speaker": "any",
+      "text": "Necesito un recibo",
+      "reviewed": false
+    },
+    {
+      "id": "travel-168",
+      "en": "I lost my wallet",
+      "speaker": "any",
+      "text": "Perdí mi cartera",
+      "reviewed": false
+    },
+    {
+      "id": "travel-169",
+      "en": "I lost my phone",
+      "speaker": "any",
+      "text": "Perdí mi teléfono",
+      "reviewed": false
+    },
+    {
+      "id": "travel-170",
+      "en": "Someone stole my bag",
+      "speaker": "any",
+      "text": "Me robaron la bolsa",
+      "reviewed": false
+    },
+    {
+      "id": "travel-171",
+      "en": "I need the police",
+      "speaker": "any",
+      "text": "Necesito a la policía",
+      "reviewed": false
+    },
+    {
+      "id": "travel-172",
+      "en": "There was an accident",
+      "speaker": "any",
+      "text": "Hubo un accidente",
+      "reviewed": false
+    },
+    {
+      "id": "travel-173",
+      "en": "Is anyone hurt?",
+      "speaker": "any",
+      "text": "¿Hay alguien herido?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-174",
+      "en": "My car broke down",
+      "speaker": "any",
+      "text": "Se me descompuso el carro",
+      "reviewed": false
+    },
+    {
+      "id": "travel-175",
+      "en": "I have a flat tire",
+      "speaker": "any",
+      "text": "Se me ponchó una llanta",
+      "reviewed": false
+    },
+    {
+      "id": "travel-176",
+      "en": "I need a mechanic",
+      "speaker": "any",
+      "text": "Necesito un mecánico",
+      "reviewed": false
+    },
+    {
+      "id": "travel-177",
+      "en": "I need gas",
+      "speaker": "any",
+      "text": "Necesito gasolina",
+      "reviewed": false
+    },
+    {
+      "id": "travel-178",
+      "en": "Fill it up, please",
+      "speaker": "any",
+      "text": "Lleno, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "travel-179",
+      "en": "Where can I charge my phone?",
+      "speaker": "any",
+      "text": "¿Dónde puedo cargar mi teléfono?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-180",
+      "en": "Do you have Wi-Fi?",
+      "speaker": "any",
+      "text": "¿Tienen wifi?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-181",
+      "en": "Is there a bathroom here?",
+      "speaker": "any",
+      "text": "¿Hay baño aquí?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-182",
+      "en": "Can I use the bathroom?",
+      "speaker": "any",
+      "text": "¿Puedo usar el baño?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-183",
+      "en": "How far is it?",
+      "speaker": "any",
+      "text": "¿Qué tan lejos está?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-184",
+      "en": "Is it safe to walk at night?",
+      "speaker": "any",
+      "text": "¿Es seguro caminar de noche?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-185",
+      "en": "Can you recommend a place?",
+      "speaker": "any",
+      "formal": "¿Me puede recomendar un lugar?",
+      "casual": "¿Me puedes recomendar un lugar?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-186",
+      "en": "I need a map",
+      "speaker": "any",
+      "text": "Necesito un mapa",
+      "reviewed": false
+    },
+    {
+      "id": "travel-187",
+      "en": "I don't have a car",
+      "speaker": "any",
+      "text": "No tengo carro",
+      "reviewed": false
+    },
+    {
+      "id": "travel-188",
+      "en": "Is there a bus to the hospital?",
+      "speaker": "any",
+      "text": "¿Hay un autobús al hospital?",
+      "reviewed": false
+    },
+    {
+      "id": "travel-189",
+      "en": "The hospital offers transportation",
+      "speaker": "any",
+      "text": "El hospital ofrece transporte",
+      "reviewed": false
+    },
+    {
+      "id": "travel-190",
+      "en": "Your ride will pick you up at the door",
+      "speaker": "any",
+      "formal": "Su transporte lo va a recoger en la puerta",
+      "casual": "Tu transporte te va a recoger en la puerta",
+      "reviewed": false
+    },
+    {
+      "id": "travel-191",
+      "en": "Wear your seat belt",
+      "speaker": "any",
+      "formal": "Póngase el cinturón",
+      "casual": "Ponte el cinturón",
+      "reviewed": false
+    },
+    {
+      "id": "travel-192",
+      "en": "Watch your head getting in",
+      "speaker": "any",
+      "text": "Cuidado con la cabeza al subir",
+      "reviewed": false
+    },
+    {
+      "id": "travel-193",
+      "en": "Sit first, then swing your legs in",
+      "speaker": "any",
+      "formal": "Siéntese primero y luego meta las piernas",
+      "casual": "Siéntate primero y luego mete las piernas",
+      "reviewed": false
+    },
+    {
+      "id": "travel-194",
+      "en": "Have a good trip",
+      "speaker": "any",
+      "text": "Buen viaje",
+      "reviewed": false
+    },
+    {
+      "id": "travel-195",
+      "en": "Welcome back",
+      "speaker": "any",
+      "text": "Bienvenido otra vez",
+      "reviewed": false
+    },
+    {
+      "id": "travel-196",
+      "en": "the bus",
+      "speaker": "any",
+      "text": "el autobús",
+      "reviewed": false
+    },
+    {
+      "id": "travel-197",
+      "en": "the car",
+      "speaker": "any",
+      "text": "el carro",
+      "reviewed": false
+    },
+    {
+      "id": "travel-198",
+      "en": "the taxi",
+      "speaker": "any",
+      "text": "el taxi",
+      "reviewed": false
+    },
+    {
+      "id": "travel-199",
+      "en": "the train",
+      "speaker": "any",
+      "text": "el tren",
+      "reviewed": false
+    },
+    {
+      "id": "travel-200",
+      "en": "the plane",
+      "speaker": "any",
+      "text": "el avión",
+      "reviewed": false
+    },
+    {
+      "id": "travel-201",
+      "en": "the street",
+      "speaker": "any",
+      "text": "la calle",
+      "reviewed": false
+    },
+    {
+      "id": "travel-202",
+      "en": "the map",
+      "speaker": "any",
+      "text": "el mapa",
+      "reviewed": false
+    },
+    {
+      "id": "travel-203",
+      "en": "the ticket",
+      "speaker": "any",
+      "text": "el boleto",
       "reviewed": false
     }
   ]

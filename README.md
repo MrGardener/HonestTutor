@@ -7,8 +7,11 @@ the microphone to get checked.
 
 - Free services only. No accounts, no keys. Your phrases stay on your phone.
 - Spanish (Latin America), French, Italian, Portuguese (Brazil), German, Japanese, Chinese and Korean.
-- Ready-made phrases for everyday life, food, health, travel, physical therapy, body parts,
-  small talk and talking with healthcare workers. Spanish comes in formal and casual forms.
+- About 2,900 ready-made phrases in 14 topics (at least 200 each), focused on healthcare work:
+  physical therapy, body parts, around the house, nursing care, doctor's exam, medications,
+  hospital stay and discharge, plus everyday life, numbers and times, small talk, food and travel.
+  Spanish comes in formal and casual forms.
+- Flashcards for any topic or all topics: hold a word to see its English meaning.
 
 Live app: `https://mrgardener.github.io/HonestTutor/` (once GitHub Pages is turned on).
 

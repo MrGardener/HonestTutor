@@ -9,23 +9,31 @@ For every phrase, check:
 - [ ] **Formal** (usted) and **casual** (tú) forms are both natural. Phrases with only `text` are
       the same in both forms; confirm that is right.
 - [ ] Words are common in Latin America (Mexico / US Spanish), e.g. *andadera*, *lentes*, *boleto*, *autobús*.
+- [ ] Masculine forms (cansado, mareado, listo...) are used as the default; check they are acceptable or add a note.
 - [ ] Gender-neutral wording works (for example "Siento mareo" rather than "Estoy mareado/a").
 - [ ] Punctuation and accents (¿ ¡ á é í ó ú ñ) are correct.
 
 Phrases are listed from most used to least used, so review from the top of each file first.
 
+The English meaning shown when a single word is held in Flashcards comes from `src/data/seed/es-glossary.json`; check those too.
+
 When a phrase is checked, set `"reviewed": true` on it in the JSON file.
 
 | Topic file | Phrases | Reviewed |
 |---|---|---|
-| everyday.json | 54 | ☐ |
-| food.json | 54 | ☐ |
-| health.json | 52 | ☐ |
-| travel.json | 52 | ☐ |
-| pt.json | 61 | ☐ |
-| body.json | 54 | ☐ |
-| home.json | 83 | ☐ |
-| smalltalk.json | 52 | ☐ |
-| worker.json | 52 | ☐ |
+| everyday.json | 205 | ☐ |
+| pt.json | 214 | ☐ |
+| body.json | 216 | ☐ |
+| home.json | 206 | ☐ |
+| nursing.json | 211 | ☐ |
+| doctor.json | 206 | ☐ |
+| meds.json | 203 | ☐ |
+| hospital.json | 204 | ☐ |
+| health.json | 204 | ☐ |
+| worker.json | 203 | ☐ |
+| numbers.json | 213 | ☐ |
+| smalltalk.json | 201 | ☐ |
+| food.json | 204 | ☐ |
+| travel.json | 203 | ☐ |
 
 Reviewer name: ____________  Date: ____________

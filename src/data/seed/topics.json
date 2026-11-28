@@ -7,59 +7,94 @@
     "hasSpeakers": false
   },
   {
-    "id": "food",
-    "name": "Food & restaurant",
-    "icon": "🍽️",
-    "order": 1,
-    "hasSpeakers": false
-  },
-  {
-    "id": "health",
-    "name": "Health & doctor",
-    "icon": "🩺",
-    "order": 2,
-    "hasSpeakers": false
-  },
-  {
-    "id": "travel",
-    "name": "Travel & transport",
-    "icon": "🚌",
-    "order": 3,
-    "hasSpeakers": false
-  },
-  {
     "id": "pt",
     "name": "Physical therapy tasks & questions",
     "icon": "🦵",
-    "order": 4,
+    "order": 1,
     "hasSpeakers": true
   },
   {
     "id": "body",
     "name": "Body parts",
     "icon": "🧍",
-    "order": 5,
+    "order": 2,
     "hasSpeakers": true
   },
   {
     "id": "home",
     "name": "Around the house",
     "icon": "🏠",
-    "order": 6,
+    "order": 3,
     "hasSpeakers": false
   },
   {
-    "id": "smalltalk",
-    "name": "Silence-breakers",
-    "icon": "💬",
+    "id": "nursing",
+    "name": "Nursing care & vital signs",
+    "icon": "🩹",
+    "order": 4,
+    "hasSpeakers": true
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor's exam & medical history",
+    "icon": "🩺",
+    "order": 5,
+    "hasSpeakers": true
+  },
+  {
+    "id": "meds",
+    "name": "Medications",
+    "icon": "💊",
+    "order": 6,
+    "hasSpeakers": true
+  },
+  {
+    "id": "hospital",
+    "name": "Hospital stay, surgery & going home",
+    "icon": "🛏️",
     "order": 7,
+    "hasSpeakers": true
+  },
+  {
+    "id": "health",
+    "name": "Health & doctor",
+    "icon": "🩺",
+    "order": 8,
     "hasSpeakers": false
   },
   {
     "id": "worker",
     "name": "Instructions for a healthcare worker",
     "icon": "🏥",
-    "order": 8,
+    "order": 9,
+    "hasSpeakers": false
+  },
+  {
+    "id": "numbers",
+    "name": "Numbers, days & times",
+    "icon": "🔢",
+    "order": 10,
+    "hasSpeakers": false
+  },
+  {
+    "id": "smalltalk",
+    "name": "Silence-breakers",
+    "icon": "💬",
+    "order": 11,
+    "hasSpeakers": false
+  },
+  {
+    "id": "food",
+    "name": "Food & restaurant",
+    "icon": "🍽️",
+    "order": 12,
+    "hasSpeakers": false
+  },
+  {
+    "id": "travel",
+    "name": "Travel & transport",
+    "icon": "🚌",
+    "order": 13,
     "hasSpeakers": false
   }
 ]
