@@ -220,8 +220,8 @@
       "id": "health-34",
       "en": "I have a cold",
       "speaker": "any",
-      "text": "Tengo gripa",
-      "reviewed": false
+      "text": "Tengo gripe",
+      "reviewed": true
     },
     {
       "id": "health-35",
@@ -649,8 +649,8 @@
       "id": "health-092",
       "en": "I have heartburn",
       "speaker": "any",
-      "text": "Tengo agruras",
-      "reviewed": false
+      "text": "Tengo acidez",
+      "reviewed": true
     },
     {
       "id": "health-093",
@@ -747,8 +747,8 @@
       "id": "health-106",
       "en": "My joints hurt",
       "speaker": "any",
-      "text": "Me duelen las coyunturas",
-      "reviewed": false
+      "text": "Me duelen las articulaciones",
+      "reviewed": true
     },
     {
       "id": "health-107",
@@ -957,8 +957,8 @@
       "id": "health-136",
       "en": "I'm allergic to peanuts",
       "speaker": "any",
-      "text": "Soy alérgico a los cacahuates",
-      "reviewed": false
+      "text": "Soy alérgico al maní",
+      "reviewed": true
     },
     {
       "id": "health-137",
@@ -1406,8 +1406,8 @@
       "id": "health-199",
       "en": "I need my glasses",
       "speaker": "any",
-      "text": "Necesito mis lentes",
-      "reviewed": false
+      "text": "Necesito mis gafas",
+      "reviewed": true
     },
     {
       "id": "health-200",

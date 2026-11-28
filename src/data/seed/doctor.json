@@ -821,9 +821,9 @@
       "id": "doctor-105",
       "en": "Hold your breath",
       "speaker": "me",
-      "formal": "Aguante la respiración",
-      "casual": "Aguanta la respiración",
-      "reviewed": false
+      "formal": "Mantenga la respiración",
+      "casual": "Mantén la respiración",
+      "reviewed": true
     },
     {
       "id": "doctor-106",
@@ -837,9 +837,9 @@
       "id": "doctor-107",
       "en": "Pull toward you",
       "speaker": "me",
-      "formal": "Jale hacia usted",
-      "casual": "Jala hacia ti",
-      "reviewed": false
+      "formal": "Tire hacia usted",
+      "casual": "Tira hacia ti",
+      "reviewed": true
     },
     {
       "id": "doctor-108",
@@ -1344,9 +1344,9 @@
       "id": "doctor-173",
       "en": "Do you wear glasses?",
       "speaker": "me",
-      "formal": "¿Usa lentes?",
-      "casual": "¿Usas lentes?",
-      "reviewed": false
+      "formal": "¿Usa gafas?",
+      "casual": "¿Usas gafas?",
+      "reviewed": true
     },
     {
       "id": "doctor-174",
@@ -1384,9 +1384,9 @@
       "id": "doctor-178",
       "en": "Do you use a cane or walker?",
       "speaker": "me",
-      "formal": "¿Usa bastón o andadera?",
-      "casual": "¿Usas bastón o andadera?",
-      "reviewed": false
+      "formal": "¿Usa bastón o andador?",
+      "casual": "¿Usas bastón o andador?",
+      "reviewed": true
     },
     {
       "id": "doctor-179",

@@ -34,8 +34,8 @@
       "id": "home-05",
       "en": "the hand rail",
       "speaker": "any",
-      "text": "el barandal",
-      "reviewed": false
+      "text": "la baranda",
+      "reviewed": true
     },
     {
       "id": "home-06",
@@ -55,15 +55,15 @@
       "id": "home-08",
       "en": "the shower",
       "speaker": "any",
-      "text": "la regadera",
-      "reviewed": false
+      "text": "la ducha",
+      "reviewed": true
     },
     {
       "id": "home-09",
       "en": "the walk-in shower",
       "speaker": "any",
-      "text": "la regadera sin escalón",
-      "reviewed": false
+      "text": "la ducha sin escalón",
+      "reviewed": true
     },
     {
       "id": "home-10",
@@ -83,8 +83,8 @@
       "id": "home-12",
       "en": "the shower chair",
       "speaker": "any",
-      "text": "la silla para la regadera",
-      "reviewed": false
+      "text": "la silla para la ducha",
+      "reviewed": true
     },
     {
       "id": "home-13",
@@ -118,8 +118,8 @@
       "id": "home-17",
       "en": "the blanket",
       "speaker": "any",
-      "text": "la cobija",
-      "reviewed": false
+      "text": "la manta",
+      "reviewed": true
     },
     {
       "id": "home-18",
@@ -153,8 +153,8 @@
       "id": "home-22",
       "en": "the light switch",
       "speaker": "any",
-      "text": "el apagador",
-      "reviewed": false
+      "text": "el interruptor",
+      "reviewed": true
     },
     {
       "id": "home-23",
@@ -195,8 +195,8 @@
       "id": "home-28",
       "en": "the rug",
       "speaker": "any",
-      "text": "el tapete",
-      "reviewed": false
+      "text": "la alfombra",
+      "reviewed": true
     },
     {
       "id": "home-29",
@@ -209,8 +209,8 @@
       "id": "home-30",
       "en": "the tile floor",
       "speaker": "any",
-      "text": "el piso de loseta",
-      "reviewed": false
+      "text": "el piso de baldosa",
+      "reviewed": true
     },
     {
       "id": "home-31",
@@ -286,22 +286,22 @@
       "id": "home-41",
       "en": "the bathroom sink",
       "speaker": "any",
-      "text": "el lavabo",
-      "reviewed": false
+      "text": "el lavamanos",
+      "reviewed": true
     },
     {
       "id": "home-42",
       "en": "the cupboard",
       "speaker": "any",
-      "text": "la alacena",
-      "reviewed": false
+      "text": "el gabinete",
+      "reviewed": true
     },
     {
       "id": "home-43",
       "en": "the bedroom",
       "speaker": "any",
-      "text": "la recámara",
-      "reviewed": false
+      "text": "el dormitorio",
+      "reviewed": true
     },
     {
       "id": "home-44",
@@ -314,8 +314,8 @@
       "id": "home-45",
       "en": "the closet",
       "speaker": "any",
-      "text": "el clóset",
-      "reviewed": false
+      "text": "el armario",
+      "reviewed": true
     },
     {
       "id": "home-46",
@@ -328,8 +328,8 @@
       "id": "home-47",
       "en": "the nightstand",
       "speaker": "any",
-      "text": "el buró",
-      "reviewed": false
+      "text": "la mesita de noche",
+      "reviewed": true
     },
     {
       "id": "home-48",
@@ -363,8 +363,8 @@
       "id": "home-52",
       "en": "the walker",
       "speaker": "any",
-      "text": "la andadera",
-      "reviewed": false
+      "text": "el andador",
+      "reviewed": true
     },
     {
       "id": "home-53",
@@ -391,8 +391,8 @@
       "id": "home-56",
       "en": "the slippers",
       "speaker": "any",
-      "text": "las pantuflas",
-      "reviewed": false
+      "text": "las zapatillas de casa",
+      "reviewed": true
     },
     {
       "id": "home-57",
@@ -412,8 +412,8 @@
       "id": "home-59",
       "en": "the trash can",
       "speaker": "any",
-      "text": "el bote de basura",
-      "reviewed": false
+      "text": "el cubo de basura",
+      "reviewed": true
     },
     {
       "id": "home-60",
@@ -433,22 +433,22 @@
       "id": "home-62",
       "en": "the garage",
       "speaker": "any",
-      "text": "la cochera",
-      "reviewed": false
+      "text": "el garaje",
+      "reviewed": true
     },
     {
       "id": "home-63",
       "en": "the porch",
       "speaker": "any",
-      "text": "el porche",
-      "reviewed": false
+      "text": "el patio",
+      "reviewed": true
     },
     {
       "id": "home-64",
       "en": "the car",
       "speaker": "any",
-      "text": "el carro",
-      "reviewed": false
+      "text": "el coche",
+      "reviewed": true
     },
     {
       "id": "home-65",
@@ -491,16 +491,16 @@
       "id": "home-70",
       "en": "Do you have a walk-in shower or a tub bench?",
       "speaker": "me",
-      "formal": "¿Tiene regadera sin escalón o banco para la tina?",
-      "casual": "¿Tienes regadera sin escalón o banco para la tina?",
-      "reviewed": false
+      "formal": "¿Tiene ducha sin escalón o banco para la tina?",
+      "casual": "¿Tienes ducha sin escalón o banco para la tina?",
+      "reviewed": true
     },
     {
       "id": "home-71",
       "en": "Is there a hand rail on the stairs?",
       "speaker": "me",
-      "text": "¿Hay barandal en las escaleras?",
-      "reviewed": false
+      "text": "¿Hay baranda en las escaleras?",
+      "reviewed": true
     },
     {
       "id": "home-72",
@@ -514,9 +514,9 @@
       "id": "home-73",
       "en": "Is your bedroom upstairs?",
       "speaker": "me",
-      "formal": "¿Su recámara está arriba?",
-      "casual": "¿Tu recámara está arriba?",
-      "reviewed": false
+      "formal": "¿Su dormitorio está arriba?",
+      "casual": "¿Tu dormitorio está arriba?",
+      "reviewed": true
     },
     {
       "id": "home-74",
@@ -529,24 +529,24 @@
       "id": "home-75",
       "en": "Do you have rugs on the floor?",
       "speaker": "me",
-      "formal": "¿Tiene tapetes en el piso?",
-      "casual": "¿Tienes tapetes en el piso?",
-      "reviewed": false
+      "formal": "¿Tiene alfombras en el piso?",
+      "casual": "¿Tienes alfombras en el piso?",
+      "reviewed": true
     },
     {
       "id": "home-76",
       "en": "Watch out for the rug",
       "speaker": "me",
-      "text": "Cuidado con el tapete",
-      "reviewed": false
+      "text": "Cuidado con la alfombra",
+      "reviewed": true
     },
     {
       "id": "home-77",
       "en": "Can you reach the light switch?",
       "speaker": "me",
-      "formal": "¿Alcanza el apagador?",
-      "casual": "¿Alcanzas el apagador?",
-      "reviewed": false
+      "formal": "¿Alcanza el interruptor?",
+      "casual": "¿Alcanzas el interruptor?",
+      "reviewed": true
     },
     {
       "id": "home-78",
@@ -568,17 +568,17 @@
       "id": "home-80",
       "en": "Do you want a blanket?",
       "speaker": "me",
-      "formal": "¿Quiere una cobija?",
-      "casual": "¿Quieres una cobija?",
-      "reviewed": false
+      "formal": "¿Quiere una manta?",
+      "casual": "¿Quieres una manta?",
+      "reviewed": true
     },
     {
       "id": "home-81",
       "en": "Do you use a cane or a walker?",
       "speaker": "me",
-      "formal": "¿Usa bastón o andadera?",
-      "casual": "¿Usas bastón o andadera?",
-      "reviewed": false
+      "formal": "¿Usa bastón o andador?",
+      "casual": "¿Usas bastón o andador?",
+      "reviewed": true
     },
     {
       "id": "home-82",
@@ -607,8 +607,8 @@
       "id": "home-085",
       "en": "the apartment",
       "speaker": "any",
-      "text": "el departamento",
-      "reviewed": false
+      "text": "el apartamento",
+      "reviewed": true
     },
     {
       "id": "home-086",
@@ -656,8 +656,8 @@
       "id": "home-092",
       "en": "the doorknob",
       "speaker": "any",
-      "text": "la perilla",
-      "reviewed": false
+      "text": "la manija",
+      "reviewed": true
     },
     {
       "id": "home-093",
@@ -726,15 +726,15 @@
       "id": "home-102",
       "en": "the sidewalk",
       "speaker": "any",
-      "text": "la banqueta",
-      "reviewed": false
+      "text": "la acera",
+      "reviewed": true
     },
     {
       "id": "home-103",
       "en": "the driveway",
       "speaker": "any",
-      "text": "la entrada de la cochera",
-      "reviewed": false
+      "text": "la entrada del garaje",
+      "reviewed": true
     },
     {
       "id": "home-104",
@@ -789,8 +789,8 @@
       "id": "home-111",
       "en": "the curb",
       "speaker": "any",
-      "text": "la orilla de la banqueta",
-      "reviewed": false
+      "text": "la orilla de la acera",
+      "reviewed": true
     },
     {
       "id": "home-112",
@@ -908,8 +908,8 @@
       "id": "home-128",
       "en": "the pan",
       "speaker": "any",
-      "text": "el sartén",
-      "reviewed": false
+      "text": "la sartén",
+      "reviewed": true
     },
     {
       "id": "home-129",
@@ -964,8 +964,8 @@
       "id": "home-136",
       "en": "the mop",
       "speaker": "any",
-      "text": "el trapeador",
-      "reviewed": false
+      "text": "la mopa",
+      "reviewed": true
     },
     {
       "id": "home-137",
@@ -1034,8 +1034,8 @@
       "id": "home-146",
       "en": "the jacket",
       "speaker": "any",
-      "text": "la chamarra",
-      "reviewed": false
+      "text": "la chaqueta",
+      "reviewed": true
     },
     {
       "id": "home-147",
@@ -1069,8 +1069,8 @@
       "id": "home-151",
       "en": "the bed rail",
       "speaker": "any",
-      "text": "el barandal de la cama",
-      "reviewed": false
+      "text": "la baranda de la cama",
+      "reviewed": true
     },
     {
       "id": "home-152",
@@ -1083,15 +1083,15 @@
       "id": "home-153",
       "en": "the commode",
       "speaker": "any",
-      "text": "el cómodo con silla",
-      "reviewed": false
+      "text": "la silla inodoro",
+      "reviewed": true
     },
     {
       "id": "home-154",
       "en": "the bedside commode",
       "speaker": "any",
-      "text": "el excusado portátil",
-      "reviewed": false
+      "text": "el inodoro portátil",
+      "reviewed": true
     },
     {
       "id": "home-155",
@@ -1139,8 +1139,8 @@
       "id": "home-161",
       "en": "the razor",
       "speaker": "any",
-      "text": "el rastrillo",
-      "reviewed": false
+      "text": "la máquina de afeitar",
+      "reviewed": true
     },
     {
       "id": "home-162",
@@ -1153,8 +1153,8 @@
       "id": "home-163",
       "en": "the bath mat",
       "speaker": "any",
-      "text": "el tapete del baño",
-      "reviewed": false
+      "text": "la alfombra del baño",
+      "reviewed": true
     },
     {
       "id": "home-164",
@@ -1167,8 +1167,8 @@
       "id": "home-165",
       "en": "the handheld shower",
       "speaker": "any",
-      "text": "la regadera de mano",
-      "reviewed": false
+      "text": "la ducha de mano",
+      "reviewed": true
     },
     {
       "id": "home-166",
@@ -1272,15 +1272,15 @@
       "id": "home-180",
       "en": "the walker basket",
       "speaker": "any",
-      "text": "la canasta de la andadera",
-      "reviewed": false
+      "text": "la canasta del andador",
+      "reviewed": true
     },
     {
       "id": "home-181",
       "en": "the walker tray",
       "speaker": "any",
-      "text": "la charola de la andadera",
-      "reviewed": false
+      "text": "la bandeja del andador",
+      "reviewed": true
     },
     {
       "id": "home-182",
@@ -1328,15 +1328,15 @@
       "id": "home-188",
       "en": "Is there a rail on both sides?",
       "speaker": "me",
-      "text": "¿Hay barandal de los dos lados?",
-      "reviewed": false
+      "text": "¿Hay baranda de los dos lados?",
+      "reviewed": true
     },
     {
       "id": "home-189",
       "en": "Is there a step into the shower?",
       "speaker": "me",
-      "text": "¿Hay un escalón para entrar a la regadera?",
-      "reviewed": false
+      "text": "¿Hay un escalón para entrar a la ducha?",
+      "reviewed": true
     },
     {
       "id": "home-190",
@@ -1357,9 +1357,9 @@
       "id": "home-192",
       "en": "Can you get on and off the toilet?",
       "speaker": "me",
-      "formal": "¿Puede sentarse y pararse del inodoro?",
-      "casual": "¿Puedes sentarte y pararte del inodoro?",
-      "reviewed": false
+      "formal": "¿Puede sentarse y levantarse del inodoro?",
+      "casual": "¿Puedes sentarte y levantarte del inodoro?",
+      "reviewed": true
     },
     {
       "id": "home-193",
@@ -1395,9 +1395,9 @@
       "id": "home-197",
       "en": "Does your walker fit through the door?",
       "speaker": "me",
-      "formal": "¿Cabe su andadera por la puerta?",
-      "casual": "¿Cabe tu andadera por la puerta?",
-      "reviewed": false
+      "formal": "¿Cabe su andador por la puerta?",
+      "casual": "¿Cabe tu andador por la puerta?",
+      "reviewed": true
     },
     {
       "id": "home-198",
@@ -1411,17 +1411,17 @@
       "id": "home-199",
       "en": "Move the rug out of the way",
       "speaker": "me",
-      "formal": "Quite el tapete del camino",
-      "casual": "Quita el tapete del camino",
-      "reviewed": false
+      "formal": "Quite la alfombra del camino",
+      "casual": "Quita la alfombra del camino",
+      "reviewed": true
     },
     {
       "id": "home-200",
       "en": "Tape down the edge of the rug",
       "speaker": "me",
-      "formal": "Pegue la orilla del tapete con cinta",
-      "casual": "Pega la orilla del tapete con cinta",
-      "reviewed": false
+      "formal": "Pegue la orilla de la alfombra con cinta",
+      "casual": "Pega la orilla de la alfombra con cinta",
+      "reviewed": true
     },
     {
       "id": "home-201",

@@ -14,7 +14,7 @@ const REGIONAL = {
   boleto: 'ticket (also billete / pasaje)', popote: 'straw (also pajita / sorbete)', cacahuate: 'peanut (also maní)', cacahuates: 'peanuts (also maní)',
   jitomate: 'tomato (also tomate)', elote: 'corn (also choclo / maíz)', agruras: 'heartburn (also acidez)', gripa: 'cold/flu (also gripe / resfriado)',
   banqueta: 'sidewalk (also acera / vereda)', chamarra: 'jacket (also chaqueta)', rastrillo: 'razor (also rasuradora / maquinilla)',
-  charola: 'tray (also bandeja)', excusado: 'toilet (also inodoro)', cómodo: 'bedpan (also chata / bacinilla)', ahorita: 'right now (Mexico)',
+  charola: 'tray (also bandeja)', excusado: 'toilet (also inodoro)', ahorita: 'right now (Mexico)',
   platicar: 'to chat (also conversar)', platícame: 'tell me (Mexico)', platíqueme: 'tell me (Mexico)', plática: 'conversation (also charla)',
   carro: 'car (also coche / auto)', rentar: 'to rent (also alquilar)', departamento: 'apartment (also apartamento)', pantuflas: 'slippers (also chanclas / zapatillas)',
   cubrebocas: 'face mask (also mascarilla / tapabocas)', piquete: 'prick / sting (Mexico)', sonda: 'catheter', suero: 'IV (also vía / venoclisis)',
@@ -54,7 +54,7 @@ for (const t of topics) {
     if (regional) flaggedPhrases++;
     lines.push([
       'Phrase', t.name, p.id, SPEAKER[p.speaker] ?? '', p.en, formal, casual,
-      regional, '', '', '',
+      regional, p.reviewed ? 'Y (reviewed)' : '', '', '',
     ].map(csv).join(','));
     phrases++;
   }

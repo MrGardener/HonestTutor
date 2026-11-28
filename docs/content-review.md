@@ -3,6 +3,8 @@
 The ready-made Spanish phrases (`src/data/seed/*.json`) must be checked by a **native Latin
 American Spanish speaker** before release, especially the health and physical therapy topics.
 
+**Round 1 (done):** the reviewer's changes (`docs/review/spanish-review-round1.csv`) replaced Mexico-only words with more widely understood ones (andador, ducha, interruptor, gafas, coche, encender, ponerse de pie, vía...). 165 phrases are now marked `reviewed: true`. Apply a future round with `node scripts/apply-review.cjs <file.csv> --write`.
+
 **Review spreadsheet:** [`docs/review/spanish-review.csv`](review/spanish-review.csv) lists every phrase (English beside formal and casual Spanish) and every single word with its English meaning. Open it in Google Sheets or Excel and fill in the "Correct? (Y/N)", "Suggested fix" and "Reviewer notes" columns. Rows with words that change between countries (regadera, apagador, andadera...) are marked in "Regional words to check"; start with those. Regenerate it after content changes with `node scripts/export-review.cjs`.
 
 For every phrase, check:

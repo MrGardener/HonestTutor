@@ -750,8 +750,8 @@
       "id": "body-102",
       "en": "the belly",
       "speaker": "any",
-      "text": "la panza",
-      "reviewed": false
+      "text": "el estómago",
+      "reviewed": true
     },
     {
       "id": "body-103",
@@ -1398,15 +1398,15 @@
       "id": "body-190",
       "en": "My neck is stiff",
       "speaker": "patient",
-      "text": "Tengo el cuello tieso",
-      "reviewed": false
+      "text": "Tengo el cuello rígido",
+      "reviewed": true
     },
     {
       "id": "body-191",
       "en": "My shoulder is stiff",
       "speaker": "patient",
-      "text": "Tengo el hombro tieso",
-      "reviewed": false
+      "text": "Tengo el hombro rígido",
+      "reviewed": true
     },
     {
       "id": "body-192",
@@ -1552,8 +1552,8 @@
       "id": "body-212",
       "en": "I can't turn my neck",
       "speaker": "patient",
-      "text": "No puedo voltear el cuello",
-      "reviewed": false
+      "text": "No puedo girar el cuello",
+      "reviewed": true
     },
     {
       "id": "body-213",

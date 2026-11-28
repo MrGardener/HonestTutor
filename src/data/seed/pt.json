@@ -246,9 +246,9 @@
       "id": "pt-16",
       "en": "Use the walker",
       "speaker": "me",
-      "formal": "Use la andadera",
-      "casual": "Usa la andadera",
-      "reviewed": false
+      "formal": "Use el andador",
+      "casual": "Usa el andador",
+      "reviewed": true
     },
     {
       "id": "pt-37",
@@ -262,17 +262,17 @@
       "id": "pt-38",
       "en": "Hold on to the rail",
       "speaker": "me",
-      "formal": "Agárrese del barandal",
-      "casual": "Agárrate del barandal",
-      "reviewed": false
+      "formal": "Agárrese de la baranda",
+      "casual": "Agárrate de la baranda",
+      "reviewed": true
     },
     {
       "id": "pt-39",
       "en": "Stand up straight",
       "speaker": "me",
-      "formal": "Párese derecho",
-      "casual": "Párate derecho",
-      "reviewed": false
+      "formal": "Póngase de pie derecho",
+      "casual": "Ponte de pie derecho",
+      "reviewed": true
     },
     {
       "id": "pt-40",
@@ -366,9 +366,9 @@
       "id": "pt-51",
       "en": "Don't hold your breath",
       "speaker": "me",
-      "formal": "No aguante la respiración",
-      "casual": "No aguantes la respiración",
-      "reviewed": false
+      "formal": "No contenga la respiración",
+      "casual": "No contengas la respiración",
+      "reviewed": true
     },
     {
       "id": "pt-13",
@@ -406,9 +406,9 @@
       "id": "pt-54",
       "en": "Turn onto your side",
       "speaker": "me",
-      "formal": "Voltéese de lado",
-      "casual": "Voltéate de lado",
-      "reviewed": false
+      "formal": "Gírese de lado",
+      "casual": "Gírate de lado",
+      "reviewed": true
     },
     {
       "id": "pt-55",
@@ -777,17 +777,17 @@
       "id": "pt-102",
       "en": "Scoot to the edge of the bed",
       "speaker": "me",
-      "formal": "Arrímese a la orilla de la cama",
-      "casual": "Arrímate a la orilla de la cama",
-      "reviewed": false
+      "formal": "Acérquese a la orilla de la cama",
+      "casual": "Acércate a la orilla de la cama",
+      "reviewed": true
     },
     {
       "id": "pt-103",
       "en": "Scoot forward in the chair",
       "speaker": "me",
-      "formal": "Arrímese hacia adelante en la silla",
-      "casual": "Arrímate hacia adelante en la silla",
-      "reviewed": false
+      "formal": "Acérquese hacia adelante en la silla",
+      "casual": "Acércate hacia adelante en la silla",
+      "reviewed": true
     },
     {
       "id": "pt-104",
@@ -816,17 +816,17 @@
       "id": "pt-107",
       "en": "Push up from the chair",
       "speaker": "me",
-      "formal": "Empújese de la silla para pararse",
-      "casual": "Empújate de la silla para pararte",
-      "reviewed": false
+      "formal": "Empújese de la silla para ponerse de pie",
+      "casual": "Empújate de la silla para ponerte de pie",
+      "reviewed": true
     },
     {
       "id": "pt-108",
       "en": "Don't pull on the walker to stand",
       "speaker": "me",
-      "formal": "No se jale de la andadera para pararse",
-      "casual": "No te jales de la andadera para pararte",
-      "reviewed": false
+      "formal": "No se tire del andador para ponerse de pie",
+      "casual": "No te tires del andador para ponerte de pie",
+      "reviewed": true
     },
     {
       "id": "pt-109",
@@ -864,9 +864,9 @@
       "id": "pt-113",
       "en": "Move the walker first",
       "speaker": "me",
-      "formal": "Mueva la andadera primero",
-      "casual": "Mueve la andadera primero",
-      "reviewed": false
+      "formal": "Mueva el andador primero",
+      "casual": "Mueve el andador primero",
+      "reviewed": true
     },
     {
       "id": "pt-114",
@@ -887,17 +887,17 @@
       "id": "pt-116",
       "en": "Stay inside the walker",
       "speaker": "me",
-      "formal": "Quédese dentro de la andadera",
-      "casual": "Quédate dentro de la andadera",
-      "reviewed": false
+      "formal": "Quédese dentro del andador",
+      "casual": "Quédate dentro del andador",
+      "reviewed": true
     },
     {
       "id": "pt-117",
       "en": "Keep all four legs of the walker on the floor",
       "speaker": "me",
-      "formal": "Mantenga las cuatro patas de la andadera en el piso",
-      "casual": "Mantén las cuatro patas de la andadera en el piso",
-      "reviewed": false
+      "formal": "Mantenga las cuatro patas del andador en el piso",
+      "casual": "Mantén las cuatro patas del andador en el piso",
+      "reviewed": true
     },
     {
       "id": "pt-118",
@@ -940,9 +940,9 @@
       "id": "pt-123",
       "en": "Hold the rail with both hands",
       "speaker": "me",
-      "formal": "Agárrese del barandal con las dos manos",
-      "casual": "Agárrate del barandal con las dos manos",
-      "reviewed": false
+      "formal": "Agárrese de la baranda con las dos manos",
+      "casual": "Agárrate de la baranda con las dos manos",
+      "reviewed": true
     },
     {
       "id": "pt-124",
@@ -1020,9 +1020,9 @@
       "id": "pt-133",
       "en": "Roll onto your side first",
       "speaker": "me",
-      "formal": "Primero voltéese de lado",
-      "casual": "Primero voltéate de lado",
-      "reviewed": false
+      "formal": "Primero gírese de lado",
+      "casual": "Primero gírate de lado",
+      "reviewed": true
     },
     {
       "id": "pt-134",
@@ -1156,33 +1156,33 @@
       "id": "pt-150",
       "en": "Stand on one leg",
       "speaker": "me",
-      "formal": "Párese en una pierna",
-      "casual": "Párate en una pierna",
-      "reviewed": false
+      "formal": "Póngase de pie en una pierna",
+      "casual": "Ponte de pie en una pierna",
+      "reviewed": true
     },
     {
       "id": "pt-151",
       "en": "Stand with your feet together",
       "speaker": "me",
-      "formal": "Párese con los pies juntos",
-      "casual": "Párate con los pies juntos",
-      "reviewed": false
+      "formal": "Póngase de pie con los pies juntos",
+      "casual": "Ponte de pie con los pies juntos",
+      "reviewed": true
     },
     {
       "id": "pt-152",
       "en": "Rise up on your toes",
       "speaker": "me",
-      "formal": "Párese de puntitas",
-      "casual": "Párate de puntitas",
-      "reviewed": false
+      "formal": "Póngase de pie de puntitas",
+      "casual": "Ponte de pie de puntitas",
+      "reviewed": true
     },
     {
       "id": "pt-153",
       "en": "Rock back on your heels",
       "speaker": "me",
-      "formal": "Párese sobre los talones",
-      "casual": "Párate sobre los talones",
-      "reviewed": false
+      "formal": "Póngase de pie sobre los talones",
+      "casual": "Ponte de pie sobre los talones",
+      "reviewed": true
     },
     {
       "id": "pt-154",
@@ -1196,9 +1196,9 @@
       "id": "pt-155",
       "en": "Pull the band",
       "speaker": "me",
-      "formal": "Jale la liga",
-      "casual": "Jala la liga",
-      "reviewed": false
+      "formal": "Tire la liga",
+      "casual": "Tira la liga",
+      "reviewed": true
     },
     {
       "id": "pt-156",
@@ -1252,17 +1252,17 @@
       "id": "pt-162",
       "en": "Turn your palm up",
       "speaker": "me",
-      "formal": "Voltee la palma hacia arriba",
-      "casual": "Voltea la palma hacia arriba",
-      "reviewed": false
+      "formal": "Gire la palma hacia arriba",
+      "casual": "Gira la palma hacia arriba",
+      "reviewed": true
     },
     {
       "id": "pt-163",
       "en": "Turn your palm down",
       "speaker": "me",
-      "formal": "Voltee la palma hacia abajo",
-      "casual": "Voltea la palma hacia abajo",
-      "reviewed": false
+      "formal": "Gire la palma hacia abajo",
+      "casual": "Gira la palma hacia abajo",
+      "reviewed": true
     },
     {
       "id": "pt-164",
@@ -1480,9 +1480,9 @@
       "id": "pt-191",
       "en": "Remove rugs at home",
       "speaker": "me",
-      "formal": "Quite los tapetes de su casa",
-      "casual": "Quita los tapetes de tu casa",
-      "reviewed": false
+      "formal": "Quite las alfombras de su casa",
+      "casual": "Quita las alfombras de tu casa",
+      "reviewed": true
     },
     {
       "id": "pt-192",
@@ -1496,9 +1496,9 @@
       "id": "pt-193",
       "en": "Keep the walker close to you",
       "speaker": "me",
-      "formal": "Tenga la andadera cerca",
-      "casual": "Ten la andadera cerca",
-      "reviewed": false
+      "formal": "Tenga el andador cerca",
+      "casual": "Ten el andador cerca",
+      "reviewed": true
     },
     {
       "id": "pt-194",
@@ -1559,8 +1559,8 @@
       "id": "pt-201",
       "en": "It's stiff",
       "speaker": "patient",
-      "text": "Está tieso",
-      "reviewed": false
+      "text": "Está rígido",
+      "reviewed": true
     },
     {
       "id": "pt-202",
@@ -1643,15 +1643,15 @@
       "id": "pt-213",
       "en": "I want to walk without the walker",
       "speaker": "patient",
-      "text": "Quiero caminar sin la andadera",
-      "reviewed": false
+      "text": "Quiero caminar sin el andador",
+      "reviewed": true
     },
     {
       "id": "pt-214",
       "en": "When can I drive again?",
       "speaker": "patient",
-      "text": "¿Cuándo puedo volver a manejar?",
-      "reviewed": false
+      "text": "¿Cuándo puedo volver a conducir?",
+      "reviewed": true
     }
   ]
 }

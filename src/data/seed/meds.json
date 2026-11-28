@@ -633,9 +633,9 @@
       "id": "meds-085",
       "en": "Don't drive after taking it",
       "speaker": "me",
-      "formal": "No maneje después de tomarla",
-      "casual": "No manejes después de tomarla",
-      "reviewed": false
+      "formal": "No conduzca después de tomarla",
+      "casual": "No conduzcas después de tomarla",
+      "reviewed": true
     },
     {
       "id": "meds-086",
@@ -1290,9 +1290,9 @@
       "id": "meds-169",
       "en": "Hold your breath for ten seconds",
       "speaker": "me",
-      "formal": "Aguante la respiración diez segundos",
-      "casual": "Aguanta la respiración diez segundos",
-      "reviewed": false
+      "formal": "Mantenga la respiración diez segundos",
+      "casual": "Mantén la respiración diez segundos",
+      "reviewed": true
     },
     {
       "id": "meds-170",
@@ -1354,9 +1354,9 @@
       "id": "meds-177",
       "en": "I'm going to give you medicine through the IV",
       "speaker": "me",
-      "formal": "Le voy a dar medicina por el suero",
-      "casual": "Te voy a dar medicina por el suero",
-      "reviewed": false
+      "formal": "Le voy a dar medicina por la vía",
+      "casual": "Te voy a dar medicina por la vía",
+      "reviewed": true
     },
     {
       "id": "meds-178",

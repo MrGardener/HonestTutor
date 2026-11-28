@@ -724,9 +724,9 @@
       "id": "everyday-101",
       "en": "Hurry up",
       "speaker": "any",
-      "formal": "Apúrese",
-      "casual": "Apúrate",
-      "reviewed": false
+      "formal": "Apresúrese",
+      "casual": "Apresúrate",
+      "reviewed": true
     },
     {
       "id": "everyday-102",
@@ -776,8 +776,8 @@
       "id": "everyday-108",
       "en": "I'll be right back",
       "speaker": "any",
-      "text": "Ahorita vuelvo",
-      "reviewed": false
+      "text": "Ahora mismo vuelvo",
+      "reviewed": true
     },
     {
       "id": "everyday-109",
@@ -1095,9 +1095,9 @@
       "id": "everyday-150",
       "en": "Turn on the light",
       "speaker": "any",
-      "formal": "Prenda la luz",
-      "casual": "Prende la luz",
-      "reviewed": false
+      "formal": "Encienda la luz",
+      "casual": "Enciende la luz",
+      "reviewed": true
     },
     {
       "id": "everyday-151",
@@ -1280,8 +1280,8 @@
       "id": "everyday-175",
       "en": "Right now",
       "speaker": "any",
-      "text": "Ahorita",
-      "reviewed": false
+      "text": "Ahora mismo",
+      "reviewed": true
     },
     {
       "id": "everyday-176",

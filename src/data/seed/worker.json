@@ -201,9 +201,9 @@
       "id": "worker-33",
       "en": "Can I have another blanket?",
       "speaker": "patient",
-      "formal": "¿Me puede dar otra cobija?",
-      "casual": "¿Me puedes dar otra cobija?",
-      "reviewed": false
+      "formal": "¿Me puede dar otra manta?",
+      "casual": "¿Me puedes dar otra manta?",
+      "reviewed": true
     },
     {
       "id": "worker-16",
@@ -231,8 +231,8 @@
       "id": "worker-18",
       "en": "I need my glasses",
       "speaker": "patient",
-      "text": "Necesito mis lentes",
-      "reviewed": false
+      "text": "Necesito mis gafas",
+      "reviewed": true
     },
     {
       "id": "worker-19",
@@ -685,22 +685,22 @@
       "id": "worker-095",
       "en": "I don't eat pork",
       "speaker": "patient",
-      "text": "No como puerco",
-      "reviewed": false
+      "text": "No como cerdo",
+      "reviewed": true
     },
     {
       "id": "worker-096",
       "en": "I need to go to the bathroom now",
       "speaker": "patient",
-      "text": "Necesito ir al baño ahorita",
-      "reviewed": false
+      "text": "Necesito ir al baño ahora mismo",
+      "reviewed": true
     },
     {
       "id": "worker-097",
       "en": "I need the bedpan",
       "speaker": "patient",
-      "text": "Necesito el cómodo",
-      "reviewed": false
+      "text": "Necesito el orinal de cama",
+      "reviewed": true
     },
     {
       "id": "worker-098",
@@ -763,8 +763,8 @@
       "id": "worker-106",
       "en": "I need my walker",
       "speaker": "patient",
-      "text": "Necesito mi andadera",
-      "reviewed": false
+      "text": "Necesito mi andador",
+      "reviewed": true
     },
     {
       "id": "worker-107",
@@ -791,9 +791,9 @@
       "id": "worker-110",
       "en": "Help me turn over",
       "speaker": "patient",
-      "formal": "Ayúdeme a voltearme",
-      "casual": "Ayúdame a voltearme",
-      "reviewed": false
+      "formal": "Ayúdeme a darme la vuelta",
+      "casual": "Ayúdame a darme la vuelta",
+      "reviewed": true
     },
     {
       "id": "worker-111",
@@ -829,15 +829,15 @@
       "id": "worker-115",
       "en": "The IV is beeping",
       "speaker": "patient",
-      "text": "El suero está pitando",
-      "reviewed": false
+      "text": "La vía está pitando",
+      "reviewed": true
     },
     {
       "id": "worker-116",
       "en": "My IV is leaking",
       "speaker": "patient",
-      "text": "Mi suero está goteando",
-      "reviewed": false
+      "text": "Mi vía está goteando",
+      "reviewed": true
     },
     {
       "id": "worker-117",
@@ -900,9 +900,9 @@
       "id": "worker-125",
       "en": "Please turn on the light",
       "speaker": "patient",
-      "formal": "Por favor, prenda la luz",
-      "casual": "Por favor, prende la luz",
-      "reviewed": false
+      "formal": "Por favor, encienda la luz",
+      "casual": "Por favor, enciende la luz",
+      "reviewed": true
     },
     {
       "id": "worker-126",
@@ -946,9 +946,9 @@
       "id": "worker-131",
       "en": "Can you hand me my glasses?",
       "speaker": "patient",
-      "formal": "¿Me pasa mis lentes?",
-      "casual": "¿Me pasas mis lentes?",
-      "reviewed": false
+      "formal": "¿Me pasa mis gafas?",
+      "casual": "¿Me pasas mis gafas?",
+      "reviewed": true
     },
     {
       "id": "worker-132",
@@ -1297,8 +1297,8 @@
       "id": "worker-180",
       "en": "I need my reading glasses",
       "speaker": "patient",
-      "text": "Necesito mis lentes para leer",
-      "reviewed": false
+      "text": "Necesito mis gafas para leer",
+      "reviewed": true
     },
     {
       "id": "worker-181",

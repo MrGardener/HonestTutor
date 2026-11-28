@@ -494,8 +494,8 @@
       "id": "food-070",
       "en": "Fried eggs",
       "speaker": "any",
-      "text": "huevos estrellados",
-      "reviewed": false
+      "text": "huevos fritos",
+      "reviewed": true
     },
     {
       "id": "food-071",
@@ -515,8 +515,8 @@
       "id": "food-073",
       "en": "Pork",
       "speaker": "any",
-      "text": "el puerco",
-      "reviewed": false
+      "text": "el cerdo",
+      "reviewed": true
     },
     {
       "id": "food-074",
@@ -676,8 +676,8 @@
       "id": "food-096",
       "en": "Tomato",
       "speaker": "any",
-      "text": "el jitomate",
-      "reviewed": false
+      "text": "el tomate",
+      "reviewed": true
     },
     {
       "id": "food-097",
@@ -718,8 +718,8 @@
       "id": "food-102",
       "en": "Corn",
       "speaker": "any",
-      "text": "el elote",
-      "reviewed": false
+      "text": "el maíz",
+      "reviewed": true
     },
     {
       "id": "food-103",
@@ -837,8 +837,8 @@
       "id": "food-119",
       "en": "A straw, please",
       "speaker": "any",
-      "text": "Un popote, por favor",
-      "reviewed": false
+      "text": "Una pajita, por favor",
+      "reviewed": true
     },
     {
       "id": "food-120",
@@ -1438,8 +1438,8 @@
       "id": "food-202",
       "en": "Peanut butter",
       "speaker": "any",
-      "text": "la crema de cacahuate",
-      "reviewed": false
+      "text": "la crema de maní",
+      "reviewed": true
     },
     {
       "id": "food-203",

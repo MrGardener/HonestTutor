@@ -117,22 +117,22 @@
       "id": "travel-05",
       "en": "A ticket to downtown, please",
       "speaker": "any",
-      "text": "Un boleto al centro, por favor",
-      "reviewed": false
+      "text": "Un billete al centro, por favor",
+      "reviewed": true
     },
     {
       "id": "travel-23",
       "en": "One ticket, please",
       "speaker": "any",
-      "text": "Un boleto, por favor",
-      "reviewed": false
+      "text": "Un billete, por favor",
+      "reviewed": true
     },
     {
       "id": "travel-24",
       "en": "Where can I buy a ticket?",
       "speaker": "any",
-      "text": "¿Dónde puedo comprar un boleto?",
-      "reviewed": false
+      "text": "¿Dónde puedo comprar un billete?",
+      "reviewed": true
     },
     {
       "id": "travel-06",
@@ -282,9 +282,9 @@
       "id": "travel-40",
       "en": "Please drive slower",
       "speaker": "any",
-      "formal": "Por favor, maneje más despacio",
-      "casual": "Por favor, maneja más despacio",
-      "reviewed": false
+      "formal": "Por favor, conduzca más despacio",
+      "casual": "Por favor, conduce más despacio",
+      "reviewed": true
     },
     {
       "id": "travel-41",
@@ -332,8 +332,8 @@
       "id": "travel-46",
       "en": "A round-trip ticket, please",
       "speaker": "any",
-      "text": "Un boleto de ida y vuelta, por favor",
-      "reviewed": false
+      "text": "Un billete de ida y vuelta, por favor",
+      "reviewed": true
     },
     {
       "id": "travel-47",
@@ -374,8 +374,8 @@
       "id": "travel-52",
       "en": "I'd like to rent a car",
       "speaker": "any",
-      "text": "Quisiera rentar un carro",
-      "reviewed": false
+      "text": "Quisiera alquilar un coche",
+      "reviewed": true
     },
     {
       "id": "travel-053",
@@ -445,8 +445,8 @@
       "id": "travel-062",
       "en": "Is it on foot or by car?",
       "speaker": "any",
-      "text": "¿Es a pie o en carro?",
-      "reviewed": false
+      "text": "¿Es a pie o en coche?",
+      "reviewed": true
     },
     {
       "id": "travel-063",
@@ -715,9 +715,9 @@
       "id": "travel-099",
       "en": "Please turn on the meter",
       "speaker": "any",
-      "formal": "Por favor, prenda el taxímetro",
-      "casual": "Por favor, prende el taxímetro",
-      "reviewed": false
+      "formal": "Por favor, encienda el taxímetro",
+      "casual": "Por favor, enciende el taxímetro",
+      "reviewed": true
     },
     {
       "id": "travel-100",
@@ -760,17 +760,17 @@
       "id": "travel-105",
       "en": "Can you help me get in the car?",
       "speaker": "any",
-      "formal": "¿Me ayuda a subirme al carro?",
-      "casual": "¿Me ayudas a subirme al carro?",
-      "reviewed": false
+      "formal": "¿Me ayuda a subirme al coche?",
+      "casual": "¿Me ayudas a subirme al coche?",
+      "reviewed": true
     },
     {
       "id": "travel-106",
       "en": "Can you help me get out of the car?",
       "speaker": "any",
-      "formal": "¿Me ayuda a bajarme del carro?",
-      "casual": "¿Me ayudas a bajarme del carro?",
-      "reviewed": false
+      "formal": "¿Me ayuda a bajarme del coche?",
+      "casual": "¿Me ayudas a bajarme del coche?",
+      "reviewed": true
     },
     {
       "id": "travel-107",
@@ -839,8 +839,8 @@
       "id": "travel-116",
       "en": "Here is my ticket",
       "speaker": "any",
-      "text": "Aquí está mi boleto",
-      "reviewed": false
+      "text": "Aquí está mi billete",
+      "reviewed": true
     },
     {
       "id": "travel-117",
@@ -1248,15 +1248,15 @@
       "id": "travel-174",
       "en": "My car broke down",
       "speaker": "any",
-      "text": "Se me descompuso el carro",
-      "reviewed": false
+      "text": "Se me descompuso el coche",
+      "reviewed": true
     },
     {
       "id": "travel-175",
       "en": "I have a flat tire",
       "speaker": "any",
-      "text": "Se me ponchó una llanta",
-      "reviewed": false
+      "text": "Se me pinchó un neumático",
+      "reviewed": true
     },
     {
       "id": "travel-176",
@@ -1340,8 +1340,8 @@
       "id": "travel-187",
       "en": "I don't have a car",
       "speaker": "any",
-      "text": "No tengo carro",
-      "reviewed": false
+      "text": "No tengo coche",
+      "reviewed": true
     },
     {
       "id": "travel-188",
@@ -1413,8 +1413,8 @@
       "id": "travel-197",
       "en": "the car",
       "speaker": "any",
-      "text": "el carro",
-      "reviewed": false
+      "text": "el coche",
+      "reviewed": true
     },
     {
       "id": "travel-198",
@@ -1455,8 +1455,8 @@
       "id": "travel-203",
       "en": "the ticket",
       "speaker": "any",
-      "text": "el boleto",
-      "reviewed": false
+      "text": "el billete",
+      "reviewed": true
     }
   ]
 }

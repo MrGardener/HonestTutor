@@ -332,8 +332,8 @@
       "id": "smalltalk-43",
       "en": "That's funny",
       "speaker": "any",
-      "text": "Qué chistoso",
-      "reviewed": false
+      "text": "Qué gracioso",
+      "reviewed": true
     },
     {
       "id": "smalltalk-44",
@@ -1072,9 +1072,9 @@
       "id": "smalltalk-139",
       "en": "I like your glasses",
       "speaker": "any",
-      "formal": "Me gustan sus lentes",
-      "casual": "Me gustan tus lentes",
-      "reviewed": false
+      "formal": "Me gustan sus gafas",
+      "casual": "Me gustan tus gafas",
+      "reviewed": true
     },
     {
       "id": "smalltalk-140",
@@ -1119,9 +1119,9 @@
       "id": "smalltalk-145",
       "en": "You are very funny",
       "speaker": "any",
-      "formal": "Es muy chistoso",
-      "casual": "Eres muy chistoso",
-      "reviewed": false
+      "formal": "Es muy gracioso",
+      "casual": "Eres muy gracioso",
+      "reviewed": true
     },
     {
       "id": "smalltalk-146",
@@ -1159,32 +1159,32 @@
       "id": "smalltalk-150",
       "en": "I enjoy talking with you",
       "speaker": "any",
-      "formal": "Me gusta platicar con usted",
-      "casual": "Me gusta platicar contigo",
-      "reviewed": false
+      "formal": "Me gusta conversar con usted",
+      "casual": "Me gusta conversar contigo",
+      "reviewed": true
     },
     {
       "id": "smalltalk-151",
       "en": "Thank you for the conversation",
       "speaker": "any",
-      "text": "Gracias por la plática",
-      "reviewed": false
+      "text": "Gracias por la conversación",
+      "reviewed": true
     },
     {
       "id": "smalltalk-152",
       "en": "Tell me about your family",
       "speaker": "any",
-      "formal": "Platíqueme de su familia",
-      "casual": "Platícame de tu familia",
-      "reviewed": false
+      "formal": "Hábleme de su familia",
+      "casual": "Háblame de tu familia",
+      "reviewed": true
     },
     {
       "id": "smalltalk-153",
       "en": "Tell me about your hometown",
       "speaker": "any",
-      "formal": "Platíqueme de su pueblo",
-      "casual": "Platícame de tu pueblo",
-      "reviewed": false
+      "formal": "Hábleme de su pueblo",
+      "casual": "Háblame de tu pueblo",
+      "reviewed": true
     },
     {
       "id": "smalltalk-154",

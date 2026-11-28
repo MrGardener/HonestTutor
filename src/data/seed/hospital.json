@@ -184,9 +184,9 @@
       "id": "hospital-024",
       "en": "You are going for an X-ray",
       "speaker": "me",
-      "formal": "Lo llevan a sacarle una radiografía",
-      "casual": "Te llevan a sacarte una radiografía",
-      "reviewed": false
+      "formal": "Lo llevan a hacerle una radiografía",
+      "casual": "Te llevan a hacerte una radiografía",
+      "reviewed": true
     },
     {
       "id": "hospital-025",
@@ -239,9 +239,9 @@
       "id": "hospital-031",
       "en": "Remove your glasses",
       "speaker": "me",
-      "formal": "Quítese los lentes",
-      "casual": "Quítate los lentes",
-      "reviewed": false
+      "formal": "Quítese las gafas",
+      "casual": "Quítate las gafas",
+      "reviewed": true
     },
     {
       "id": "hospital-032",
@@ -727,17 +727,17 @@
       "id": "hospital-094",
       "en": "You need a walker at home",
       "speaker": "me",
-      "formal": "Necesita andadera en casa",
-      "casual": "Necesitas andadera en casa",
-      "reviewed": false
+      "formal": "Necesita andador en casa",
+      "casual": "Necesitas andador en casa",
+      "reviewed": true
     },
     {
       "id": "hospital-095",
       "en": "You need a shower chair",
       "speaker": "me",
-      "formal": "Necesita una silla para la regadera",
-      "casual": "Necesitas una silla para la regadera",
-      "reviewed": false
+      "formal": "Necesita una silla para la ducha",
+      "casual": "Necesitas una silla para la ducha",
+      "reviewed": true
     },
     {
       "id": "hospital-096",
@@ -902,9 +902,9 @@
       "id": "hospital-116",
       "en": "Don't drive for two weeks",
       "speaker": "me",
-      "formal": "No maneje por dos semanas",
-      "casual": "No manejes por dos semanas",
-      "reviewed": false
+      "formal": "No conduzca por dos semanas",
+      "casual": "No conduzcas por dos semanas",
+      "reviewed": true
     },
     {
       "id": "hospital-117",
@@ -1213,9 +1213,9 @@
       "id": "hospital-155",
       "en": "Are you in pain right now?",
       "speaker": "me",
-      "formal": "¿Tiene dolor ahorita?",
-      "casual": "¿Tienes dolor ahorita?",
-      "reviewed": false
+      "formal": "¿Tiene dolor ahora mismo?",
+      "casual": "¿Tienes dolor ahora mismo?",
+      "reviewed": true
     },
     {
       "id": "hospital-156",
@@ -1306,9 +1306,9 @@
       "id": "hospital-167",
       "en": "Use the walker in the hallway",
       "speaker": "me",
-      "formal": "Use la andadera en el pasillo",
-      "casual": "Usa la andadera en el pasillo",
-      "reviewed": false
+      "formal": "Use el andador en el pasillo",
+      "casual": "Usa el andador en el pasillo",
+      "reviewed": true
     },
     {
       "id": "hospital-168",
@@ -1353,9 +1353,9 @@
       "id": "hospital-173",
       "en": "The lab will come to draw blood",
       "speaker": "me",
-      "formal": "El laboratorio va a venir a sacarle sangre",
-      "casual": "El laboratorio va a venir a sacarte sangre",
-      "reviewed": false
+      "formal": "El laboratorio va a venir a extraerle sangre",
+      "casual": "El laboratorio va a venir a extraerte sangre",
+      "reviewed": true
     },
     {
       "id": "hospital-174",
@@ -1478,8 +1478,8 @@
       "id": "hospital-190",
       "en": "When can I drive?",
       "speaker": "patient",
-      "text": "¿Cuándo puedo manejar?",
-      "reviewed": false
+      "text": "¿Cuándo puedo conducir?",
+      "reviewed": true
     },
     {
       "id": "hospital-191",

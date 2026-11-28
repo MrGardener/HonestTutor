@@ -214,9 +214,9 @@
       "id": "nursing-027",
       "en": "Take a deep breath and hold it",
       "speaker": "me",
-      "formal": "Respire hondo y aguante",
-      "casual": "Respira hondo y aguanta",
-      "reviewed": false
+      "formal": "Respire hondo y mantenga la respiración",
+      "casual": "Respira hondo y mantén la respiración",
+      "reviewed": true
     },
     {
       "id": "nursing-028",
@@ -246,17 +246,17 @@
       "id": "nursing-031",
       "en": "You will feel a small pinch",
       "speaker": "me",
-      "formal": "Va a sentir un piquete",
-      "casual": "Vas a sentir un piquete",
-      "reviewed": false
+      "formal": "Va a sentir un pinchazo",
+      "casual": "Vas a sentir un pinchazo",
+      "reviewed": true
     },
     {
       "id": "nursing-032",
       "en": "I need to draw blood",
       "speaker": "me",
-      "formal": "Necesito sacarle sangre",
-      "casual": "Necesito sacarte sangre",
-      "reviewed": false
+      "formal": "Necesito extraerle sangre",
+      "casual": "Necesito extraerte sangre",
+      "reviewed": true
     },
     {
       "id": "nursing-033",
@@ -294,9 +294,9 @@
       "id": "nursing-037",
       "en": "I'm going to put in an IV",
       "speaker": "me",
-      "formal": "Le voy a poner un suero",
-      "casual": "Te voy a poner un suero",
-      "reviewed": false
+      "formal": "Le voy a poner una vía",
+      "casual": "Te voy a poner una vía",
+      "reviewed": true
     },
     {
       "id": "nursing-038",
@@ -309,17 +309,17 @@
       "id": "nursing-039",
       "en": "Does the IV hurt?",
       "speaker": "me",
-      "formal": "¿Le duele el suero?",
-      "casual": "¿Te duele el suero?",
-      "reviewed": false
+      "formal": "¿Le duele la vía?",
+      "casual": "¿Te duele la vía?",
+      "reviewed": true
     },
     {
       "id": "nursing-040",
       "en": "Don't pull on the tube",
       "speaker": "me",
-      "formal": "No jale el tubo",
-      "casual": "No jales el tubo",
-      "reviewed": false
+      "formal": "No tire el tubo",
+      "casual": "No tires el tubo",
+      "reviewed": true
     },
     {
       "id": "nursing-041",
@@ -356,8 +356,8 @@
       "id": "nursing-045",
       "en": "I'll be right back",
       "speaker": "me",
-      "text": "Ahorita regreso",
-      "reviewed": false
+      "text": "Ahora mismo regreso",
+      "reviewed": true
     },
     {
       "id": "nursing-046",
@@ -456,9 +456,9 @@
       "id": "nursing-058",
       "en": "Do you need the bedpan?",
       "speaker": "me",
-      "formal": "¿Necesita el cómodo?",
-      "casual": "¿Necesitas el cómodo?",
-      "reviewed": false
+      "formal": "¿Necesita el orinal de cama?",
+      "casual": "¿Necesitas el orinal de cama?",
+      "reviewed": true
     },
     {
       "id": "nursing-059",
@@ -558,8 +558,8 @@
       "id": "nursing-071",
       "en": "The bed rails will stay up",
       "speaker": "me",
-      "text": "Los barandales de la cama se quedan arriba",
-      "reviewed": false
+      "text": "Las barandas de la cama se quedan arriba",
+      "reviewed": true
     },
     {
       "id": "nursing-072",
@@ -579,9 +579,9 @@
       "id": "nursing-074",
       "en": "I'm going to turn you",
       "speaker": "me",
-      "formal": "Lo voy a voltear",
-      "casual": "Te voy a voltear",
-      "reviewed": false
+      "formal": "Lo voy a girar",
+      "casual": "Te voy a girar",
+      "reviewed": true
     },
     {
       "id": "nursing-075",
@@ -595,17 +595,17 @@
       "id": "nursing-076",
       "en": "Roll toward me",
       "speaker": "me",
-      "formal": "Voltéese hacia mí",
-      "casual": "Voltéate hacia mí",
-      "reviewed": false
+      "formal": "Gírese hacia mí",
+      "casual": "Gírate hacia mí",
+      "reviewed": true
     },
     {
       "id": "nursing-077",
       "en": "Roll away from me",
       "speaker": "me",
-      "formal": "Voltéese hacia el otro lado",
-      "casual": "Voltéate hacia el otro lado",
-      "reviewed": false
+      "formal": "Gírese hacia el otro lado",
+      "casual": "Gírate hacia el otro lado",
+      "reviewed": true
     },
     {
       "id": "nursing-078",
@@ -893,9 +893,9 @@
       "id": "nursing-115",
       "en": "Please wear a mask",
       "speaker": "me",
-      "formal": "Por favor, use cubrebocas",
-      "casual": "Por favor, usa cubrebocas",
-      "reviewed": false
+      "formal": "Por favor, use mascarilla",
+      "casual": "Por favor, usa mascarilla",
+      "reviewed": true
     },
     {
       "id": "nursing-116",
@@ -909,8 +909,8 @@
       "id": "nursing-117",
       "en": "Visitors must wear a gown and mask",
       "speaker": "me",
-      "text": "Las visitas tienen que usar bata y cubrebocas",
-      "reviewed": false
+      "text": "Las visitas tienen que usar bata y mascarilla",
+      "reviewed": true
     },
     {
       "id": "nursing-118",
@@ -1145,9 +1145,9 @@
       "id": "nursing-147",
       "en": "Do you want the TV on?",
       "speaker": "me",
-      "formal": "¿Quiere que prenda la tele?",
-      "casual": "¿Quieres que prenda la tele?",
-      "reviewed": false
+      "formal": "¿Quiere que encienda la tele?",
+      "casual": "¿Quieres que encienda la tele?",
+      "reviewed": true
     },
     {
       "id": "nursing-148",
@@ -1315,9 +1315,9 @@
       "id": "nursing-169",
       "en": "I'm going to take out the IV",
       "speaker": "me",
-      "formal": "Le voy a quitar el suero",
-      "casual": "Te voy a quitar el suero",
-      "reviewed": false
+      "formal": "Le voy a quitar la vía",
+      "casual": "Te voy a quitar la vía",
+      "reviewed": true
     },
     {
       "id": "nursing-170",
@@ -1616,16 +1616,16 @@
       "id": "nursing-208",
       "en": "I'm cold, can I have a blanket?",
       "speaker": "patient",
-      "formal": "Tengo frío, ¿me da una cobija?",
-      "casual": "Tengo frío, ¿me das una cobija?",
-      "reviewed": false
+      "formal": "Tengo frío, ¿me da una manta?",
+      "casual": "Tengo frío, ¿me das una manta?",
+      "reviewed": true
     },
     {
       "id": "nursing-209",
       "en": "My IV hurts",
       "speaker": "patient",
-      "text": "Me duele el suero",
-      "reviewed": false
+      "text": "Me duele la vía",
+      "reviewed": true
     },
     {
       "id": "nursing-210",
