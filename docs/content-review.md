@@ -29,6 +29,7 @@ When a phrase is checked, set `"reviewed": true` on it in the JSON file.
 | pt.json | 214 | ☐ |
 | body.json | 216 | ☐ |
 | home.json | 206 | ☐ |
+| equipment.json | 326 | ☐ |
 | nursing.json | 211 | ☐ |
 | doctor.json | 206 | ☐ |
 | meds.json | 203 | ☐ |

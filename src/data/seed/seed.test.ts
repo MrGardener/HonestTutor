@@ -10,6 +10,7 @@ describe('seed content', () => {
       'Physical therapy tasks & questions',
       'Body parts',
       'Around the house',
+      'Medical equipment in care facilities',
       'Nursing care & vital signs',
       "Doctor's exam & medical history",
       'Medications',

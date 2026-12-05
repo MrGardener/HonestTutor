@@ -1,0 +1,2399 @@
+{
+  "id": "equipment",
+  "seedVersion": 1,
+  "phrases": [
+    {
+      "id": "equipment-001",
+      "en": "the wheelchair",
+      "speaker": "any",
+      "text": "la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-002",
+      "en": "the wheelchair brakes",
+      "speaker": "any",
+      "text": "los frenos de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-003",
+      "en": "the footrests",
+      "speaker": "any",
+      "text": "los reposapiés",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-004",
+      "en": "the leg rests",
+      "speaker": "any",
+      "text": "los reposapiernas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-005",
+      "en": "the armrests",
+      "speaker": "any",
+      "text": "los reposabrazos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-006",
+      "en": "the wheelchair cushion",
+      "speaker": "any",
+      "text": "el cojín de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-007",
+      "en": "the anti-tippers",
+      "speaker": "any",
+      "text": "los antivuelcos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-008",
+      "en": "the push handles",
+      "speaker": "any",
+      "text": "las empuñaduras de empuje",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-009",
+      "en": "the wheelchair seat belt",
+      "speaker": "any",
+      "text": "el cinturón de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-010",
+      "en": "the wheelchair tray",
+      "speaker": "any",
+      "text": "la bandeja de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-011",
+      "en": "the wheelchair wheels",
+      "speaker": "any",
+      "text": "las ruedas de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-012",
+      "en": "the power wheelchair",
+      "speaker": "any",
+      "text": "la silla de ruedas eléctrica",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-013",
+      "en": "the transport chair",
+      "speaker": "any",
+      "text": "la silla de transporte",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-014",
+      "en": "the geri chair",
+      "speaker": "any",
+      "text": "la silla geriátrica",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-015",
+      "en": "the recliner",
+      "speaker": "any",
+      "text": "el sillón reclinable",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-016",
+      "en": "the walker",
+      "speaker": "any",
+      "text": "el andador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-017",
+      "en": "the front-wheeled walker",
+      "speaker": "any",
+      "text": "el andador con ruedas delanteras",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-018",
+      "en": "the rollator with a seat",
+      "speaker": "any",
+      "text": "el andador con ruedas y asiento",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-019",
+      "en": "the walker glides",
+      "speaker": "any",
+      "text": "los deslizadores del andador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-020",
+      "en": "the tennis balls on the walker",
+      "speaker": "any",
+      "text": "las pelotas de tenis del andador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-021",
+      "en": "the cane",
+      "speaker": "any",
+      "text": "el bastón",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-022",
+      "en": "the single-point cane",
+      "speaker": "any",
+      "text": "el bastón de un solo punto",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-023",
+      "en": "the quad cane",
+      "speaker": "any",
+      "text": "el bastón de cuatro puntas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-024",
+      "en": "the crutches",
+      "speaker": "any",
+      "text": "las muletas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-025",
+      "en": "the gait belt",
+      "speaker": "any",
+      "text": "el cinturón de marcha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-026",
+      "en": "the mechanical lift",
+      "speaker": "any",
+      "text": "la grúa de elevación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-027",
+      "en": "the Hoyer lift",
+      "speaker": "any",
+      "text": "la grúa Hoyer",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-028",
+      "en": "the lift sling",
+      "speaker": "any",
+      "text": "el arnés de la grúa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-029",
+      "en": "the sit-to-stand lift",
+      "speaker": "any",
+      "text": "la grúa de bipedestación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-030",
+      "en": "the transfer board",
+      "speaker": "any",
+      "text": "la tabla de transferencia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-031",
+      "en": "the slide board",
+      "speaker": "any",
+      "text": "la tabla deslizante",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-032",
+      "en": "the slide sheet",
+      "speaker": "any",
+      "text": "la sábana deslizante",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-033",
+      "en": "the pivot disc",
+      "speaker": "any",
+      "text": "el disco giratorio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-034",
+      "en": "the trapeze bar",
+      "speaker": "any",
+      "text": "el trapecio de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-035",
+      "en": "the hospital bed",
+      "speaker": "any",
+      "text": "la cama de hospital",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-036",
+      "en": "the bed controls",
+      "speaker": "any",
+      "text": "los controles de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-037",
+      "en": "the head of the bed",
+      "speaker": "any",
+      "text": "la cabecera de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-038",
+      "en": "the foot of the bed",
+      "speaker": "any",
+      "text": "el pie de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-039",
+      "en": "the bed rails",
+      "speaker": "any",
+      "text": "las barandas de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-040",
+      "en": "the half rails",
+      "speaker": "any",
+      "text": "las medias barandas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-041",
+      "en": "the low bed",
+      "speaker": "any",
+      "text": "la cama baja",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-042",
+      "en": "the floor mat",
+      "speaker": "any",
+      "text": "la colchoneta de suelo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-043",
+      "en": "the bed alarm",
+      "speaker": "any",
+      "text": "la alarma de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-044",
+      "en": "the chair alarm",
+      "speaker": "any",
+      "text": "la alarma de la silla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-045",
+      "en": "the pressure-relieving mattress",
+      "speaker": "any",
+      "text": "el colchón antiescaras",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-046",
+      "en": "the air mattress",
+      "speaker": "any",
+      "text": "el colchón de aire",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-047",
+      "en": "the mattress cover",
+      "speaker": "any",
+      "text": "el protector del colchón",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-048",
+      "en": "the overbed table",
+      "speaker": "any",
+      "text": "la mesa de cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-049",
+      "en": "the positioning wedge",
+      "speaker": "any",
+      "text": "la cuña de posicionamiento",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-050",
+      "en": "the pillows",
+      "speaker": "any",
+      "text": "las almohadas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-051",
+      "en": "the body pillow",
+      "speaker": "any",
+      "text": "la almohada larga",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-052",
+      "en": "the heel protectors",
+      "speaker": "any",
+      "text": "los protectores de talón",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-053",
+      "en": "the heel boots",
+      "speaker": "any",
+      "text": "las botas antiescaras",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-054",
+      "en": "the blanket",
+      "speaker": "any",
+      "text": "la manta",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-055",
+      "en": "the sheets",
+      "speaker": "any",
+      "text": "las sábanas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-056",
+      "en": "the nightstand",
+      "speaker": "any",
+      "text": "la mesita de noche",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-057",
+      "en": "the shower chair",
+      "speaker": "any",
+      "text": "la silla de ducha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-058",
+      "en": "the shower bench",
+      "speaker": "any",
+      "text": "el banco de ducha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-059",
+      "en": "the tub transfer bench",
+      "speaker": "any",
+      "text": "el banco de transferencia para la bañera",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-060",
+      "en": "the shower trolley",
+      "speaker": "any",
+      "text": "la camilla de ducha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-061",
+      "en": "the handheld shower",
+      "speaker": "any",
+      "text": "la ducha de mano",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-062",
+      "en": "the grab bars",
+      "speaker": "any",
+      "text": "las barras de apoyo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-063",
+      "en": "the raised toilet seat",
+      "speaker": "any",
+      "text": "el asiento elevado para el inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-064",
+      "en": "the toilet safety frame",
+      "speaker": "any",
+      "text": "el marco de seguridad del inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-065",
+      "en": "the bedside commode",
+      "speaker": "any",
+      "text": "el inodoro portátil",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-066",
+      "en": "the bedpan",
+      "speaker": "any",
+      "text": "el orinal de cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-067",
+      "en": "the fracture bedpan",
+      "speaker": "any",
+      "text": "el orinal de cama para fracturas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-068",
+      "en": "the urinal",
+      "speaker": "any",
+      "text": "el urinario",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-069",
+      "en": "the incontinence briefs",
+      "speaker": "any",
+      "text": "los pañales para adultos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-070",
+      "en": "the disposable underwear",
+      "speaker": "any",
+      "text": "la ropa interior desechable",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-071",
+      "en": "the bed pads",
+      "speaker": "any",
+      "text": "los empapadores",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-072",
+      "en": "the wipes",
+      "speaker": "any",
+      "text": "las toallitas húmedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-073",
+      "en": "the barrier cream",
+      "speaker": "any",
+      "text": "la crema protectora",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-074",
+      "en": "the gloves",
+      "speaker": "any",
+      "text": "los guantes",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-075",
+      "en": "the laundry hamper",
+      "speaker": "any",
+      "text": "el cesto de la ropa sucia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-076",
+      "en": "the linen cart",
+      "speaker": "any",
+      "text": "el carrito de la ropa de cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-077",
+      "en": "the washcloth",
+      "speaker": "any",
+      "text": "el paño de baño",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-078",
+      "en": "the towel",
+      "speaker": "any",
+      "text": "la toalla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-079",
+      "en": "the bathroom sink",
+      "speaker": "any",
+      "text": "el lavamanos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-080",
+      "en": "the toilet paper",
+      "speaker": "any",
+      "text": "el papel higiénico",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-081",
+      "en": "the non-slip bath mat",
+      "speaker": "any",
+      "text": "la alfombra antideslizante del baño",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-082",
+      "en": "the oxygen concentrator",
+      "speaker": "any",
+      "text": "el concentrador de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-083",
+      "en": "the oxygen tank",
+      "speaker": "any",
+      "text": "el tanque de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-084",
+      "en": "the nasal cannula",
+      "speaker": "any",
+      "text": "la cánula nasal",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-085",
+      "en": "the oxygen mask",
+      "speaker": "any",
+      "text": "la mascarilla de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-086",
+      "en": "the oxygen tubing",
+      "speaker": "any",
+      "text": "el tubo de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-087",
+      "en": "the humidifier bottle",
+      "speaker": "any",
+      "text": "el frasco humidificador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-088",
+      "en": "the nebulizer",
+      "speaker": "any",
+      "text": "el nebulizador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-089",
+      "en": "the inhaler with a spacer",
+      "speaker": "any",
+      "text": "el inhalador con cámara espaciadora",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-090",
+      "en": "the CPAP machine",
+      "speaker": "any",
+      "text": "la máquina CPAP",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-091",
+      "en": "the suction machine",
+      "speaker": "any",
+      "text": "el aspirador de secreciones",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-092",
+      "en": "the incentive spirometer",
+      "speaker": "any",
+      "text": "el espirómetro incentivo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-093",
+      "en": "the blood pressure cuff",
+      "speaker": "any",
+      "text": "el manguito de presión arterial",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-094",
+      "en": "the pulse oximeter",
+      "speaker": "any",
+      "text": "el oxímetro de pulso",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-095",
+      "en": "the thermometer",
+      "speaker": "any",
+      "text": "el termómetro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-096",
+      "en": "the glucometer",
+      "speaker": "any",
+      "text": "el glucómetro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-097",
+      "en": "the test strips",
+      "speaker": "any",
+      "text": "las tiras reactivas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-098",
+      "en": "the lancet",
+      "speaker": "any",
+      "text": "la lanceta",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-099",
+      "en": "the scale",
+      "speaker": "any",
+      "text": "la báscula",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-100",
+      "en": "the wheelchair scale",
+      "speaker": "any",
+      "text": "la báscula para sillas de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-101",
+      "en": "the call light",
+      "speaker": "any",
+      "text": "la luz de llamada",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-102",
+      "en": "the call button",
+      "speaker": "any",
+      "text": "el botón de llamada",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-103",
+      "en": "the stethoscope",
+      "speaker": "any",
+      "text": "el estetoscopio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-104",
+      "en": "the feeding tube",
+      "speaker": "any",
+      "text": "la sonda de alimentación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-105",
+      "en": "the G-tube",
+      "speaker": "any",
+      "text": "la sonda de gastrostomía",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-106",
+      "en": "the feeding pump",
+      "speaker": "any",
+      "text": "la bomba de alimentación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-107",
+      "en": "the syringe",
+      "speaker": "any",
+      "text": "la jeringa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-108",
+      "en": "the IV",
+      "speaker": "any",
+      "text": "la vía",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-109",
+      "en": "the IV pole",
+      "speaker": "any",
+      "text": "el portasueros",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-110",
+      "en": "the IV pump",
+      "speaker": "any",
+      "text": "la bomba de infusión",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-111",
+      "en": "the pill crusher",
+      "speaker": "any",
+      "text": "el triturador de pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-112",
+      "en": "the pill cup",
+      "speaker": "any",
+      "text": "el vasito de pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-113",
+      "en": "the pill organizer",
+      "speaker": "any",
+      "text": "el pastillero",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-114",
+      "en": "the medication cart",
+      "speaker": "any",
+      "text": "el carrito de medicamentos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-115",
+      "en": "the thickened liquids",
+      "speaker": "any",
+      "text": "los líquidos espesados",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-116",
+      "en": "the sippy cup with a lid",
+      "speaker": "any",
+      "text": "el vaso con tapa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-117",
+      "en": "the straw",
+      "speaker": "any",
+      "text": "la pajita",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-118",
+      "en": "the tray",
+      "speaker": "any",
+      "text": "la bandeja",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-119",
+      "en": "the plate guard",
+      "speaker": "any",
+      "text": "el protector de plato",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-120",
+      "en": "the built-up utensils",
+      "speaker": "any",
+      "text": "los cubiertos de mango grueso",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-121",
+      "en": "the adaptive spoon",
+      "speaker": "any",
+      "text": "la cuchara adaptada",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-122",
+      "en": "the clothing protector",
+      "speaker": "any",
+      "text": "el babero para adultos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-123",
+      "en": "the urinary catheter",
+      "speaker": "any",
+      "text": "la sonda urinaria",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-124",
+      "en": "the Foley catheter",
+      "speaker": "any",
+      "text": "la sonda Foley",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-125",
+      "en": "the drainage bag",
+      "speaker": "any",
+      "text": "la bolsa de drenaje",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-126",
+      "en": "the leg bag",
+      "speaker": "any",
+      "text": "la bolsa de pierna",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-127",
+      "en": "the ostomy bag",
+      "speaker": "any",
+      "text": "la bolsa de ostomía",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-128",
+      "en": "the wound dressing",
+      "speaker": "any",
+      "text": "el apósito",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-129",
+      "en": "the gauze",
+      "speaker": "any",
+      "text": "la gasa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-130",
+      "en": "the bandage",
+      "speaker": "any",
+      "text": "la venda",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-131",
+      "en": "the tape",
+      "speaker": "any",
+      "text": "la cinta adhesiva",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-132",
+      "en": "the compression stockings",
+      "speaker": "any",
+      "text": "las medias de compresión",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-133",
+      "en": "the TED stockings",
+      "speaker": "any",
+      "text": "las medias antiembólicas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-134",
+      "en": "the splint",
+      "speaker": "any",
+      "text": "la férula",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-135",
+      "en": "the brace",
+      "speaker": "any",
+      "text": "el soporte ortopédico",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-136",
+      "en": "the sling for the arm",
+      "speaker": "any",
+      "text": "el cabestrillo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-137",
+      "en": "the knee immobilizer",
+      "speaker": "any",
+      "text": "el inmovilizador de rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-138",
+      "en": "the orthopedic boot",
+      "speaker": "any",
+      "text": "la bota ortopédica",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-139",
+      "en": "the reacher",
+      "speaker": "any",
+      "text": "el alcanzador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-140",
+      "en": "the sock aid",
+      "speaker": "any",
+      "text": "el calzamedias",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-141",
+      "en": "the long-handled shoe horn",
+      "speaker": "any",
+      "text": "el calzador de mango largo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-142",
+      "en": "the long-handled sponge",
+      "speaker": "any",
+      "text": "la esponja de mango largo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-143",
+      "en": "the dressing stick",
+      "speaker": "any",
+      "text": "el bastón para vestirse",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-144",
+      "en": "the elastic shoelaces",
+      "speaker": "any",
+      "text": "los cordones elásticos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-145",
+      "en": "the magnifier",
+      "speaker": "any",
+      "text": "la lupa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-146",
+      "en": "the hearing aid",
+      "speaker": "any",
+      "text": "el audífono",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-147",
+      "en": "the hearing aid batteries",
+      "speaker": "any",
+      "text": "las pilas del audífono",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-148",
+      "en": "the dentures",
+      "speaker": "any",
+      "text": "la dentadura postiza",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-149",
+      "en": "the denture cup",
+      "speaker": "any",
+      "text": "el vaso para la dentadura",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-150",
+      "en": "the glasses",
+      "speaker": "any",
+      "text": "las gafas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-151",
+      "en": "the non-slip socks",
+      "speaker": "any",
+      "text": "los calcetines antideslizantes",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-152",
+      "en": "the slippers",
+      "speaker": "any",
+      "text": "las zapatillas de casa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-153",
+      "en": "the hip protectors",
+      "speaker": "any",
+      "text": "los protectores de cadera",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-154",
+      "en": "the wander-guard bracelet",
+      "speaker": "any",
+      "text": "la pulsera de alarma de puertas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-155",
+      "en": "the identification bracelet",
+      "speaker": "any",
+      "text": "la pulsera de identificación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-156",
+      "en": "the personal alarm pendant",
+      "speaker": "any",
+      "text": "el colgante de alarma personal",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-157",
+      "en": "the handrail in the hallway",
+      "speaker": "any",
+      "text": "la baranda del pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-158",
+      "en": "the nurses' station",
+      "speaker": "any",
+      "text": "la estación de enfermería",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-159",
+      "en": "the medication room",
+      "speaker": "any",
+      "text": "la sala de medicamentos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-160",
+      "en": "the therapy gym",
+      "speaker": "any",
+      "text": "el gimnasio de terapia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-161",
+      "en": "the parallel bars",
+      "speaker": "any",
+      "text": "las barras paralelas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-162",
+      "en": "the exercise bike",
+      "speaker": "any",
+      "text": "la bicicleta estática",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-163",
+      "en": "the pedal exerciser",
+      "speaker": "any",
+      "text": "el pedaleador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-164",
+      "en": "the therapy mat table",
+      "speaker": "any",
+      "text": "la mesa de terapia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-165",
+      "en": "the practice stairs",
+      "speaker": "any",
+      "text": "las escaleras de práctica",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-166",
+      "en": "the resistance band",
+      "speaker": "any",
+      "text": "la banda elástica de resistencia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-167",
+      "en": "the hand weights",
+      "speaker": "any",
+      "text": "las pesas de mano",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-168",
+      "en": "the ankle weights",
+      "speaker": "any",
+      "text": "las pesas de tobillo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-169",
+      "en": "the therapy putty",
+      "speaker": "any",
+      "text": "la masilla de terapia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-170",
+      "en": "the stress ball",
+      "speaker": "any",
+      "text": "la pelota antiestrés",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-171",
+      "en": "the cones",
+      "speaker": "any",
+      "text": "los conos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-172",
+      "en": "the balance board",
+      "speaker": "any",
+      "text": "la tabla de equilibrio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-173",
+      "en": "the wheelchair ramp",
+      "speaker": "any",
+      "text": "la rampa para sillas de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-174",
+      "en": "the elevator",
+      "speaker": "any",
+      "text": "el ascensor",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-175",
+      "en": "the sharps container",
+      "speaker": "any",
+      "text": "el contenedor de objetos punzantes",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-176",
+      "en": "the hand sanitizer",
+      "speaker": "any",
+      "text": "el desinfectante de manos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-177",
+      "en": "the isolation gown",
+      "speaker": "any",
+      "text": "la bata de aislamiento",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-178",
+      "en": "the face mask",
+      "speaker": "any",
+      "text": "la mascarilla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-179",
+      "en": "the face shield",
+      "speaker": "any",
+      "text": "la careta",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-180",
+      "en": "the privacy curtain",
+      "speaker": "any",
+      "text": "la cortina de privacidad",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-181",
+      "en": "the light switch",
+      "speaker": "any",
+      "text": "el interruptor",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-182",
+      "en": "the trash can",
+      "speaker": "any",
+      "text": "el cubo de basura",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-183",
+      "en": "the dining room",
+      "speaker": "any",
+      "text": "el comedor",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-184",
+      "en": "the activity room",
+      "speaker": "any",
+      "text": "la sala de actividades",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-185",
+      "en": "Lock the wheelchair brakes",
+      "speaker": "me",
+      "formal": "Ponga los frenos de la silla de ruedas",
+      "casual": "Pon los frenos de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-186",
+      "en": "Unlock the brakes",
+      "speaker": "me",
+      "formal": "Quite los frenos",
+      "casual": "Quita los frenos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-187",
+      "en": "I'm going to use the lift to move you",
+      "speaker": "me",
+      "formal": "Voy a usar la grúa para moverle",
+      "casual": "Voy a usar la grúa para moverte",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-188",
+      "en": "I'm going to put the gait belt on you",
+      "speaker": "me",
+      "formal": "Le voy a poner el cinturón de marcha",
+      "casual": "Te voy a poner el cinturón de marcha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-189",
+      "en": "Lift your feet onto the footrests",
+      "speaker": "me",
+      "formal": "Levante los pies y póngalos en los reposapiés",
+      "casual": "Levanta los pies y ponlos en los reposapiés",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-190",
+      "en": "Hold on to the grab bar",
+      "speaker": "me",
+      "formal": "Agárrese a la barra de apoyo",
+      "casual": "Agárrate a la barra de apoyo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-191",
+      "en": "Press the call button if you need help",
+      "speaker": "me",
+      "formal": "Presione el botón de llamada si necesita ayuda",
+      "casual": "Presiona el botón de llamada si necesitas ayuda",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-192",
+      "en": "Don't get up without your walker",
+      "speaker": "me",
+      "formal": "No se ponga de pie sin su andador",
+      "casual": "No te pongas de pie sin tu andador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-193",
+      "en": "The bed alarm will sound if you get up",
+      "speaker": "me",
+      "formal": "La alarma de la cama sonará si se levanta",
+      "casual": "La alarma de la cama sonará si te levantas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-194",
+      "en": "Keep the oxygen on",
+      "speaker": "me",
+      "formal": "Mantenga puesto el oxígeno",
+      "casual": "Mantén puesto el oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-195",
+      "en": "I'm going to check your oxygen with this on your finger",
+      "speaker": "me",
+      "formal": "Voy a medirle el oxígeno con esto en el dedo",
+      "casual": "Voy a medirte el oxígeno con esto en el dedo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-196",
+      "en": "Your hearing aid battery is dead",
+      "speaker": "me",
+      "formal": "La pila de su audífono está agotada",
+      "casual": "La pila de tu audífono está agotada",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-197",
+      "en": "Let me put your heel protectors on",
+      "speaker": "me",
+      "formal": "Déjeme ponerle los protectores de talón",
+      "casual": "Déjame ponerte los protectores de talón",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-198",
+      "en": "Use your walker",
+      "speaker": "me",
+      "formal": "Use su andador",
+      "casual": "Usa tu andador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-199",
+      "en": "Push the walker forward first",
+      "speaker": "me",
+      "formal": "Empuje el andador hacia adelante primero",
+      "casual": "Empuja el andador hacia adelante primero",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-200",
+      "en": "Lift the walker, don't drag it",
+      "speaker": "me",
+      "formal": "Levante el andador, no lo arrastre",
+      "casual": "Levanta el andador, no lo arrastres",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-201",
+      "en": "Take small steps",
+      "speaker": "me",
+      "formal": "Dé pasos pequeños",
+      "casual": "Da pasos pequeños",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-202",
+      "en": "Hold the cane on your strong side",
+      "speaker": "me",
+      "formal": "Sostenga el bastón en el lado fuerte",
+      "casual": "Sostén el bastón en el lado fuerte",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-203",
+      "en": "Keep the cane close to you",
+      "speaker": "me",
+      "formal": "Mantenga el bastón cerca de usted",
+      "casual": "Mantén el bastón cerca de ti",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-204",
+      "en": "Stand up when I count to three",
+      "speaker": "me",
+      "formal": "Póngase de pie cuando cuente hasta tres",
+      "casual": "Ponte de pie cuando cuente hasta tres",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-205",
+      "en": "I'm going to raise the head of the bed",
+      "speaker": "me",
+      "text": "Voy a subir la cabecera de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-206",
+      "en": "I'm going to lower the bed",
+      "speaker": "me",
+      "text": "Voy a bajar la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-207",
+      "en": "I'm going to raise the bed rails",
+      "speaker": "me",
+      "text": "Voy a subir las barandas de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-208",
+      "en": "Don't try to climb over the bed rails",
+      "speaker": "me",
+      "formal": "No intente pasar por encima de las barandas",
+      "casual": "No intentes pasar por encima de las barandas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-209",
+      "en": "Turn onto your side",
+      "speaker": "me",
+      "formal": "Gírese hacia un lado",
+      "casual": "Gírate hacia un lado",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-210",
+      "en": "I'm going to put a pillow between your knees",
+      "speaker": "me",
+      "formal": "Voy a poner una almohada entre sus rodillas",
+      "casual": "Voy a poner una almohada entre tus rodillas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-211",
+      "en": "I'm going to use the slide sheet to move you up in bed",
+      "speaker": "me",
+      "formal": "Voy a usar la sábana deslizante para subirle en la cama",
+      "casual": "Voy a usar la sábana deslizante para subirte en la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-212",
+      "en": "Grab the trapeze bar",
+      "speaker": "me",
+      "formal": "Agarre el trapecio de la cama",
+      "casual": "Agarra el trapecio de la cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-213",
+      "en": "Push yourself up with the trapeze bar",
+      "speaker": "me",
+      "formal": "Impúlsese hacia arriba con el trapecio",
+      "casual": "Impúlsate hacia arriba con el trapecio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-214",
+      "en": "Sit on the transfer board",
+      "speaker": "me",
+      "formal": "Siéntese en la tabla de transferencia",
+      "casual": "Siéntate en la tabla de transferencia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-215",
+      "en": "Slide across the board slowly",
+      "speaker": "me",
+      "formal": "Deslícese por la tabla despacio",
+      "casual": "Deslízate por la tabla despacio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-216",
+      "en": "I'm going to put the sling under you",
+      "speaker": "me",
+      "formal": "Voy a poner el arnés debajo de usted",
+      "casual": "Voy a poner el arnés debajo de ti",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-217",
+      "en": "Don't be afraid, the lift is safe",
+      "speaker": "me",
+      "formal": "No tenga miedo, la grúa es segura",
+      "casual": "No tengas miedo, la grúa es segura",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-218",
+      "en": "Cross your arms over your chest",
+      "speaker": "me",
+      "formal": "Cruce los brazos sobre el pecho",
+      "casual": "Cruza los brazos sobre el pecho",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-219",
+      "en": "Keep your feet flat on the platform",
+      "speaker": "me",
+      "formal": "Mantenga los pies planos sobre la plataforma",
+      "casual": "Mantén los pies planos sobre la plataforma",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-220",
+      "en": "Sit on the shower chair",
+      "speaker": "me",
+      "formal": "Siéntese en la silla de ducha",
+      "casual": "Siéntate en la silla de ducha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-221",
+      "en": "I'm going to turn on the water in the shower",
+      "speaker": "me",
+      "text": "Voy a abrir el agua de la ducha",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-222",
+      "en": "Is the water too hot?",
+      "speaker": "me",
+      "text": "¿Está el agua muy caliente?",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-223",
+      "en": "Hold the handheld shower",
+      "speaker": "me",
+      "formal": "Sostenga la ducha de mano",
+      "casual": "Sostén la ducha de mano",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-224",
+      "en": "Use the grab bar to stand up",
+      "speaker": "me",
+      "formal": "Use la barra de apoyo para ponerse de pie",
+      "casual": "Usa la barra de apoyo para ponerte de pie",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-225",
+      "en": "I'm going to put the raised toilet seat on",
+      "speaker": "me",
+      "text": "Voy a poner el asiento elevado en el inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-226",
+      "en": "Hold on to the toilet safety frame",
+      "speaker": "me",
+      "formal": "Agárrese al marco de seguridad del inodoro",
+      "casual": "Agárrate al marco de seguridad del inodoro",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-227",
+      "en": "I'm going to help you onto the bedside commode",
+      "speaker": "me",
+      "formal": "Voy a ayudarle a sentarse en el inodoro portátil",
+      "casual": "Voy a ayudarte a sentarte en el inodoro portátil",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-228",
+      "en": "Do you need the bedpan?",
+      "speaker": "me",
+      "formal": "¿Necesita el orinal de cama?",
+      "casual": "¿Necesitas el orinal de cama?",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-229",
+      "en": "I'm going to change your brief",
+      "speaker": "me",
+      "formal": "Voy a cambiarle el pañal",
+      "casual": "Voy a cambiarte el pañal",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-230",
+      "en": "I'm going to put barrier cream on you",
+      "speaker": "me",
+      "formal": "Voy a ponerle crema protectora",
+      "casual": "Voy a ponerte crema protectora",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-231",
+      "en": "I'm going to put on gloves",
+      "speaker": "me",
+      "text": "Me voy a poner guantes",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-232",
+      "en": "Your bed pad is wet",
+      "speaker": "me",
+      "formal": "El empapador de su cama está mojado",
+      "casual": "El empapador de tu cama está mojado",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-233",
+      "en": "I'm going to put the oxygen on you",
+      "speaker": "me",
+      "formal": "Voy a ponerle el oxígeno",
+      "casual": "Voy a ponerte el oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-234",
+      "en": "Breathe through your nose",
+      "speaker": "me",
+      "formal": "Respire por la nariz",
+      "casual": "Respira por la nariz",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-235",
+      "en": "Is the oxygen tubing bothering your ears?",
+      "speaker": "me",
+      "formal": "¿Le molesta el tubo de oxígeno en las orejas?",
+      "casual": "¿Te molesta el tubo de oxígeno en las orejas?",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-236",
+      "en": "Don't smoke near the oxygen",
+      "speaker": "me",
+      "formal": "No fume cerca del oxígeno",
+      "casual": "No fumes cerca del oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-237",
+      "en": "Don't turn the oxygen off",
+      "speaker": "me",
+      "formal": "No apague el oxígeno",
+      "casual": "No apagues el oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-238",
+      "en": "I'm going to fill the humidifier bottle",
+      "speaker": "me",
+      "text": "Voy a llenar el frasco humidificador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-239",
+      "en": "I'm going to change the oxygen tank",
+      "speaker": "me",
+      "text": "Voy a cambiar el tanque de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-240",
+      "en": "I'm going to plug in the oxygen concentrator",
+      "speaker": "me",
+      "text": "Voy a enchufar el concentrador de oxígeno",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-241",
+      "en": "Breathe in the mist from the nebulizer",
+      "speaker": "me",
+      "formal": "Respire el vapor del nebulizador",
+      "casual": "Respira el vapor del nebulizador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-242",
+      "en": "Use the inhaler with the spacer",
+      "speaker": "me",
+      "formal": "Use el inhalador con la cámara espaciadora",
+      "casual": "Usa el inhalador con la cámara espaciadora",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-243",
+      "en": "Rinse your mouth after the inhaler",
+      "speaker": "me",
+      "formal": "Enjuáguese la boca después del inhalador",
+      "casual": "Enjuágate la boca después del inhalador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-244",
+      "en": "I'm going to put your CPAP mask on",
+      "speaker": "me",
+      "formal": "Voy a ponerle la mascarilla del CPAP",
+      "casual": "Voy a ponerte la mascarilla del CPAP",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-245",
+      "en": "Breathe into the spirometer slowly",
+      "speaker": "me",
+      "formal": "Respire en el espirómetro despacio",
+      "casual": "Respira en el espirómetro despacio",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-246",
+      "en": "Use the spirometer ten times every hour",
+      "speaker": "me",
+      "formal": "Use el espirómetro diez veces cada hora",
+      "casual": "Usa el espirómetro diez veces cada hora",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-247",
+      "en": "I'm going to suction your mouth",
+      "speaker": "me",
+      "formal": "Voy a aspirarle la boca",
+      "casual": "Voy a aspirarte la boca",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-248",
+      "en": "I'm going to put the blood pressure cuff on your arm",
+      "speaker": "me",
+      "formal": "Voy a ponerle el manguito de presión arterial en el brazo",
+      "casual": "Voy a ponerte el manguito de presión arterial en el brazo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-249",
+      "en": "Keep your arm still",
+      "speaker": "me",
+      "formal": "Mantenga el brazo quieto",
+      "casual": "Mantén el brazo quieto",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-250",
+      "en": "I'm going to take your temperature",
+      "speaker": "me",
+      "formal": "Voy a tomarle la temperatura",
+      "casual": "Voy a tomarte la temperatura",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-251",
+      "en": "I'm going to check your blood sugar",
+      "speaker": "me",
+      "formal": "Voy a medirle el azúcar en la sangre",
+      "casual": "Voy a medirte el azúcar en la sangre",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-252",
+      "en": "You'll feel a small prick",
+      "speaker": "me",
+      "formal": "Sentirá un pequeño pinchazo",
+      "casual": "Sentirás un pequeño pinchazo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-253",
+      "en": "I'm going to weigh you on the scale",
+      "speaker": "me",
+      "formal": "Voy a pesarle en la báscula",
+      "casual": "Voy a pesarte en la báscula",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-254",
+      "en": "Stay on the scale",
+      "speaker": "me",
+      "formal": "Quédese sobre la báscula",
+      "casual": "Quédate sobre la báscula",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-255",
+      "en": "I'm going to crush your pills",
+      "speaker": "me",
+      "formal": "Voy a triturarle las pastillas",
+      "casual": "Voy a triturarte las pastillas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-256",
+      "en": "Take the pills from the cup",
+      "speaker": "me",
+      "formal": "Tome las pastillas del vasito",
+      "casual": "Toma las pastillas del vasito",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-257",
+      "en": "You can only drink thickened liquids",
+      "speaker": "me",
+      "formal": "Solo puede tomar líquidos espesados",
+      "casual": "Solo puedes tomar líquidos espesados",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-258",
+      "en": "Use the plate guard",
+      "speaker": "me",
+      "formal": "Use el protector de plato",
+      "casual": "Usa el protector de plato",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-259",
+      "en": "Use the built-up spoon",
+      "speaker": "me",
+      "formal": "Use la cuchara de mango grueso",
+      "casual": "Usa la cuchara de mango grueso",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-260",
+      "en": "I'm going to put the clothing protector on you",
+      "speaker": "me",
+      "formal": "Voy a ponerle el babero",
+      "casual": "Voy a ponerte el babero",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-261",
+      "en": "Don't pull on the feeding tube",
+      "speaker": "me",
+      "formal": "No tire de la sonda de alimentación",
+      "casual": "No tires de la sonda de alimentación",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-262",
+      "en": "Don't pull on your IV",
+      "speaker": "me",
+      "formal": "No tire de la vía",
+      "casual": "No tires de la vía",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-263",
+      "en": "The IV pump is beeping, I'll check it",
+      "speaker": "me",
+      "text": "La bomba de infusión está sonando, voy a revisarla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-264",
+      "en": "Don't pull on the catheter",
+      "speaker": "me",
+      "formal": "No tire de la sonda",
+      "casual": "No tires de la sonda",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-265",
+      "en": "I'm going to empty the drainage bag",
+      "speaker": "me",
+      "text": "Voy a vaciar la bolsa de drenaje",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-266",
+      "en": "Keep the drainage bag below your bladder",
+      "speaker": "me",
+      "formal": "Mantenga la bolsa de drenaje por debajo de la vejiga",
+      "casual": "Mantén la bolsa de drenaje por debajo de la vejiga",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-267",
+      "en": "I'm going to put on your compression stockings",
+      "speaker": "me",
+      "formal": "Voy a ponerle las medias de compresión",
+      "casual": "Voy a ponerte las medias de compresión",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-268",
+      "en": "I'm going to change your dressing",
+      "speaker": "me",
+      "formal": "Voy a cambiarle el apósito",
+      "casual": "Voy a cambiarte el apósito",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-269",
+      "en": "Don't get the dressing wet",
+      "speaker": "me",
+      "formal": "No moje el apósito",
+      "casual": "No mojes el apósito",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-270",
+      "en": "Keep your arm in the sling",
+      "speaker": "me",
+      "formal": "Mantenga el brazo en el cabestrillo",
+      "casual": "Mantén el brazo en el cabestrillo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-271",
+      "en": "Wear the brace all day",
+      "speaker": "me",
+      "formal": "Lleve puesto el soporte ortopédico todo el día",
+      "casual": "Lleva puesto el soporte ortopédico todo el día",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-272",
+      "en": "Keep the knee immobilizer on",
+      "speaker": "me",
+      "formal": "Mantenga puesto el inmovilizador de rodilla",
+      "casual": "Mantén puesto el inmovilizador de rodilla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-273",
+      "en": "Wear the orthopedic boot when you walk",
+      "speaker": "me",
+      "formal": "Use la bota ortopédica cuando camine",
+      "casual": "Usa la bota ortopédica cuando camines",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-274",
+      "en": "Use the reacher",
+      "speaker": "me",
+      "formal": "Use el alcanzador",
+      "casual": "Usa el alcanzador",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-275",
+      "en": "Use the sock aid",
+      "speaker": "me",
+      "formal": "Use el calzamedias",
+      "casual": "Usa el calzamedias",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-276",
+      "en": "Put in your hearing aid",
+      "speaker": "me",
+      "formal": "Póngase el audífono",
+      "casual": "Ponte el audífono",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-277",
+      "en": "Let me put in your dentures",
+      "speaker": "me",
+      "formal": "Déjeme ponerle la dentadura postiza",
+      "casual": "Déjame ponerte la dentadura postiza",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-278",
+      "en": "Put your glasses on",
+      "speaker": "me",
+      "formal": "Póngase las gafas",
+      "casual": "Ponte las gafas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-279",
+      "en": "Wear your non-slip socks",
+      "speaker": "me",
+      "formal": "Use los calcetines antideslizantes",
+      "casual": "Usa los calcetines antideslizantes",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-280",
+      "en": "Wear your hip protectors",
+      "speaker": "me",
+      "formal": "Use los protectores de cadera",
+      "casual": "Usa los protectores de cadera",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-281",
+      "en": "Don't take off your bracelet",
+      "speaker": "me",
+      "formal": "No se quite la pulsera",
+      "casual": "No te quites la pulsera",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-282",
+      "en": "Wear the alarm pendant at all times",
+      "speaker": "me",
+      "formal": "Lleve siempre puesto el colgante de alarma",
+      "casual": "Lleva siempre puesto el colgante de alarma",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-283",
+      "en": "Hold on to the handrail in the hallway",
+      "speaker": "me",
+      "formal": "Agárrese a la baranda del pasillo",
+      "casual": "Agárrate a la baranda del pasillo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-284",
+      "en": "Hold on to the parallel bars",
+      "speaker": "me",
+      "formal": "Agárrese a las barras paralelas",
+      "casual": "Agárrate a las barras paralelas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-285",
+      "en": "Pedal at an easy pace",
+      "speaker": "me",
+      "formal": "Pedalee a un ritmo suave",
+      "casual": "Pedalea a un ritmo suave",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-286",
+      "en": "Squeeze the therapy putty",
+      "speaker": "me",
+      "formal": "Apriete la masilla de terapia",
+      "casual": "Aprieta la masilla de terapia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-287",
+      "en": "Stretch the resistance band",
+      "speaker": "me",
+      "formal": "Estire la banda elástica de resistencia",
+      "casual": "Estira la banda elástica de resistencia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-288",
+      "en": "Lift the hand weight",
+      "speaker": "me",
+      "formal": "Levante la pesa de mano",
+      "casual": "Levanta la pesa de mano",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-289",
+      "en": "Walk around the cones",
+      "speaker": "me",
+      "formal": "Camine alrededor de los conos",
+      "casual": "Camina alrededor de los conos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-290",
+      "en": "Practice the stairs with the rail",
+      "speaker": "me",
+      "formal": "Practique las escaleras con la baranda",
+      "casual": "Practica las escaleras con la baranda",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-291",
+      "en": "Use the ramp",
+      "speaker": "me",
+      "formal": "Use la rampa",
+      "casual": "Usa la rampa",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-292",
+      "en": "Please put on a mask",
+      "speaker": "me",
+      "formal": "Póngase la mascarilla, por favor",
+      "casual": "Ponte la mascarilla, por favor",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-293",
+      "en": "Use the hand sanitizer",
+      "speaker": "me",
+      "formal": "Use el desinfectante de manos",
+      "casual": "Usa el desinfectante de manos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-294",
+      "en": "I'm going to put on a gown",
+      "speaker": "me",
+      "text": "Me voy a poner una bata",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-295",
+      "en": "I'll close the privacy curtain",
+      "speaker": "me",
+      "text": "Voy a cerrar la cortina de privacidad",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-296",
+      "en": "I'll turn on the light",
+      "speaker": "me",
+      "text": "Voy a encender la luz",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-297",
+      "en": "Use the bed controls to sit up",
+      "speaker": "me",
+      "formal": "Use los controles de la cama para incorporarse",
+      "casual": "Usa los controles de la cama para incorporarte",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-298",
+      "en": "I'm going to put a wedge behind your back",
+      "speaker": "me",
+      "formal": "Voy a poner una cuña detrás de su espalda",
+      "casual": "Voy a poner una cuña detrás de tu espalda",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-299",
+      "en": "I'm going to fix your wheelchair cushion",
+      "speaker": "me",
+      "formal": "Voy a arreglarle el cojín de la silla de ruedas",
+      "casual": "Voy a arreglarte el cojín de la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-300",
+      "en": "Lean forward",
+      "speaker": "me",
+      "formal": "Inclínese hacia adelante",
+      "casual": "Inclínate hacia adelante",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-301",
+      "en": "Sit back in the chair",
+      "speaker": "me",
+      "formal": "Siéntese bien al fondo de la silla",
+      "casual": "Siéntate bien al fondo de la silla",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-302",
+      "en": "I'm going to push you in the wheelchair",
+      "speaker": "me",
+      "formal": "Voy a empujarle en la silla de ruedas",
+      "casual": "Voy a empujarte en la silla de ruedas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-303",
+      "en": "I'm going to take you to the therapy gym",
+      "speaker": "me",
+      "formal": "Voy a llevarle al gimnasio de terapia",
+      "casual": "Voy a llevarte al gimnasio de terapia",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-304",
+      "en": "Hold the armrests",
+      "speaker": "me",
+      "formal": "Sujete los reposabrazos",
+      "casual": "Sujeta los reposabrazos",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-305",
+      "en": "Don't stand on the footrests",
+      "speaker": "me",
+      "formal": "No se ponga de pie sobre los reposapiés",
+      "casual": "No te pongas de pie sobre los reposapiés",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-306",
+      "en": "I'm going to buckle your seat belt",
+      "speaker": "me",
+      "formal": "Voy a abrocharle el cinturón",
+      "casual": "Voy a abrocharte el cinturón",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-307",
+      "en": "The floor mat is there so you don't get hurt",
+      "speaker": "me",
+      "formal": "La colchoneta de suelo está ahí para que no se haga daño",
+      "casual": "La colchoneta de suelo está ahí para que no te hagas daño",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-308",
+      "en": "Please wait for me to help you",
+      "speaker": "me",
+      "formal": "Espere, por favor, a que le ayude",
+      "casual": "Espera, por favor, a que te ayude",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-309",
+      "en": "I'll be right back with the equipment",
+      "speaker": "me",
+      "text": "Enseguida vuelvo con el equipo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-310",
+      "en": "Is the wheelchair comfortable?",
+      "speaker": "me",
+      "formal": "¿Le resulta cómoda la silla de ruedas?",
+      "casual": "¿Te resulta cómoda la silla de ruedas?",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-311",
+      "en": "Is the walker too tall for you?",
+      "speaker": "me",
+      "formal": "¿Le queda muy alto el andador?",
+      "casual": "¿Te queda muy alto el andador?",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-312",
+      "en": "My wheelchair cushion is uncomfortable",
+      "speaker": "patient",
+      "text": "El cojín de mi silla de ruedas es incómodo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-313",
+      "en": "The oxygen tubing is too short",
+      "speaker": "patient",
+      "text": "El tubo de oxígeno es demasiado corto",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-314",
+      "en": "I can't reach the call button",
+      "speaker": "patient",
+      "text": "No alcanzo el botón de llamada",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-315",
+      "en": "My hearing aid is whistling",
+      "speaker": "patient",
+      "text": "Mi audífono silba",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-316",
+      "en": "The brakes don't work",
+      "speaker": "patient",
+      "text": "Los frenos no funcionan",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-317",
+      "en": "My walker is too low",
+      "speaker": "patient",
+      "text": "Mi andador está muy bajo",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-318",
+      "en": "The bed is too high",
+      "speaker": "patient",
+      "text": "La cama está muy alta",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-319",
+      "en": "The bed rail is in my way",
+      "speaker": "patient",
+      "text": "La baranda de la cama me estorba",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-320",
+      "en": "My dentures are loose",
+      "speaker": "patient",
+      "text": "Mi dentadura postiza está floja",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-321",
+      "en": "My glasses are broken",
+      "speaker": "patient",
+      "text": "Mis gafas están rotas",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-322",
+      "en": "The catheter hurts",
+      "speaker": "patient",
+      "text": "La sonda me duele",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-323",
+      "en": "The brace is too tight",
+      "speaker": "patient",
+      "text": "El soporte ortopédico me aprieta demasiado",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-324",
+      "en": "I need the bedpan",
+      "speaker": "patient",
+      "text": "Necesito el orinal de cama",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-325",
+      "en": "The oxygen machine is making noise",
+      "speaker": "patient",
+      "text": "El concentrador de oxígeno hace ruido",
+      "reviewed": false
+    },
+    {
+      "id": "equipment-326",
+      "en": "My stockings are too tight",
+      "speaker": "patient",
+      "text": "Las medias me aprietan demasiado",
+      "reviewed": false
+    }
+  ]
+}
