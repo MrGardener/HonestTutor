@@ -23,30 +23,51 @@ test('house topic has the words from home visits', async ({ page }) => {
   }
 });
 
-test('flashcards: hold one word to see only that word in English, let go to hide it', async ({ page }) => {
+test('flashcards: hold a word to see its meaning in the box above, card text stays put', async ({ page }) => {
   await mockNetwork(page);
   await onboard(page);
   await page.goto('./#/flashcards/home');
   const card = page.getByTestId('flashcard');
+  const panel = page.getByTestId('word-gloss-panel');
   await expect(card).toHaveText('la silla');
+  await expect(panel).toContainText('Press and hold a Spanish word');
 
   await hold(page, /^silla/, async () => {
     await expect(page.getByTestId('word-gloss')).toHaveText('chair');
-    await expect(card).toContainText('la');
-    await expect(card).not.toContainText('silla');
+    await expect(panel).toContainText('silla');
+    await expect(card).toHaveText('la silla');
   });
-  await expect(card).toHaveText('la silla');
   await expect(page.getByTestId('word-gloss')).toHaveCount(0);
-
-  // whole phrase while holding the button
-  await page.getByRole('button', { name: 'Hold to see the whole phrase' }).hover();
-  await page.mouse.down();
-  await expect(page.getByTestId('flash-english')).toHaveText('the chair');
-  await page.mouse.up();
-  await expect(card).toHaveText('la silla');
+  await expect(panel).toContainText('Press and hold a Spanish word');
 
   await page.getByRole('button', { name: 'Hear it' }).click();
   await expect.poll(async () => (await spoken(page)).at(-1)?.text).toBe('la silla');
+});
+
+test('flashcards: flip card shows English and back', async ({ page }) => {
+  await mockNetwork(page);
+  await onboard(page);
+  await page.goto('./#/flashcards/home');
+  await expect(page.getByTestId('flashcard')).toHaveText('la silla');
+  const flip = page.getByRole('button', { name: 'Flip card' });
+  await flip.click();
+  await expect(page.getByTestId('flash-english')).toHaveText('the chair');
+  await expect(page.getByTestId('word-gloss-panel')).toContainText('Flip the card');
+  await flip.click();
+  await expect(page.getByTestId('flashcard')).toHaveText('la silla');
+});
+
+test('flashcards: English first is remembered', async ({ page }) => {
+  await mockNetwork(page);
+  await onboard(page);
+  await page.goto('./#/flashcards/home');
+  await page.getByRole('button', { name: 'English first' }).click();
+  await expect(page.getByTestId('flash-english')).toHaveText('the chair');
+  await page.getByRole('button', { name: 'Flip card' }).click();
+  await expect(page.getByTestId('flashcard')).toHaveText('la silla');
+  await page.reload();
+  await expect(page.getByRole('button', { name: 'English first' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByTestId('flash-english')).toHaveText('the chair');
 });
 
 test('flashcards: answer buttons count and move on; previous and the answers list go back', async ({ page }) => {

@@ -15,6 +15,8 @@ export interface Settings {
   onboarded: boolean;
   /** Slow speech toggle on the practice screen (remembered). */
   slow: boolean;
+  /** Which side the flashcards show first. */
+  flashFront: 'target' | 'en';
   lastBackupAt?: string;
 }
 
@@ -73,4 +75,5 @@ export const DEFAULT_SETTINGS: Settings = {
   hiddenTopicIds: [],
   onboarded: false,
   slow: false,
+  flashFront: 'target',
 };

@@ -58,10 +58,10 @@ function holdProps(onHold: () => void, onRelease: () => void) {
 
 /**
  * Flashcards: the phrase is shown in the practice language only.
- * Hold a word to see what that word means; let go and the word comes back.
+ * Hold a word to see what it means in the box above the card.
  */
 export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filter?: FlashFilter }) {
-  const { repo, settings, go } = useApp();
+  const { repo, settings, go, updateSettings } = useApp();
   const [title, setTitle] = useState<string | null | undefined>(undefined);
   const [all, setAll] = useState<Phrase[]>([]);
   const [deck, setDeck] = useState<Phrase[]>([]);
@@ -69,7 +69,8 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
   const [answers, setAnswers] = useState<Record<string, boolean>>({});
   const [shown, setShown] = useState<Shown | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [held, setHeld] = useState<number | 'all' | null>(null);
+  const [held, setHeld] = useState<number | null>(null);
+  const [flipped, setFlipped] = useState(false);
   const [glosses, setGlosses] = useState<Record<number, string>>({});
   const [isShuffled, setIsShuffled] = useState(false);
   const [listOpen, setListOpen] = useState(false);
@@ -98,6 +99,12 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
   }, [topicId, filter]);
 
   const current = deck[index];
+  const front = settings.flashFront ?? 'target';
+
+  useEffect(() => {
+    setFlipped(false);
+    setHeld(null);
+  }, [index, front]);
 
   useEffect(() => {
     if (!current) return;
@@ -105,6 +112,7 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
     setShown(null);
     setError(null);
     setHeld(null);
+    setFlipped(false);
     setGlosses({});
     (async () => {
       const seeded = seededText(current, settings.targetLang, settings.formality);
@@ -158,7 +166,7 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
     setGlosses((m) => ({ ...m, [i]: g ?? '(no meaning found)' }));
   };
   /** Only clear the hold this button started, so moving to another button doesn't cancel it. */
-  const release = (which: number | 'all') => () => setHeld((h) => (h === which ? null : h));
+  const release = (which: number) => () => setHeld((h) => (h === which ? null : h));
 
   const play = () =>
     shown && speak(shown.text, settings.targetLang, settings.slow ? settings.rateSlow : settings.rateNormal, settings.voiceByLang[settings.targetLang]);
@@ -239,10 +247,20 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
 
   const previous = current.id in answers ? answers[current.id] : undefined;
   const tokens = shown ? cardTokens(shown.text, lang.segmentation, lang.sttLang) : [];
+  const spanishShowing = (front === 'target') !== flipped;
+  const frontLabel = settings.targetLang === 'es-419' ? 'Spanish' : lang.name;
 
   return (
     <div class="screen">
       <TopBar title={`Flashcards: ${title}`} />
+      <div class="segmented" role="group" aria-label="Show first" style={{ marginBottom: '10px' }}>
+        <button type="button" aria-pressed={front === 'target'} onClick={() => updateSettings({ flashFront: 'target' })}>
+          {frontLabel} first
+        </button>
+        <button type="button" aria-pressed={front === 'en'} onClick={() => updateSettings({ flashFront: 'en' })}>
+          English first
+        </button>
+      </div>
       <div class="row" style={{ alignItems: 'center', marginBottom: '10px' }}>
         <span class="muted" style={{ flex: 1 }} aria-live="polite">
           Card {index + 1} of {deck.length}
@@ -271,9 +289,25 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
         </div>
       ) : (
         <>
-          <div class="big-phrase flash-card" data-testid="flashcard" lang={held === 'all' ? 'en' : lang.key}>
-            {held === 'all' ? (
-              <span data-testid="flash-english">{current.english}</span>
+          <div class="gloss-panel" data-testid="word-gloss-panel" role="status" aria-live="polite">
+            {!spanishShowing ? (
+              <span class="muted">Flip the card to see the {frontLabel} words.</span>
+            ) : held === null || !tokens[held] ? (
+              <span class="muted">Press and hold a {frontLabel} word to see what it means here.</span>
+            ) : (
+              <span>
+                <span lang={lang.key}>{tokens[held].text}</span> ={' '}
+                <span lang="en" data-testid="word-gloss">
+                  {glosses[held] ?? '…'}
+                </span>
+              </span>
+            )}
+          </div>
+          <div class="big-phrase flash-card" data-testid="flashcard" lang={spanishShowing ? lang.key : 'en'}>
+            {!spanishShowing ? (
+              <span lang="en" data-testid="flash-english">
+                {current.english}
+              </span>
             ) : (
               tokens.map((t, i) =>
                 t.word ? (
@@ -281,16 +315,10 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
                     key={i}
                     type="button"
                     class={`hold-word${held === i ? ' held' : ''}`}
-                    aria-label={held === i ? `${t.text}: ${glosses[i] ?? '…'}` : `${t.text}. Hold to see what it means`}
+                    aria-label={`${t.text}. Hold to see what it means`}
                     {...holdProps(() => holdWord(i, t.text), release(i))}
                   >
-                    {held === i ? (
-                      <span lang="en" data-testid="word-gloss">
-                        {glosses[i] ?? '…'}
-                      </span>
-                    ) : (
-                      t.text
-                    )}
+                    {t.text}
                   </button>
                 ) : (
                   <span key={i}>{t.text}</span>
@@ -298,14 +326,13 @@ export function Flashcards({ topicId, filter = 'all' }: { topicId: string; filte
               )
             )}
           </div>
-          <p class="tap-hint">Press and hold a word to see what it means. Let go to hide it.</p>
-          {shown.line && held !== null && <p class="sounds-like">{shown.line}</p>}
+          <p class="tap-hint">Guess the meaning, then tap Flip card. Hold a {frontLabel} word to see just that word above.</p>
+          {shown.line && flipped && <p class="sounds-like">{shown.line}</p>}
 
           <div class="row" style={{ marginTop: '8px' }}>
-            <button type="button" class="btn" {...holdProps(() => setHeld('all'), release('all'))}>
-              <span class="icon" aria-hidden="true">👁</span>
-              <span>Hold to see the whole phrase</span>
-            </button>
+            <BigButton icon="🔄" aria-pressed={flipped} onClick={() => setFlipped((f) => !f)}>
+              Flip card
+            </BigButton>
             <BigButton icon="🔊" style={{ flex: '0 0 auto' }} onClick={play}>
               Hear it
             </BigButton>

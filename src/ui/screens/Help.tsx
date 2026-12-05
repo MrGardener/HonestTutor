@@ -44,9 +44,9 @@ export function Help() {
           <strong>🎤 Say it, check me</strong>: say the phrase out loud. The app tells you if it understood you.
         </li>
         <li>
-          <strong>🃏 Flashcards</strong> (inside any topic, or "all topics" on the Topics screen): shows one phrase at a time in your language only. Press and hold a
-          word to see what that word means in English; let go and the word comes back. "Hold to see the whole phrase" shows the full English. Tap "I knew it,
-          next" or "Not yet, next" to count your guess. "Previous" and "Cards so far" let you go back and review. At the end you can practice just the ones you
+          <strong>🃏 Flashcards</strong> (inside any topic, or "all topics" on the Topics screen): shows one phrase at a time. Choose "Spanish first" or "English first" at the top. Tap "Flip card" to see the other side. Press and hold a
+          Spanish word to see what it means in the box above the card; let go and the box clears. Tap "I knew it, next" or "Not yet, next" to count your
+          guess. "Previous" and "Cards so far" let you go back and review. At the end you can practice just the ones you
           missed.
         </li>
         <li>
