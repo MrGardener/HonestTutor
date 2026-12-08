@@ -231,3 +231,51 @@ textarea { min-height: 140px; resize: vertical; }
   display: flex; align-items: center; justify-content: center; overflow-wrap: anywhere;
 }
 .gloss-panel .muted { font-weight: 400; }
+
+/* ---- pet */
+.tile-pet { flex-direction: row; justify-content: flex-start; gap: 14px; text-align: left; }
+.tile-pet .icon { flex: 0 0 auto; }
+.tile-pet-text { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+
+.pet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+@media (min-width: 520px) { .pet-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pet-choice {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  min-height: 140px; padding: 10px 6px; min-width: 0;
+  border-radius: var(--radius); border: 2px solid var(--border);
+  background: var(--surface); color: var(--text); cursor: pointer; text-align: center;
+}
+.pet-choice-name { font-weight: 700; overflow-wrap: anywhere; }
+.pet-choice-animal { overflow-wrap: anywhere; }
+
+.pet-stage { position: relative; display: flex; justify-content: center; margin: 8px 0; max-width: 100%; }
+.pet-stage svg { max-width: 100%; height: auto; }
+.pet-name { text-align: center; margin: 0.3em 0 0.2em; overflow-wrap: anywhere; }
+.pet-line { margin: 0.4em 0; }
+.mood-badge {
+  display: inline-block; padding: 2px 14px; border-radius: 999px; font-weight: 700;
+  background: var(--surface-2); color: var(--text); border: 2px solid var(--border);
+}
+.mood-happy, .mood-loved { background: var(--good-soft); border-color: var(--good); }
+.mood-sad, .mood-dirty { background: var(--warn-soft); border-color: var(--warn); }
+.mood-ghost { background: var(--primary-soft); border-color: var(--primary); }
+.pet-stage + .pet-name + p { text-align: center; }
+
+.progress { height: 22px; border-radius: 999px; background: var(--surface-2); border: 2px solid var(--border); overflow: hidden; margin-top: 12px; }
+.progress-fill { height: 100%; background: var(--primary); border-radius: 999px; transition: width 0.4s ease; }
+.progress-text { margin: 4px 0 8px; font-weight: 600; }
+
+.hearts { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.heart {
+  position: absolute; bottom: 20%; font-size: 1.8em; color: var(--danger);
+  opacity: 0; animation: heart-float 1.6s ease-out forwards;
+}
+@keyframes heart-float {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-160px) scale(1.2); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heart { animation: none; opacity: 0; }
+  .progress-fill { transition: none; }
+}

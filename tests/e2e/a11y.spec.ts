@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { mockNetwork, mockSpeech, onboard } from './helpers';
 
-const screens = ['/', '/translate', '/topics', '/topic/pt', '/topic/home', '/flashcards/home', '/history', '/favorites', '/settings', '/help', '/voice-help', '/check'];
+const screens = ['/', '/pet', '/translate', '/topics', '/topic/pt', '/topic/home', '/flashcards/home', '/history', '/favorites', '/settings', '/help', '/voice-help', '/check'];
 
 for (const scheme of ['light', 'dark'] as const) {
   test(`no accessibility problems on any screen (${scheme})`, async ({ page }) => {

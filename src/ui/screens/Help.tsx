@@ -50,6 +50,12 @@ export function Help() {
           missed.
         </li>
         <li>
+          <strong>🐾 My pet</strong>: the minutes you practice (in phrases, flashcards and Translate) feed your pet. Reach your daily goal and your pet is happy; do double
+          and it feels loved. If you miss a day it gets dirty, and after two missed days (or late in the day with little practice) it is sad. After 3 days without
+          practice it turns into a ghost: meet the daily goal to bring it back. Practice 1½ times your goal on 10 days and it grows into an Ancient Sage; on 25 days, a Mighty
+          Wizard. In Settings you can choose the daily goal and turn on reminders.
+        </li>
+        <li>
           <strong>Formal / Casual</strong>: formal is polite, for patients and people you don't know. Casual is for friends and family.
         </li>
       </ul>

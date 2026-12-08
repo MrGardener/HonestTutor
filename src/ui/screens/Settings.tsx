@@ -21,6 +21,13 @@ const SLOW_SPEEDS = [
   { v: 0.75, label: 'A little slow' },
 ];
 const MONTH = 30 * 86_400_000;
+const GOALS = [5, 10, 15, 20, 30];
+const REMINDER_TIMES = [
+  { h: 16, label: '4 pm' },
+  { h: 18, label: '6 pm' },
+  { h: 20, label: '8 pm' },
+];
+const BLOCKED_MSG = 'Your phone blocked notifications for this app. To allow them: Chrome ⋮ → Settings → Notifications.';
 
 export function SettingsScreen() {
   const { repo, settings, updateSettings, go, toast, confirm } = useApp();
@@ -29,6 +36,7 @@ export function SettingsScreen() {
   const [restore, setRestore] = useState<BackupFile | null>(null);
   const [restoreError, setRestoreError] = useState<string | null>(null);
   const [hasCards, setHasCards] = useState(false);
+  const [notifBlocked, setNotifBlocked] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
   const lang = getLanguage(settings.targetLang);
 
@@ -109,6 +117,52 @@ export function SettingsScreen() {
     });
   };
 
+  const toggleReminders = async () => {
+    if (settings.petReminders) {
+      await updateSettings({ petReminders: false });
+      try {
+        const reg = await navigator.serviceWorker?.getRegistration();
+        await (reg as ServiceWorkerRegistration & { periodicSync?: { unregister(tag: string): Promise<void> } })?.periodicSync?.unregister('pet-check');
+      } catch {
+        /* not supported */
+      }
+      return;
+    }
+    let permission: NotificationPermission = 'denied';
+    try {
+      if (typeof Notification !== 'undefined') {
+        permission = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
+      }
+    } catch {
+      permission = 'denied';
+    }
+    if (permission !== 'granted') {
+      setNotifBlocked(true);
+      return;
+    }
+    setNotifBlocked(false);
+    await updateSettings({ petReminders: true });
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      await (reg as ServiceWorkerRegistration & { periodicSync?: { register(tag: string, o: { minInterval: number }): Promise<void> } })?.periodicSync?.register('pet-check', {
+        minInterval: 3_600_000,
+      });
+    } catch {
+      /* background checks are not supported here: the app still checks when open */
+    }
+  };
+
+  const changePet = async () => {
+    const ok = await confirm({
+      title: 'Change your pet?',
+      message: 'Your practice progress stays.',
+      confirmLabel: 'Change pet',
+    });
+    if (!ok) return;
+    await updateSettings({ pet: undefined });
+    go('/pet');
+  };
+
   const toggleTopic = (id: string) => {
     const hidden = settings.hiddenTopicIds.includes(id)
       ? settings.hiddenTopicIds.filter((x) => x !== id)
@@ -133,6 +187,44 @@ export function SettingsScreen() {
 
       <h2>Text size</h2>
       <SizePicker value={settings.textScale} onPick={(textScale) => updateSettings({ textScale })} />
+
+      <h2>My pet &amp; daily goal</h2>
+      <p class="muted small">Daily practice goal</p>
+      <div class="row" role="group" aria-label="Daily practice goal">
+        {GOALS.map((m) => (
+          <BigButton key={m} aria-pressed={settings.dailyGoalMin === m} onClick={() => updateSettings({ dailyGoalMin: m })}>
+            {m} minutes
+          </BigButton>
+        ))}
+      </div>
+      <p class="muted small">Pet reminders</p>
+      <BigButton block aria-pressed={settings.petReminders} onClick={toggleReminders}>
+        Pet reminders: {settings.petReminders ? 'On' : 'Off'}
+      </BigButton>
+      {notifBlocked && (
+        <p class="note note-warn" role="alert">
+          {BLOCKED_MSG}
+        </p>
+      )}
+      <p class="muted small">Remind me after</p>
+      <div class="row" role="group" aria-label="Reminder time">
+        {REMINDER_TIMES.map((t) => (
+          <BigButton key={t.h} aria-pressed={settings.reminderHour === t.h} onClick={() => updateSettings({ reminderHour: t.h })}>
+            {t.label}
+          </BigButton>
+        ))}
+      </div>
+      <p class="muted small">
+        The app checks when you open it and about once an hour while it's open. If the app is installed, your phone may also check in the background (your
+        phone decides how often).
+      </p>
+      {settings.pet && (
+        <div style={{ marginTop: '12px' }}>
+          <BigButton block icon="🐾" onClick={changePet}>
+            Change pet
+          </BigButton>
+        </div>
+      )}
 
       <h2>Language</h2>
       <BigButton block onClick={() => setPickingLang(true)}>

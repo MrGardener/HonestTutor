@@ -1,3 +1,6 @@
+import type { PetInfo } from '../pet/state';
+import type { PetForm } from '../pet/species';
+
 export type TextScale = 'L' | 'XL' | 'XXL';
 export type FormalityPref = 'formal' | 'casual';
 export type CardFormality = 'formal' | 'casual' | 'auto';
@@ -18,6 +21,19 @@ export interface Settings {
   /** Which side the flashcards show first. */
   flashFront: 'target' | 'en';
   lastBackupAt?: string;
+  /** The adopted pet, if any. */
+  pet?: PetInfo;
+  /** Daily practice goal in minutes. */
+  dailyGoalMin: number;
+  /** Seconds of active practice per local day (YYYY-MM-DD). */
+  studyLog: Record<string, number>;
+  petReminders: boolean;
+  /** Local hour (0-23) after which a "low on practice" reminder may show. */
+  reminderHour: number;
+  /** Which reminders were already shown today. */
+  petNotified: { day: string; keys: string[] };
+  /** Forms whose evolution has already been announced. */
+  petEvolvedNotified: PetForm[];
 }
 
 export interface Topic {
@@ -76,4 +92,10 @@ export const DEFAULT_SETTINGS: Settings = {
   onboarded: false,
   slow: false,
   flashFront: 'target',
+  dailyGoalMin: 10,
+  studyLog: {},
+  petReminders: false,
+  reminderHour: 18,
+  petNotified: { day: '', keys: [] },
+  petEvolvedNotified: [],
 };

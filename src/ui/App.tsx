@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Repo } from '../data/repo';
 import type { Settings } from '../data/types';
 import { AppContext, type AppApi, type ConfirmOptions, type PromptOptions } from './context';
-import { goBack, matchRoute, navigate, useRoute } from './router';
+import { currentPath, goBack, matchRoute, navigate, useRoute } from './router';
+import { decideNotifications, showNotes } from '../pet/notify';
+import { computePetStatus, dayKey } from '../pet/state';
+import { startTracker } from '../pet/tracker';
 import { Dialog } from './components/Dialog';
 import { Toast } from './components/Toast';
 import { BigButton } from './components/BigButton';
@@ -16,6 +19,7 @@ import { History } from './screens/History';
 import { Favorites } from './screens/Favorites';
 import { SettingsScreen } from './screens/Settings';
 import { Help } from './screens/Help';
+import { PetScreen } from './screens/Pet';
 import { VoiceHelp } from './screens/VoiceHelp';
 import { ServiceCheck } from './screens/ServiceCheck';
 import { Flashcards, type FlashFilter } from './screens/Flashcards';
@@ -31,6 +35,7 @@ interface ToastState {
 }
 
 const TOAST_MS = 6000;
+const LOG_DAYS = 120;
 
 function PromptForm({ opts, done }: { opts: PromptOptions; done: (v: string | null) => void }) {
   const [value, setValue] = useState(opts.initial ?? '');
@@ -72,6 +77,8 @@ function Routes({ path }: { path: string }) {
       return <Favorites />;
     case '/settings':
       return <SettingsScreen />;
+    case '/pet':
+      return <PetScreen />;
     case '/help':
       return <Help />;
     case '/voice-help':
@@ -97,6 +104,58 @@ export function App({ repo, initialSettings }: { repo: Repo; initialSettings: Se
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [path]);
+
+  // Count active practice time toward the daily goal.
+  useEffect(() => {
+    let chain: Promise<unknown> = Promise.resolve();
+    return startTracker({
+      getPath: currentPath,
+      save: (add, day) => {
+        chain = chain
+          .then(async () => {
+            const cur = await repo.getSettings();
+            const studyLog = { ...cur.studyLog, [day]: (cur.studyLog[day] ?? 0) + add };
+            const oldest = dayKey(new Date(Date.now() - LOG_DAYS * 86_400_000));
+            for (const k of Object.keys(studyLog)) if (k < oldest) delete studyLog[k];
+            setSettings(await repo.saveSettings({ studyLog }));
+          })
+          .catch(() => undefined);
+      },
+    });
+  }, [repo]);
+
+  // Pet reminders while the app is open.
+  useEffect(() => {
+    let running = false;
+    const check = async () => {
+      if (running || typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
+      running = true;
+      try {
+        const cur = await repo.getSettings();
+        if (!cur.pet || !cur.petReminders) return;
+        const now = new Date();
+        const status = computePetStatus(cur.studyLog, cur.dailyGoalMin, cur.pet.adoptedAt, now, cur.reminderHour);
+        const d = decideNotifications(status, cur, now);
+        if (!d.notes.length) return;
+        await showNotes(d.notes);
+        setSettings(await repo.saveSettings({ petNotified: d.petNotified, petEvolvedNotified: d.petEvolvedNotified }));
+      } catch {
+        /* reminders are optional */
+      } finally {
+        running = false;
+      }
+    };
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') void check();
+    };
+    void check();
+    document.addEventListener('visibilitychange', onVisible);
+    const timer = window.setInterval(check, 60 * 60_000);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      window.clearInterval(timer);
+    };
+  }, [repo]);
 
   const api: AppApi = useMemo(
     () => ({

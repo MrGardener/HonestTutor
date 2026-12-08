@@ -1,4 +1,5 @@
 import { getLanguage } from '../config/languages';
+import { markActivity } from '../pet/tracker';
 
 export interface VoiceLike {
   name: string;
@@ -72,6 +73,7 @@ export async function hasVoiceFor(langKey: string): Promise<boolean> {
 
 /** Speak text. Stops anything already playing first. Resolves when finished. */
 export async function speak(text: string, langKey: string, rate = 1, voiceName?: string): Promise<void> {
+  markActivity();
   if (!ttsSupported() || !text.trim()) return;
   const lang = getLanguage(langKey);
   const voices = await loadVoices();
